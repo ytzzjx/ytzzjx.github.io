@@ -2,6 +2,22 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "雍和AI": {
+    name: "Yonghe AI",
+    kind: "Public service / egg / 100 on registration / 0.3x budget groups",
+    updateNote: "New listing: a public service (egg group) granting 100 on registration, with ds 0.3 jailbroken, Kimi at 0.3x, and GML models at 0.3x (all per user report).",
+    summary: "A public service in the egg group, granting 100 on registration (per user report). ds 0.3 jailbroken, Kimi at 0.3x, and GML models at 0.3x (all per user report). Email registration with email verification; endpoint https://a.12300.top/v1, model plaza enabled.",
+    details:
+      "The service calls itself Yonghe AI (a.12300.top), subtitled a relay under Zhihui AI, running an AI API gateway. Registration uses email with email verification and no GitHub / Linux DO / Google login or Turnstile; registration grants 100 (per user report). ds 0.3 jailbroken, Kimi at 0.3x, and GML models at 0.3x (all per user report). The model plaza is enabled but requires login, so the full list and rates are unconfirmed; the public status/pricing/notice endpoints all return 404. Endpoint https://a.12300.top/v1, contact QQ 2161674593 from the site config.",
+    registration: "Register with an email address and email verification through the referral link.",
+    signupBonus: "100 (per user report)",
+
+    dailyCheckin: "Unconfirmed",
+    models: "ds 0.3 jailbroken, Kimi at 0.3x, and GML models at 0.3x (all per user report); the full list and rates are unconfirmed",
+    experience: "100 on registration; ds 0.3 jailbroken, Kimi 0.3x, GML 0.3x (all per user report)",
+    caveat: "Egg group (named by the user): only the free sign-up credit has been claimed, the paid experience is unverified, so top up with caution. The sign-up credit and group rates are per user report — confirm them on the service. The public endpoints return 404, so the full model list and currency unit are unverified.",
+    benefits: ["Public service", "Egg credit", "Email registration", "100 on registration", "ds 0.3 jailbroken", "0.3x Kimi / GML"],
+  },
   "甜橙派": {
     name: "Sweet Orange Pie",
     kind: "Public service / egg / 100 credit on registration / Cookie gemini-4-hydrogen",

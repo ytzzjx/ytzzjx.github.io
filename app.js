@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-11-27",
+  lastUpdated: "2026-11-30",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -26,6 +26,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "雍和AI",
     "甜橙派",
     "风辞云",
     "Yezi API",
@@ -439,7 +440,29 @@ const siteConfig = {
   ],
   entries: [
     {
-      publishedAt: "2026-11-27 00:00",
+      publishedAt: "2026-11-30 00:00",
+      addedAt: "2026-11-30",
+      updatedAt: "2026-11-30",
+      updateNote: "新收录：公益站（鸡蛋分组），注册送 100，ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GML 模型（均为用户提供）。",
+      kind: "公益站 / 鸡蛋 / 注册送 100 / 0.3 倍低价组",
+      name: "雍和AI",
+      egg: true,
+      summary:
+        "公益站，鸡蛋分组，注册送 100（用户提供）。ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GML 模型（均为用户提供）。邮箱注册，需邮箱验证；接入地址 https://a.12300.top/v1，模型广场已开启。",
+      details:
+        "站内名称雍和AI（a.12300.top），站方副标题「智汇AI旗下中转站」，AI API Gateway 中转。邮箱注册，需邮箱验证，无 GitHub / Linux DO / Google 登录，无 Turnstile 验证；注册送 100（用户提供）。ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GML 模型（均为用户提供）。模型广场已开启但需登录，完整清单与倍率待确认；公开 status/pricing/notice 接口均 404。接入地址 https://a.12300.top/v1，联系 QQ 2161674593（站点公开联系方式）。",
+
+      registration: "邮箱注册，需邮箱验证（走邀请链接）。",
+      signupBonus: "100（用户提供）",
+      dailyCheckin: "待确认",
+      models: "ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GML 模型（均为用户提供）；完整清单与倍率待确认",
+      experience: "注册送 100；ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GML（均为用户提供）",
+      caveat: "鸡蛋分组（用户点名）：只薅注册送的免费额度，付费体验没验证过，充值请谨慎。注册赠送与分组倍率均为用户提供，以站内实际显示为准。公开接口 404，完整模型清单与货币单位未核实，待确认。",
+      benefits: ["公益站", "鸡蛋福利", "邮箱注册", "注册送 100", "ds 0.3 破甲", "0.3 倍 Kimi / GML"],
+      url: "https://a.12300.top/register?aff=DDCLFK5ECQPK",
+      tone: "active",
+    },
+    {      publishedAt: "2026-11-27 00:00",
       addedAt: "2026-11-27",
       updatedAt: "2026-11-27",
       updateNote: "新收录：公益站（鸡蛋，用完就丢），注册 100 额度，无签到，[曲奇]gemini-4-hydrogen 4 额度一次（均为用户提供）。",
