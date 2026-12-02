@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-11-30",
+  lastUpdated: "2026-12-02",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -26,6 +26,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "OmniAi",
     "雍和AI",
     "甜橙派",
     "风辞云",
@@ -440,7 +441,28 @@ const siteConfig = {
   ],
   entries: [
     {
-      publishedAt: "2026-11-30 00:00",
+      publishedAt: "2026-12-02 00:00",
+      addedAt: "2026-12-02",
+      updatedAt: "2026-12-02",
+      updateNote: "新收录：公益站，注册送 1888 额度，1x GPT 为 gpt-6.2-astra 与 gpt-6.2-sol，智力正常、除了慢没有区别（均为用户提供）。",
+      kind: "公益站 / 注册送 1888 额度 / 1x GPT",
+      name: "OmniAi",
+      summary:
+        "公益站，注册送 1888 额度（用户提供）。1x 的 GPT 为 gpt-6.2-astra 与 gpt-6.2-sol，智力正常，除了慢没有区别（均为用户提供）。邮箱注册，无需邮箱验证；支付入口关闭。",
+      details:
+        "站内名称 OmniAi（sub.omniai.cc），站方副标题为 Telegram@OmniAI_cc_Assistant_Bot，Sub2API 程序；公开配置显示邮箱注册无需验证、无第三方登录、无 Turnstile、支付入口关闭、模型广场未公开。注册送 1888 额度，1x 的 GPT 为 gpt-6.2-astra 与 gpt-6.2-sol，智力正常，除了慢没有区别（均为用户提供）。邀请码获取地址：https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8653517481。",
+
+      registration: "邮箱注册，无需邮箱验证；邀请码从 TG 机器人获取。",
+      signupBonus: "1888 额度（用户提供）",
+      dailyCheckin: "待确认",
+      models: "1x GPT：gpt-6.2-astra 与 gpt-6.2-sol，智力正常，除了慢没有区别（均为用户提供）；模型广场未公开",
+      experience: "1x GPT，只有 gpt-6.2-astra 与 gpt-6.2-sol；智力正常，除了慢没有区别（用户提供）",
+      caveat: "注册赠送、倍率与模型体验均为用户提供，以站内实际显示为准。模型调用较慢（用户提供）。模型广场未公开，签到信息待确认。",
+      benefits: ["公益站", "邮箱注册", "注册送 1888 额度", "1x GPT", "gpt-6.2-astra / 6.2-sol", "智力正常"],
+      url: "https://sub.omniai.cc/",
+      tone: "active",
+    },
+    {      publishedAt: "2026-11-30 00:00",
       addedAt: "2026-11-30",
       updatedAt: "2026-11-30",
       updateNote: "新收录：公益站（鸡蛋分组），注册送 100，ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM 模型（均为用户提供）。",

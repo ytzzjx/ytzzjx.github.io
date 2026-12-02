@@ -2,6 +2,22 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "OmniAi": {
+    name: "OmniAi",
+    kind: "Public service / 1888 credit on registration / 1x GPT",
+    updateNote: "New listing: a public service granting 1888 credit on registration, with 1x GPT in gpt-6.2-astra and gpt-6.2-sol; intelligence is normal and the only difference is that it is slower (all per user report).",
+    summary: "A public service granting 1888 credit on registration (per user report). The 1x GPT models are gpt-6.2-astra and gpt-6.2-sol, with normal intelligence and no difference other than being slower (all per user report). Email registration without verification; payments are disabled.",
+    details:
+      "The service calls itself OmniAi (sub.omniai.cc), subtitled Telegram@OmniAI_cc_Assistant_Bot, running Sub2API; the public config shows email registration without verification, no third-party login, no Turnstile, payments disabled, and the model plaza not public. Registration grants 1888 credit, and the 1x GPT models are gpt-6.2-astra and gpt-6.2-sol, with normal intelligence and no difference other than being slower (all per user report). Invite-code acquisition address: https://t.me/OmniAI_cc_Assistant_Bot?start=ref_8653517481.",
+    registration: "Register with an email address, no email verification; get the invite code from the Telegram bot.",
+    signupBonus: "1888 credit (per user report)",
+
+    dailyCheckin: "Unconfirmed",
+    models: "1x GPT: gpt-6.2-astra and gpt-6.2-sol, with normal intelligence and no difference other than being slower (all per user report); the model plaza is not public",
+    experience: "1x GPT with only gpt-6.2-astra and gpt-6.2-sol; normal intelligence, only slower (per user report)",
+    caveat: "The sign-up credit, rate, and model experience are all per user report — confirm them on the service. Model calls are slower (per user report). The model plaza is not public, and check-in information is unconfirmed.",
+    benefits: ["Public service", "Email registration", "1888 credit on registration", "1x GPT", "gpt-6.2-astra / 6.2-sol", "Normal intelligence"],
+  },
   "雍和AI": {
     name: "Yonghe AI",
     kind: "Public service / egg / 100 on registration / 0.3x budget groups",
