@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-02",
+  lastUpdated: "2026-12-03",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -828,21 +828,21 @@ const siteConfig = {
     {
       publishedAt: "2026-11-12 00:00",
       addedAt: "2026-11-12",
-      updatedAt: "2026-11-12",
-      updateNote: "补 gpt-6.1-sol 价格：动态计费，输入 $1/1M、输出 $1/1M（用户提供）。",
+      updatedAt: "2026-12-03",
+      updateNote: "注册条件放宽：近 30 天的 GitHub 账号即可注册（用户提供）。",
       kind: "公益站 / GitHub 注册 / 只有 gpt-6.1-sol / 注册送 50",
       name: "FreeGG",
       summary:
-        "公益站，GitHub 注册（推测一年以上），只有 gpt-6.1-sol，注册送 50，每天签到 20（均为用户提供）。额度按美元显示。",
+        "公益站，GitHub 注册（近 30 天账号即可），只有 gpt-6.1-sol，注册送 50，每天签到 20（均为用户提供）。额度按美元显示。",
       details:
-        "站内名称 FreeGG（freegg.app），New API 程序，额度按美元显示，汇率 7.3。注册只走 GitHub OAuth，邮箱注册与密码注册均关闭，有 Turnstile 人机验证；GitHub 账号推测需一年以上（用户提供）。只有 gpt-6.1-sol 一个模型（用户提供），动态计费，输入 $1/1M、输出 $1/1M（用户提供）；注册送 50，每天签到 20（均为用户提供）。模型广场与价格接口需登录，未公开。",
-      registration: "GitHub 登录注册（走邀请链接）；邮箱与密码注册均关闭，有 Turnstile 验证。",
+        "站内名称 FreeGG（freegg.app），New API 程序，额度按美元显示，汇率 7.3。注册只走 GitHub OAuth，邮箱注册与密码注册均关闭，有 Turnstile 人机验证；GitHub 账号注册条件已放宽，近 30 天的账号即可注册（用户提供）。只有 gpt-6.1-sol 一个模型（用户提供），动态计费，输入 $1/1M、输出 $1/1M（用户提供）；注册送 50，每天签到 20（均为用户提供）。模型广场与价格接口需登录，未公开。",
+      registration: "GitHub 登录注册（近 30 天账号即可，走邀请链接）；邮箱与密码注册均关闭，有 Turnstile 验证。",
       signupBonus: "50（用户提供）",
       dailyCheckin: "每天 20（用户提供）",
       models: "只有 gpt-6.1-sol：动态计费，输入 $1/1M、输出 $1/1M（用户提供）",
       experience: "注册送 50、每天签到 20；只有 gpt-6.1-sol，输入/输出均 $1/1M（均为用户提供）",
-      caveat: "注册赠送、签到金额、可用模型与 GitHub 账号年限要求均为用户提供，以站内实际显示为准。模型广场与价格接口需登录，未公开。",
-      benefits: ["公益站", "GitHub 注册", "只有 gpt-6.1-sol", "注册送 50", "每天签到 20"],
+      caveat: "注册赠送、签到金额、可用模型与 GitHub 账号注册条件均为用户提供，以站内实际显示为准。模型广场与价格接口需登录，未公开。",
+      benefits: ["公益站", "近 30 天 GitHub 账号可注册", "只有 gpt-6.1-sol", "注册送 50", "每天签到 20"],
       url: "https://freegg.app/sign-up?aff=Ynwv",
       tone: "active",
     },
