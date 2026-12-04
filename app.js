@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-04",
+  lastUpdated: "2026-12-05",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -26,6 +26,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "回声API",
     "生图小站",
     "OmniAi",
     "雍和AI",
@@ -441,6 +442,28 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-05 00:00",
+      addedAt: "2026-12-05",
+      updatedAt: "2026-12-05",
+      updateNote: "新收录：公益站，注册送 20、签到 1，gemini-3.8-flash 0.2 一次（均为用户提供，与站方公告和公开价目一致）。",
+      kind: "公益站 / 注册送 20 / 签到 1 / gemini-3.8-flash",
+      name: "回声API",
+      summary:
+        "公益站，注册送 20、每日签到 1，gemini-3.8-flash 0.2 一次（均为用户提供，与站方公告、公开价目一致）。额度按自定义货币小海螺 🐚 显示；仅限邀请链接注册，需邮箱验证。",
+      details:
+        "站内名称回声（echoapi.net，公告自称回声⭑API），New API 程序，额度按自定义货币小海螺 🐚 显示（站内 10 🐚 = 1 美元额度）。注册送 20、每日签到 1、gemini-3.8-flash 0.2 一次均为用户提供，与站方公告和公开价目一致：公开价目里 [官逆]gemini-3.8-flash 按次计费 0.2 🐚/次，同价的还有 [抗截断][官逆]gemini-3.8-flash。邮箱注册，需邮箱验证，仅限邀请链接注册，无 GitHub / Linux DO / Telegram 登录，无 Turnstile 人机验证。站方公告：每邀请一位，对方首次成功调用后可在「签到抽奖」页领 15 🐚 和 5 积分；Q 群 1138661745；接入地址 https://api.echoapi.net/v1。公开价目共 107 个模型（Gemini 3.x / 4.x、GPT-6.x、grok-4.x、kiro Claude、DeepSeek 及生图、视频模型），公开可见的分组只有回声标准（1 倍），公告称试用可走「公益」线路。",
+
+      registration: "邮箱注册，需邮箱验证，仅限邀请链接注册（走邀请链接）。",
+      signupBonus: "20（用户提供）",
+      dailyCheckin: "1（用户提供）",
+      models: "gemini-3.8-flash 0.2 一次（用户提供；公开价目为 [官逆]gemini-3.8-flash 按次 0.2）；公开价目共 107 个模型，回声标准组 1 倍",
+      experience: "注册送 20、签到 1；gemini-3.8-flash 0.2 一次（均为用户提供），注册送的 20 够调用 100 次",
+      caveat: "注册赠送、签到与模型价格为用户提供，以站内实际显示为准。额度是站内自定义货币小海螺 🐚，10 🐚 = 1 美元额度（站内汇率设置）。按次价与邀请奖励为站方口径，可能随时调整。",
+      benefits: ["公益站", "邮箱注册", "注册送 20", "每日签到 1", "gemini-3.8-flash 0.2 一次", "邀请得 15"],
+      url: "https://echoapi.net/sign-up?aff=obUx",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-04 00:00",
       addedAt: "2026-12-04",

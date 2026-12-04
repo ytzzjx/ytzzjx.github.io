@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "回声API": {
+    name: "EchoAPI",
+    kind: "Public service / 20 on registration / 1 daily check-in / gemini-3.8-flash",
+    updateNote: "New listing: a public service granting 20 on registration with a daily check-in of 1, and gemini-3.8-flash at 0.2 per call (all per user report, matching the operator notice and public price list).",
+    summary: "A public service granting 20 on registration and 1 per daily check-in, with gemini-3.8-flash at 0.2 per call (all per user report, matching the operator notice and public price list). Credit is displayed in the custom currency 小海螺 (small conch shells); registration is by invite link only, with email verification.",
+    details:
+      "The service calls itself 回声 (echoapi.net, styled 回声⭑API in its notice) and runs on New API, displaying credit in the custom currency 小海螺 (10 shells = 1 USD of credit on the service). The 20 on registration, the daily check-in of 1, and gemini-3.8-flash at 0.2 per call are all per user report and match the operator notice and public price list: the list bills [官逆]gemini-3.8-flash per request at 0.2 a call, with [抗截断][官逆]gemini-3.8-flash at the same price. Registration is by email with email verification, invite link only, with no GitHub / Linux DO / Telegram login and no Turnstile captcha. Operator notice: for each invitee, the inviter can claim 15 shells and 5 points on the check-in lottery page after the invitee's first successful API call; QQ group 1138661745; API base https://api.echoapi.net/v1. The public price list covers 107 models (Gemini 3.x / 4.x, GPT-6.x, grok-4.x, kiro Claude, DeepSeek, plus image and video models), with Echo Standard as the only publicly listed group at 1x; the notice says trial use can go through the Public Welfare line.",
+    registration: "Email registration with email verification, invite link only (use the referral link).",
+    signupBonus: "20 (per user report)",
+    dailyCheckin: "1 (per user report)",
+    models: "gemini-3.8-flash at 0.2 per call (per user report; the public price list bills [官逆]gemini-3.8-flash per request at 0.2); 107 models on the public price list, Echo Standard group at 1x",
+    experience: "20 on registration and 1 per daily check-in; gemini-3.8-flash at 0.2 per call (all per user report); the 20 sign-up credit covers 100 calls",
+    caveat: "The sign-up credit, check-in amount, and model price are per user report — confirm them on the service. Credit is the service's own custom currency; 10 shells = 1 USD of credit (the service's exchange setting). Per-call prices and referral rewards are operator figures and can change.",
+    benefits: ["Public service", "Email registration", "20 on registration", "1 per daily check-in", "gemini-3.8-flash at 0.2 per call", "15 per referral"],
+  },
   "生图小站": {
     name: "Image Gen Station",
     kind: "Public image generation / 10 on registration / 3 image models",
