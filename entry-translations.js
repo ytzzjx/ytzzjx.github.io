@@ -2,6 +2,22 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "生图小站": {
+    name: "Image Gen Station",
+    kind: "Public image generation / 10 on registration / 3 image models",
+    updateNote: "New listing: a public image-generation service granting 10 on registration; gpt-image-2 at 0.002, gpt-image-2.5 at 0.003, and gpt-image-2.6 at 0.0035 per call (model prices from the public price list, sign-up credit per user report).",
+    summary: "A public image-generation service granting 10 on registration (per user report). It carries only 3 image models billed per request: gpt-image-2 at 0.002, gpt-image-2.5 at 0.003, and gpt-2.6 at 0.0035 per call (from the public price list). QQ email registration only (per the operator notice); credit is displayed in CNY.",
+    details:
+      "The service calls itself 生图小站 (llm.lyzm.xyz), runs on New API as a public image-generation service, and displays credit in CNY. Registration grants 10 (per user report). The model plaza lists 3 image models, all billed per request: gpt-image-2 at 0.002 yuan, gpt-image-2.5 at 0.003 yuan, and gpt-image-2.6 at 0.0035 yuan per call, with the default group at 1x and endpoints supporting both image-generation and the openai protocol (/v1/images/generations and /v1/chat/completions). Operator notices: QQ email registration only; each referral pays 5 credit (enough for about 2,500 images), with the invite link under Console-Wallet; QQ group 1128392648. Registration has a Turnstile check and no GitHub / Linux DO / Telegram login.",
+    registration: "QQ email registration only, with email verification and a Turnstile check (through the referral link).",
+    signupBonus: "10 (per user report)",
+
+    dailyCheckin: "Unconfirmed",
+    models: "3 image models billed per request: gpt-image-2 at 0.002, gpt-image-2.5 at 0.003, and gpt-image-2.6 at 0.0035 yuan per call (public price list)",
+    experience: "10 on registration; 3 image models from 0.002 per call (sign-up credit per user report)",
+    caveat: "The 10 sign-up credit is per user report — confirm it on the service. QQ email registration only (per the operator notice). Per-call prices follow the public price list and can change. The 5-credit referral reward and image-count estimate are operator figures.",
+    benefits: ["Public image generation", "QQ email registration", "10 on registration", "gpt-image-2 at 0.002 per call", "5 credit per referral"],
+  },
   "OmniAi": {
     name: "OmniAi",
     kind: "Public service / 1888 credit on registration / 1x GPT",

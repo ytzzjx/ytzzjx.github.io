@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-03",
+  lastUpdated: "2026-12-04",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -26,6 +26,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "生图小站",
     "OmniAi",
     "雍和AI",
     "甜橙派",
@@ -441,7 +442,28 @@ const siteConfig = {
   ],
   entries: [
     {
-      publishedAt: "2026-12-02 00:00",
+      publishedAt: "2026-12-04 00:00",
+      addedAt: "2026-12-04",
+      updatedAt: "2026-12-04",
+      updateNote: "新收录：公益生图站，注册送 10，gpt-image-2 0.002/次、2.5 0.003/次、2.6 0.0035/次（模型价格为站内公开价目，注册赠送为用户提供）。",
+      kind: "公益生图 / 注册送 10 / 3 个生图模型",
+      name: "生图小站",
+      summary:
+        "公益生图站，注册送 10（用户提供）。只有 3 个生图模型，按次计费：gpt-image-2 0.002/次、gpt-image-2.5 0.003/次、gpt-image-2.6 0.0035/次（站内公开价目）。仅限 QQ 邮箱注册（站方公告），额度按人民币显示。",
+      details:
+        "站内名称生图小站（llm.lyzm.xyz），New API 程序，公益生图站，额度按人民币显示。注册送 10（用户提供）。模型广场公开 3 个生图模型，全部按次计费：gpt-image-2 ¥0.002/次、gpt-image-2.5 ¥0.003/次、gpt-image-2.6 ¥0.0035/次，default 组 1 倍，端点支持 image-generation 与 openai 协议（/v1/images/generations 与 /v1/chat/completions）。站方公告：仅开放 QQ 邮箱注册；每邀请一位返 5 额度（可生成约 2500 张图），邀请链接在控制台-钱包；QQ 交流群 1128392648。注册有 Turnstile 人机验证，无 GitHub / Linux DO / Telegram 登录。",
+
+      registration: "仅限 QQ 邮箱注册，需邮箱验证，有 Turnstile 验证（走邀请链接）。",
+      signupBonus: "10（用户提供）",
+      dailyCheckin: "待确认",
+      models: "3 个生图模型按次计费：gpt-image-2 ¥0.002/次、gpt-image-2.5 ¥0.003/次、gpt-image-2.6 ¥0.0035/次（站内公开价目）",
+      experience: "注册送 10；3 个生图模型，最低 0.002/次（注册赠送为用户提供）",
+      caveat: "注册赠送 10 为用户提供，以站内实际显示为准。仅限 QQ 邮箱注册（站方公告）。按次价为站内公开价目，可能随时调整。邀请返利 5 额度与可生成张数为站方口径。",
+      benefits: ["公益生图", "QQ 邮箱注册", "注册送 10", "gpt-image-2 0.002/次", "邀请返 5 额度"],
+      url: "https://llm.lyzm.xyz/sign-up?aff=T3T2",
+      tone: "active",
+    },
+    {      publishedAt: "2026-12-02 00:00",
       addedAt: "2026-12-02",
       updatedAt: "2026-12-02",
       updateNote: "新收录：公益站，注册送 1888 额度，1x GPT 为 gpt-6.2-astra 与 gpt-6.2-sol，智力正常、除了慢没有区别（均为用户提供）。",
