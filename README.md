@@ -23,7 +23,7 @@
 | OpenMinds 公益站 | 公益站，**每日额度 $200，可用 gpt-6.1-sol、gpt-6-astra**（均为用户提供）。邮箱注册，需邮箱验证，仅限白名单邮箱后缀，有 Turnstile 验证；支付入口关闭。站内有「每日领取」页，额度次日 0 点（北京时间）恢复。 | [注册](https://openminds.one/register?aff=A5AUQBJN3W7C) |
 | 回声API | 公益站，**注册送 20、每日签到 1；gemini-3.8-flash 0.2 一次**（均为用户提供，与站内公开价目、站方公告一致）。额度按自定义货币小海螺 🐚 显示（10 🐚 = 1 美元额度）。**仅限邀请链接注册**，邮箱注册需验证；邀请一位得 15，Q 群 1138661745。 | [注册](https://echoapi.net/sign-up?aff=obUx) |
 | 生图小站 | 公益生图站，**注册送 10**（用户提供）。只有 **3 个生图模型按次计费：gpt-image-2 ¥0.002/次、2.5 ¥0.003/次、2.6 ¥0.0035/次**（站内公开价目）。**仅限 QQ 邮箱注册**（站方公告），有 Turnstile 验证；额度按人民币显示。邀请一位返 5 额度，QQ 群 1128392648。 | [注册](https://llm.lyzm.xyz/sign-up?aff=T3T2) |
-| OmniAi | 公益站，**注册送 1888 额度；1x GPT 为 gpt-6.2-astra 与 gpt-6.2-sol，智力正常，除了慢没有区别**（均为用户提供）。邮箱注册、无需邮箱验证；支付入口关闭。邀请码从 TG 机器人 t.me/OmniAI_cc_Assistant_Bot 获取。 | [注册](https://sub.omniai.cc/) |
+| OmniAi | 公益站，**注册送 1888 额度；1x GPT 为 gpt-6.2-astra 与 gpt-6.2-sol，智力正常，除了慢没有区别**（均为用户提供）。邮箱注册、无需邮箱验证；支付入口关闭；站内有「每日签到」页。邀请码从 TG 机器人 t.me/OmniAI_cc_Assistant_Bot 获取。 | [注册](https://sub.omniai.cc/register?aff=5KXXJPVT9LY9) |
 | 雍和AI | 公益站，鸡蛋分组。**注册送 100；ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM 模型**（均为用户提供）。邮箱注册、需邮箱验证；接入 https://a.12300.top/v1，模型广场需登录。智汇AI旗下中转站，联系 QQ 2161674593。 | [注册](https://a.12300.top/register?aff=DDCLFK5ECQPK) |
 | 甜橙派 | 公益站，按鸡蛋对待、**用完就丢**。**注册送 100 额度，无签到；[曲奇]gemini-4-hydrogen 4 额度一次**（均为用户提供）。邮箱注册、需邮箱验证；额度按自定义货币 🍊 显示，充值比例 1:100 🍊。95 个模型、14 个分组均 1 倍。 | [注册](https://i.orangepie.org/sign-up?aff=dHKQ) |
 | 风辞云 | 公益站，**注册送 13.7、签到 0.1-0.6**（均为用户提供）。**现在只有 kimi 模型**（用户提供）。邮箱注册、需邮箱验证；模型广场已开启。由原 acf.xydaim.cn 更名换域名而来，旧域名已停用。 | [注册](https://ezch.xydaim.cn/register?aff=2C2NQZ3PEQ7F) |
