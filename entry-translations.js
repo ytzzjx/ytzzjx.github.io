@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "OpenMinds 公益站": {
+    name: "OpenMinds",
+    kind: "Public service / $200 daily quota / GPT",
+    updateNote: "New listing: a public service with a $200 daily quota for gpt-6.1-sol and gpt-6-astra (all per user report).",
+    summary: "A public service with a $200 daily quota for gpt-6.1-sol and gpt-6-astra (all per user report). Email registration with verification, limited to whitelisted email suffixes, plus a Turnstile check; payments are disabled.",
+    details:
+      "The service calls itself OpenMinds 公益站 (openminds.one), subtitled Codex (GPT) daily free quota; the public config shows payments and subscriptions disabled and the model plaza not public. The $200 daily quota covers gpt-6.1-sol and gpt-6-astra (all per user report). The site has a daily claim page (visible after login), and the terms say every user has free quota each day, recovering at 0:00 Beijing time once used up. Registration is by email with email verification, limited to whitelisted email suffixes (Gmail, QQ, 163, 126, yeah.net, Foxmail, Outlook, Hotmail, Live, iCloud, me, Yahoo, Proton, Sina, Aliyun), with a Turnstile captcha, no GitHub / Linux DO or other third-party login, and no password reset. Terms: for personal coding use with Codex CLI, Claude Code, and Gemini CLI only; reselling, sharing keys, and batch or automated abuse are banned. Telegram channel t.me/openminds_one; operator email admin@openminds.one.",
+    registration: "Email registration with verification, limited to whitelisted email suffixes (common providers such as Gmail, QQ, 163, Outlook, and iCloud), plus a Turnstile check (use the referral link).",
+    signupBonus: "Unconfirmed",
+    dailyCheckin: "$200 daily quota (per user report)",
+    models: "gpt-6.1-sol and gpt-6-astra (per user report); the model plaza is not public",
+    experience: "$200 daily quota; gpt-6.1-sol and gpt-6-astra (all per user report)",
+    caveat: "The daily quota and models are per user report — confirm them on the service. Quota recovers at 0:00 Beijing time, and the service is provided free as-is and may change, be limited, or stop. The privacy notice says requests and model responses are stored and used to evaluate and improve model results, so do not put keys, passwords, or other sensitive data in requests. The terms allow personal coding use only and ban reselling, sharing keys, and abuse.",
+    benefits: ["Public service", "$200 daily quota", "gpt-6.1-sol", "gpt-6-astra", "Email registration", "Payments disabled"],
+  },
   "回声API": {
     name: "EchoAPI",
     kind: "Public service / 20 on registration / 1 daily check-in / gemini-3.8-flash",

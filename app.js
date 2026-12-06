@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-05",
+  lastUpdated: "2026-12-06",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -26,6 +26,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "OpenMinds 公益站",
     "回声API",
     "生图小站",
     "OmniAi",
@@ -442,6 +443,28 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-06 00:00",
+      addedAt: "2026-12-06",
+      updatedAt: "2026-12-06",
+      updateNote: "新收录：公益站，每日额度 $200，可用 gpt-6.1-sol、gpt-6-astra（均为用户提供）。",
+      kind: "公益站 / 每日额度 $200 / GPT",
+      name: "OpenMinds 公益站",
+      summary:
+        "公益站，每日额度 $200，可用 gpt-6.1-sol、gpt-6-astra（均为用户提供）。邮箱注册，需邮箱验证，仅限白名单邮箱后缀，有 Turnstile 验证；支付入口关闭。",
+      details:
+        "站内名称 OpenMinds 公益站（openminds.one），副标题「Codex（GPT）每日免费额度」；公开配置显示支付、订阅入口关闭，模型广场未公开。每日额度 $200，可用 gpt-6.1-sol、gpt-6-astra（均为用户提供）。站内设有「每日领取」页（登录后可见）；站方条款写每人每天有免费额度，用完次日 0 点（北京时间）恢复。邮箱注册，需邮箱验证，仅限白名单邮箱后缀（Gmail、QQ、163、126、yeah.net、Foxmail、Outlook、Hotmail、Live、iCloud、me、Yahoo、Proton、新浪、阿里云），有 Turnstile 人机验证，无 GitHub / Linux DO 等第三方登录，未开放密码找回。站方条款：仅供个人使用 Codex CLI、Claude Code、Gemini CLI 编程，禁止倒卖、共享 key、批量或自动化刷量。TG 频道 t.me/openminds_one，站长邮箱 admin@openminds.one。",
+
+      registration: "邮箱注册，需邮箱验证，仅限白名单邮箱后缀（Gmail、QQ、163、Outlook、iCloud 等常见邮箱），有 Turnstile 验证（走邀请链接）。",
+      signupBonus: "待确认",
+      dailyCheckin: "每日额度 $200（用户提供）",
+      models: "gpt-6.1-sol、gpt-6-astra（用户提供）；模型广场未公开",
+      experience: "每日额度 $200；gpt-6.1-sol、gpt-6-astra（均为用户提供）",
+      caveat: "每日额度与模型为用户提供，以站内实际显示为准。额度每天 0 点（北京时间）恢复，服务按现状免费提供，可能调整、限量或停止。站方隐私说明会保存你发出的请求与模型返回内容并用于评估、改进模型效果，请求里不要放密钥、密码等敏感信息。条款限定个人编程使用，禁止倒卖、共享 key 与刷量。",
+      benefits: ["公益站", "每日额度 $200", "gpt-6.1-sol", "gpt-6-astra", "邮箱注册", "支付入口关闭"],
+      url: "https://openminds.one/register?aff=A5AUQBJN3W7C",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-05 00:00",
       addedAt: "2026-12-05",
