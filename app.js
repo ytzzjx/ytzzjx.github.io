@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-06",
+  lastUpdated: "2026-12-08",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -32,7 +32,6 @@ const siteConfig = {
     "OmniAi",
     "雍和AI",
     "甜橙派",
-    "风辞云",
     "Yezi API",
     "渡舟AI",
     "南源API",
@@ -133,6 +132,27 @@ const siteConfig = {
   // 已失效的站点搬到这里：页面不再渲染，但数据完整保留，万一恢复就把对象移回 entries
   // 并把名字加回 displayOrder。英文文案仍留在 entryTranslations 里，不用来回搬。
   archivedEntries: [
+    {
+      archivedAt: "2026-12-08",
+      archivedReason: "站点已下线（用户提供），恢复时间未知；已从在线列表下架并移入失效区，恢复后需重新核实。",
+      publishedAt: "2026-11-26 00:00",
+      addedAt: "2026-11-22",
+      updatedAt: "2026-12-08",
+      updateNote: "站点已下线（用户提供），已从在线列表下架并移入失效区。",
+      kind: "已下线 / 等待恢复",
+      name: "风辞云",
+      summary: "站点已下线（用户提供），已移入失效区。此前为公益站，注册送 13.7、签到 0.1-0.6，仅有 kimi 模型（均为用户提供）。",
+      details: "站点已下线（用户提供），恢复时间未知。下线前的历史信息：站内名称风辞云（ezch.xydaim.cn），AI API Gateway 中转；首页公开配置显示邮箱注册需验证、无 GitHub / Linux DO / Google 登录、无 Turnstile 验证，模型广场已开启、支付入口开启，邀请返利开启。注册送 13.7，签到 0.1-0.6，现在只有 kimi 模型（均为用户提供）；本站由易辞寻（acf.xydaim.cn）更名并更换域名而来，原域名已停用。完整模型清单与倍率待确认。 恢复后需重新核实注册、福利和模型。",
+      registration: "站点已下线；原为邮箱注册，需邮箱验证（走邀请链接）。",
+      signupBonus: "原为 13.7（用户提供）",
+      dailyCheckin: "原为 0.1-0.6（用户提供）",
+      models: "原为仅有 kimi 模型（用户提供）；当前站点已下线，恢复后需重新核实",
+      experience: "站点已下线，恢复时间未知",
+      caveat: "站点已下线（用户提供），恢复时间未知；已从在线列表下架并移入失效区，恢复后需重新核实。 此前的注册赠送、签到与模型信息均为下线前口径。",
+      benefits: ["已下线", "原注册送 13.7", "原签到 0.1-0.6", "原仅 kimi 模型"],
+      url: "https://ezch.xydaim.cn/register?aff=2C2NQZ3PEQ7F",
+      tone: "caution",
+    },
     {
       archivedAt: "2026-09-09",
       archivedReason: "站点暂时无法使用，已从在线推荐下架并移入失效区；恢复后需重新核实注册、福利、模型与倍率。",
@@ -571,26 +591,6 @@ const siteConfig = {
       caveat: "按鸡蛋对待：只薅注册送的免费额度，用完就丢，付费体验没验证过，充值请谨慎。注册赠送、无签到与模型价格均为用户提供，以站内实际显示为准；公开价目里 [曲奇]gemini-4-hydrogen 标为按次计费，与用户口径 4 额度一次不一致时以站内为准。分组倍率均为 1 倍，可能随时调整。",
       benefits: ["公益站", "鸡蛋福利", "邮箱注册", "注册送 100 额度", "无签到", "曲奇 gemini-4-hydrogen"],
       url: "https://i.orangepie.org/sign-up?aff=dHKQ",
-      tone: "active",
-    },
-    {      publishedAt: "2026-11-26 00:00",
-      addedAt: "2026-11-22",
-      updatedAt: "2026-11-26",
-      updateNote: "站点由易辞寻（acf.xydaim.cn）更名换域名而来；注册送 13.7、签到 0.1-0.6，现在只有 kimi 模型（均为用户提供）。",
-      kind: "公益站 / 注册送 13.7 / 签到 0.1-0.6 / 只有 kimi",
-      name: "风辞云",
-      summary:
-        "公益站，注册送 13.7，签到 0.1-0.6（均为用户提供）。现在只有 kimi 模型（用户提供）。邮箱注册，需邮箱验证；模型广场已开启。",
-      details:
-        "站内名称风辞云（ezch.xydaim.cn），AI API Gateway 中转；首页公开配置显示邮箱注册需验证、无 GitHub / Linux DO / Google 登录、无 Turnstile 验证，模型广场已开启、支付入口开启，邀请返利开启。注册送 13.7，签到 0.1-0.6，现在只有 kimi 模型（均为用户提供）；本站由易辞寻（acf.xydaim.cn）更名并更换域名而来，原域名已停用。完整模型清单与倍率待确认。",
-      registration: "邮箱注册，需邮箱验证（走邀请链接）。",
-      signupBonus: "13.7（用户提供）",
-      dailyCheckin: "0.1-0.6（用户提供）",
-      models: "现在只有 kimi 模型（用户提供）；完整模型清单与倍率待确认",
-      experience: "注册送 13.7、签到 0.1-0.6；目前只有 kimi 模型（均为用户提供）",
-      caveat: "注册赠送、签到金额与模型清单均为用户提供，以站内实际显示为准。目前只有 kimi 模型为当前口径，站方可能随时增加模型。公开价格接口 404，模型广场需登录，倍率与货币单位未核实，待确认。",
-      benefits: ["公益站", "邮箱注册", "注册送 13.7", "签到 0.1-0.6", "只有 kimi 模型"],
-      url: "https://ezch.xydaim.cn/register?aff=2C2NQZ3PEQ7F",
       tone: "active",
     },
     {
