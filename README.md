@@ -2,7 +2,7 @@
 
 > 阅读英文版：[English](./README_EN.md)
 
-整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务。
+整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务；带鸡蛋标记的站本质是付费站，展示在公益区。
 
 **[打开导航](https://ytzzjx.github.io/)** · [Claude 公益 API](https://ytzzjx.github.io/topics/claude/) · [每日签到与免费额度](https://ytzzjx.github.io/topics/daily-checkin/) · [邮箱注册与账号绑定条件](https://ytzzjx.github.io/topics/registration/)
 
@@ -16,7 +16,7 @@
 
 ## 现在开放注册的站点
 
-以下是我当前整理出的仍可注册站点，最近更新过的排在前面，SeekAI 垫底。完整列表和最新状态以页面展示为准。
+以下是我当前整理出的仍可注册站点，最近更新过的排在前面，SeekAI 垫底。完整列表和最新状态以页面展示为准。带鸡蛋标记的站本质是付费站，只是展示在公益区，只薅免费额度即可，充值请谨慎。
 
 | 站点 | 简介 | 直达 |
 | --- | --- | --- |
@@ -24,21 +24,21 @@
 | 回声API | 公益站，**注册送 20、每日签到 1；gemini-3.8-flash 0.2 一次**（均为用户提供，与站内公开价目、站方公告一致）。额度按自定义货币小海螺 🐚 显示（10 🐚 = 1 美元额度）。**仅限邀请链接注册**，邮箱注册需验证；邀请一位得 15，Q 群 1138661745。 | [注册](https://echoapi.net/sign-up?aff=obUx) |
 | 生图小站 | 公益生图站，**注册送 10**（用户提供）。只有 **3 个生图模型按次计费：gpt-image-2 ¥0.002/次、2.5 ¥0.003/次、2.6 ¥0.0035/次**（站内公开价目）。**仅限 QQ 邮箱注册**（站方公告），有 Turnstile 验证；额度按人民币显示。邀请一位返 5 额度，QQ 群 1128392648。 | [注册](https://llm.lyzm.xyz/sign-up?aff=T3T2) |
 | OmniAi | 公益站，**注册送 1888 额度；1x GPT 为 gpt-6.2-astra 与 gpt-6.2-sol，智力正常，除了慢没有区别**（均为用户提供）。邮箱注册、无需邮箱验证；支付入口关闭；站内有「每日签到」页。邀请码从 TG 机器人 t.me/OmniAI_cc_Assistant_Bot 获取。 | [注册](https://sub.omniai.cc/register?aff=5KXXJPVT9LY9) |
-| 雍和AI | 公益站，鸡蛋分组。**注册送 100；ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM 模型**（均为用户提供）。邮箱注册、需邮箱验证；接入 https://a.12300.top/v1，模型广场需登录。智汇AI旗下中转站，联系 QQ 2161674593。 | [注册](https://a.12300.top/register?aff=DDCLFK5ECQPK) |
-| 甜橙派 | 公益站，按鸡蛋对待、**用完就丢**。**注册送 100 额度，无签到；[曲奇]gemini-4-hydrogen 4 额度一次**（均为用户提供）。邮箱注册、需邮箱验证；额度按自定义货币 🍊 显示，充值比例 1:100 🍊。95 个模型、14 个分组均 1 倍。 | [注册](https://i.orangepie.org/sign-up?aff=dHKQ) |
+| 雍和AI | 付费站（鸡蛋，展示在公益区）。**注册送 100；ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM 模型**（均为用户提供）。邮箱注册、需邮箱验证；接入 https://a.12300.top/v1，模型广场需登录。智汇AI旗下中转站，联系 QQ 2161674593。 | [注册](https://a.12300.top/register?aff=DDCLFK5ECQPK) |
+| 甜橙派 | 付费站，按鸡蛋对待、**用完就丢**（展示在公益区）。**注册送 100 额度，无签到；[曲奇]gemini-4-hydrogen 4 额度一次**（均为用户提供）。邮箱注册、需邮箱验证；额度按自定义货币 🍊 显示，充值比例 1:100 🍊。95 个模型、14 个分组均 1 倍。 | [注册](https://i.orangepie.org/sign-up?aff=dHKQ) |
 | Yezi API | 公益站，**GitHub 注册，注册送 3、签到 3-6**（均为用户提供）。**不准破甲**（用户提供）。公开接口 404，货币单位、模型清单与倍率未核实。 | [注册](https://ai.yezi.help:2053/register?lottery_invite=b298cb1d22459ccfb2bbaddd218cb115f32605e9592f5b5275c5fa50f7da1207) |
-| 渡舟AI | 公益站，**超级大鸡蛋**（用户提供）。**新福利公告：注册送 5 刀（每账号限领一次），邀请有效用户送 3 刀（被邀请人充值满 1 刀或实际用满 1 刀，同步到账，仅限活动期间）**（用户提供）。此前进群送 30、邀请送 10、拉 5 人有签到、开业充一送一等口径待核实；GPT 倍率 0.05（用户提供）。仅 GitHub 注册；联系 QQ 202227370。模型广场与价格接口未公开。 | [注册](https://duzhouai.ccwu.cc/register?aff=UXDLBD783ZYB) |
+| 渡舟AI | 付费站，**超级大鸡蛋**（用户提供，展示在公益区）。**新福利公告：注册送 5 刀（每账号限领一次），邀请有效用户送 3 刀（被邀请人充值满 1 刀或实际用满 1 刀，同步到账，仅限活动期间）**（用户提供）。此前进群送 30、邀请送 10、拉 5 人有签到、开业充一送一等口径待核实；GPT 倍率 0.05（用户提供）。仅 GitHub 注册；联系 QQ 202227370。模型广场与价格接口未公开。 | [注册](https://duzhouai.ccwu.cc/register?aff=UXDLBD783ZYB) |
 | 南源API | 公益站，**注册送 40、签到 10-30，ds4.1 按次 0.2**（均为用户提供）。**注册比较麻烦**（用户提供，具体流程待确认）。公开接口返回 403，注册方式、模型清单与倍率未核实。 | [注册](https://api.nanyuanapi.com/sign-up?aff=iAy9) |
 | TheFirstSnow | 公益站，**注册送 2.5 元、签到 0.5**（均为用户提供）。邮箱注册、需邮箱验证，**仅限 QQ 邮箱**（QQ号@qq.com）。公开价目 **17 个模型**，default 1 倍、开业福利组 0.5 倍，含 gemini-4-argon / 3.8-flash、claude-opus-5-5、gpt-6.2-astra / 6.2-sol、deepseek-v4.1-flash。邀请双方各得 0.5 元、上不封顶；站方公告另写注册得 2 元（以用户 2.5 为准）。 | [注册](https://thefirstsnow.top/sign-up?aff=cUwo) |
 | Zenshi | 公益社区，Faiths GO 的配套社区（也列有 LULUX Labs 生态）。**每日登录抽奖、发帖额外额度**（均为用户提供）；页面实测**每日首帖 +¥3**，审核通过后自动发给已绑定的 FaithsGo 账户，每个北京时间自然日限领一次。社区站，不直接提供 API 调用；领奖需先绑定 FaithsGo。 | [注册](https://zenshi.pages.dev/login?invite=HFB6B9DV&next=/forum) |
 | Faiths GO | 公益站，**注册送 10、签到 5、抽奖 5-100，国模正价**（均为用户提供）。**需加 QQ 群 732249109，生成验证码后 @FaithsGo 发送完成绑定**（群号与流程来自站内页面）。邮箱注册、需邮箱验证；额度按人民币显示。19 个模型，default 与 vip 两组均 1 倍。 | [注册](https://faithsgo.pages.dev/?ref=LK1e) |
-| 芋头饭 API | 公益站，按鸡蛋对待，**注册送 150、无签到**（均为用户提供）。**[自营]gemini-4-hydrogen-c 4 元一次**（用户提供）。公开价目 **54 个模型**，default 与 vip 两组均 1 倍，含 Claude 与 Gemini 多个前缀分组。邮箱注册、需邮箱验证；额度按美元显示。 | [注册](https://api.yutou.fun/sign-up?aff=Bzvp) |
-| kevo | 公益站，按鸡蛋对待，**注册送 5、无签到**（均为用户提供）。**GPT 倍率最低 0.05**（用户提供；站方公告称 GPT 特惠不降智分组 0.055x）。进 QQ 群 835662486 绑定再得 5 刀（站方公告）；gpt 6.2 已上架、价格同官方。邮箱注册、需邮箱验证、有 Turnstile、支持 GitHub 登录；仅面向中国大陆以外地区用户（站方公告）。 | [注册](https://ai.xiaowumin.top/sign-up?aff=bWUy) |
+| 芋头饭 API | 付费站，按鸡蛋对待（展示在公益区），**注册送 150、无签到**（均为用户提供）。**[自营]gemini-4-hydrogen-c 4 元一次**（用户提供）。公开价目 **54 个模型**，default 与 vip 两组均 1 倍，含 Claude 与 Gemini 多个前缀分组。邮箱注册、需邮箱验证；额度按美元显示。 | [注册](https://api.yutou.fun/sign-up?aff=Bzvp) |
+| kevo | 付费站，按鸡蛋对待（展示在公益区），**注册送 5、无签到**（均为用户提供）。**GPT 倍率最低 0.05**（用户提供；站方公告称 GPT 特惠不降智分组 0.055x）。进 QQ 群 835662486 绑定再得 5 刀（站方公告）；gpt 6.2 已上架、价格同官方。邮箱注册、需邮箱验证、有 Turnstile、支持 GitHub 登录；仅面向中国大陆以外地区用户（站方公告）。 | [注册](https://ai.xiaowumin.top/sign-up?aff=bWUy) |
 | MyAPI公益 | 公益站，**注册送 100**（用户提供）。**进 QQ 群 714847682 绑定**（用户提供，站内副标题同为加QQ群：714847682）；**分组 10 倍不降智、1 倍降智**（用户提供）；**群内可每天签到**（用户提供）。邮箱注册、需邮箱验证；接入 http://free.myaiapi.site:8080/v1（仅 HTTP）；额度按美元显示。模型广场未公开。 | [注册](http://free.myaiapi.site:8080/register?aff=KNKXN62DPJ98) |
 | 少十元 | 公益站，**注册送 8888 额度，每天签到 6666-8888 额度**（均为站方公告，用户提供口径为 8000 多）。**注册后必须进 QQ 群 365617773 艾特机器人发「绑定 用户名」，绑定成功后才能登录站点**（站方公告）。公开价目 **37 个模型**，全部按次计费，default 与 vip 两组均 1 倍；按次价 5-3000 额度（模型名 [N] 前缀），含 gemini-3.8-flash、gemini-4-argon / carbon / hydrogen、gpt-6-astra / 6.1-sol、deepseek-v4-pro、glm-5.3、kimi-k3、grok-4.7 等。邮箱注册、需设置密码、无需邮箱验证；接入 https://shaoshiyuan.xyz/v1。邀请奖：被邀请人得 8888、邀请人得 12888（需完成 QQ 绑定并登录后才发放）。**站方公告：还在调整测试，稳定性可能有点差**。 | [注册](https://shaoshiyuan.xyz/sign-up?aff=asgD) |
-| Moto API | 公益站，按鸡蛋对待。**进群 1135947685 发 ID 送 1 刀，拉 1 人送 1 刀**（均为用户提供）。**GPT 目前倍率 0.01x，DeepSeek 免费**（用户提供）。邮箱注册、需邮箱验证、有 Turnstile 验证；额度按美元显示。模型广场未公开。 | [注册](https://motoapi.com/sign-up?aff=JHXX) |
+| Moto API | 付费站，按鸡蛋对待（展示在公益区）。**进群 1135947685 发 ID 送 1 刀，拉 1 人送 1 刀**（均为用户提供）。**GPT 目前倍率 0.01x，DeepSeek 免费**（用户提供）。邮箱注册、需邮箱验证、有 Turnstile 验证；额度按美元显示。模型广场未公开。 | [注册](https://motoapi.com/sign-up?aff=JHXX) |
 | Huan api | 公益站，**注册送 40、签到 0.7**（均为用户提供）。公开价目 **202 个模型**，分组倍率 default 0.02、高速日卡 0.2、Gemini 0.25、废物分组 0.5、渠道2 0.56、高速分组 0.8、超高速分组 0.88、硅基流动 / vip 1，含 gpt-6.1-sol / terra、claude-opus-5-5、gemini-3.8-flash、deepseek-v4.1-flash-1017 与大量开源权重模型。邮箱注册、需邮箱验证；额度按自定义货币 🍀 显示。**站内渠道显示为红是没开定时探针，不代表渠道不可用**（用户提供）。 | [注册](https://api.novalyte.cn/sign-up?aff=aLgj) |
-| Axo AI | 公益站，按鸡蛋对待，**注册送 2，进群联系群主领 3，一共 5**（均为用户提供）。**有 0.03 倍率不降智 GPT**（用户提供，站方公告称「GPT-不降智-特价 0.03x 持续供给」）。**无签到**（用户提供）。公开价目 **25 个模型**，分组倍率 GPT-不降智-特价 0.03、deepseek 0.12、Claude-Kiro-正价 0.35、Gemini UItra 0.45、Claude-企业 0.5、CCMax 0.9、GPT-不降智 0.2、GPT-官方 / GPT企业-稳定-不降智 0.3、生图 1。邮箱（需邮箱验证）/ GitHub / Linux DO 登录；额度按人民币显示。群 149635520、群主 QQ 1439346723。 | [注册](https://axoai.cc/sign-up?aff=QDqX) |
+| Axo AI | 付费站，按鸡蛋对待（展示在公益区），**注册送 2，进群联系群主领 3，一共 5**（均为用户提供）。**有 0.03 倍率不降智 GPT**（用户提供，站方公告称「GPT-不降智-特价 0.03x 持续供给」）。**无签到**（用户提供）。公开价目 **25 个模型**，分组倍率 GPT-不降智-特价 0.03、deepseek 0.12、Claude-Kiro-正价 0.35、Gemini UItra 0.45、Claude-企业 0.5、CCMax 0.9、GPT-不降智 0.2、GPT-官方 / GPT企业-稳定-不降智 0.3、生图 1。邮箱（需邮箱验证）/ GitHub / Linux DO 登录；额度按人民币显示。群 149635520、群主 QQ 1439346723。 | [注册](https://axoai.cc/sign-up?aff=QDqX) |
 | 星驰API公益站 | 公益站，**先注册站再加 TG 群**。**首次加群送 1000 元兑换码**；每邀请一位好友进群再私聊机器人可再领一次，**上不封顶**；发送 /start 也能再领一次（均为用户提供）。现有 **gpt-6.1-sol，0.5 倍率**（用户提供）。邮箱注册、无需邮箱验证、有 Turnstile 验证；支付入口关闭。TG 机器人 t.me/xingchi66bot（有点卡）。 | [注册](https://xingchiapi.com/register?aff=6F9G3HF4B8W6) |
 | FreeGG | 公益站，**GitHub 注册（近 30 天账号即可），只有 gpt-6.1-sol（动态计费，输入/输出均 $1/1M），注册送 50，每天签到 20**（均为用户提供）。只走 GitHub OAuth，邮箱与密码注册均关闭，有 Turnstile 验证；额度按美元显示。模型广场与价格接口需登录，未公开。 | [注册](https://freegg.app/sign-up?aff=Ynwv) |
 | AgentRouter | 注册送 75 刀、每日签到 25 刀；**现在只有 gpt-6.2-astra 与 gpt-6.2-sol 两个模型，走 Azure 渠道、不降智**（用户提供）。GitHub 老号或 Linux Do 账号；国内打不开原站可直接走国内入口，无需代理。 | [注册](https://agentrouter.org/register?aff=i3Xz) / [国内入口](https://ps.air-outer.com/register?aff=i3Xz) |
@@ -47,9 +47,9 @@
 | EazyData API | 公益站，**注册送 50**（用户提供）。可用 **gemini-3.8-flash** 与 **deepseek-v4.1-flash-1017**（用户提供）。公开价目 **132 个模型**，default 1 倍、vip 0.9、svip 0.8；gemini-3.8-flash 0.375 倍（补全 5 倍、缓存 0.1）、deepseek-v4.1-flash-1017 0.5 倍（补全 4 倍、缓存 0.02），三组均可用。邮箱注册、需邮箱验证、有点选验证码；额度按美元显示。无签到（用户提供）。**有模型破甲提示词注入，不要在隐私和安全的场所使用**（用户提供）。 | [注册](https://eazydata.org/sign-up?aff=goIo) |
 | 万家灯火 | 公益站，**用链接注册送 1、进群 1064350952 绑定再送 2，合计 3 刀；群内签到改为充值 10 刀后解锁**（用户提供）。**有 0.08 倍不降智 GPT**（用户提供）。公开价目 **26 个国产模型**（DeepSeek / GLM / Kimi / Qwen / 混元 / MiMo / MiniMax），按量与按次两套价格：DeepSeek V4 flash 系列输入 0.2/输出 0.8 或 0.01/次，glm-5.3 输入 1.6/输出 5.6，kimi-k3 输入 4/输出 20。注册限 QQ / 126 / Gmail 邮箱，额度按人民币显示。 | [注册](https://wjapi.vip/register?aff=ZJFB7ZVSEMYJ) |
 | Dubhe Free API | 公益站，**262 个模型，倍率极低**，default 与 vip 两组均 1 倍。gpt-6-sol / gpt-6.1-sol / gpt-6-astra 与 claude-opus-4-6 / claude-fable-5 均 0.00375，gemini-4-argon 0.0001，kimi-k3 0.001，glm-5.3-flash 0.0000075；另有 [free] 前缀模型倍率 0.25。邮箱注册，有签到。注册赠送与签到金额待确认。页脚称公益项目、不保证 SLA。 | [注册](https://ai.skill.wales/sign-up?aff=jqc8) |
-| 稳token | 付费站，按鸡蛋归入公益区。**注册送 3 米额度、无签到**（用户提供）。只用 **gemini-3.8-flash 0.0035/次**（限时特惠一周）与 **gemini-4-argon-count 0.08/次**；**不要使用站内其他模型**，外国模型按人民币倍率计价、不值（用户提供）。广场 102 个模型，额度按人民币显示。QQ 群 418438107 / 1127420849。 | [注册](https://api.wentoken.si/sign-up?aff=HMTK) |
+| 稳token | 付费站（鸡蛋，展示在公益区）。**注册送 3 米额度、无签到**（用户提供）。只用 **gemini-3.8-flash 0.0035/次**（限时特惠一周）与 **gemini-4-argon-count 0.08/次**；**不要使用站内其他模型**，外国模型按人民币倍率计价、不值（用户提供）。广场 102 个模型，额度按人民币显示。QQ 群 418438107 / 1127420849。 | [注册](https://api.wentoken.si/sign-up?aff=HMTK) |
 | Jasper | 公益站，**免费模型多**（用户提供）。**149 个模型**：Unlimited 组 0 倍 59 个、Free 组 0.01 倍 9 个（deepseek-v4-flash、glm-5.3-flash、step-5-preview、claude-opus-5-5-web 等）；额度按自定义货币 ✦ 显示。邮箱或 GitHub 注册。注册赠送与签到金额待确认。页脚声明仅面向海外华人、中国大陆请勿使用。 | [注册](https://api.yjs.im/sign-up?aff=5uGC) |
-| 芙卡卡の小食堂 | 公益站，**注册送的额度能用 150 次 gemini-3.8-flash、无签到**（用户提供）。当鸡蛋福利用，用完就扔。模型广场 **64 个模型**，分组倍率均 1 倍；额度按自定义货币 🍭 显示。 | [注册](https://api.fuka.win/sign-up?aff=Erxa) |
+| 芙卡卡の小食堂 | 付费站（鸡蛋，展示在公益区），**注册送的额度能用 150 次 gemini-3.8-flash、无签到**（用户提供）。当鸡蛋福利用，用完就扔。模型广场 **64 个模型**，分组倍率均 1 倍；额度按自定义货币 🍭 显示。 | [注册](https://api.fuka.win/sign-up?aff=Erxa) |
 | 大白饭 | 公益站，**注册送 1、签到 0.5 左右**（用户提供）。**61 个模型**，NIM 英伟达免费模型组 0 倍、default 0.08、gemini 0.12；**最近每天限制 100 个注册**（用户提供）。QQ 群 1078089816。 | [注册](https://newapi.hkkkj.qzz.io/sign-up?aff=SrUj) |
 | 猫のAPI | 公益站，**模型免费**。登录后模型广场现为 8 个模型，输入/输出/缓存读取价格均显示 $0：claude-opus-5-5、gpt-6.1-sol、gpt-6.1-terra、gpt-5.2、kimi-k3、kimi-k3.1-pro、deepseek-flash（V4.1 Flash 1017）、glm-5.2、sensenova-6.8-flash-lite。注册送 0.1（用户提供）。 | [注册](https://www.catpawrouter.com/sign-up?aff=YugA) |
 | 玖观API | 公益站，**注册送 3**（用户提供）。**339 个模型**，按量 172 个、按次 167 个；**多个 0.001 倍限时免费分组**（DeepSeek/GLM/Kimi 免费使用、Gemini 2.5 flash 免费使用、小克 Claude 限时活动）。QQ 群 498648355。 | [注册](https://jiuguan.cloud/sign-up?aff=PvxS) |
@@ -92,6 +92,10 @@
 | 咕嘎咕嘎 | 微信注册，签到约 1 元临时额度，每月底清空。含 Gemini-3.7-Flash、GLM-5.3-Flash、GPT-5.6-sol、GPT-Image-2、Grok-4.6、Qwen3.8-Flash；价格为 1/1/0.1（输入/输出/缓存）。 | [注册](https://ai.xmiaom.com/sign-up?aff=04Qy) |
 | AnyRouter | 邀请注册送 100、每日签到 25；GPT-5.6-sol 支持 1M 上下文。Linux Do 二级或 edu.cn 邮箱。 | [注册](https://anyrouter.top/register?aff=LJPP) |
 | TokenForge（tokengate） | **已恢复正常，每日签到 20 刀，仍是这里主要的 Claude Opus 5 线路。** 账号被站方清空过，**需要重新注册**。此前实测的注入（模型被锁成只用英文回答）没有复测，第一次调用时用中文问一句自己验一下。 | [注册](https://tokenforge.ai.studio/sign-up?aff=iheu) |
+| DZH Smart AI | **付费站（鸡蛋，展示在公益区），注册送 0.1，有不降智 GPT，QQ 群 613833653 经常发红包**（用户提供）。**0.08 倍不降智 astra，缓存命中 80% 左右**；**AWS Bedrock 0.4 倍**（用户提供）。ChatGPT-PRO企业 组 0.18 倍，站方标注 gpt-6-astra、gpt-6.1-sol 不降智 100%；ChatGPT-PRO稳定 0.05 倍标注 90%+。**无签到**；每日抽奖 $0-1，需当日消费后才能参与，充值只增加次数。88 个模型，另有 Claude / Gemini / DeepSeek / grok / Kimi 与生图。 | [注册](https://dzhsmartai.com/register?aff=Y9UH5YBU33UB) |
+| Prime Relay | **付费站（鸡蛋，展示在公益区），一个密钥接 Claude、GPT、Gemini 等主流模型，倍率公开**：GPT 福利组 0.015、Claude 福利组 0.02、DeepSeek 0.015、Kimi 0.025、Grok / Gemini 0.015。QQ 邮箱注册；**拉新福利：邀请好友注册并进 QQ 群，双方各得 $10 额度（每账号最多邀请 10 人）**；**充值 1:10**；签到 $1-3/天（需先累计充值满 5 元且当日调用一次）。12 个分组 36 个模型，含 Claude opus 5-5、GPT 5.6 系列、Grok 4.6、Kimi K3 与 gpt-image 生图。 | [注册](https://www.primerelay.online/register?aff=W24WQGYYH84S) |
+| Joja Token | **付费新站（鸡蛋，展示在公益区），走邀请链接注册送 1 刀**；**0.25 倍率不降智 GPT**（用户提供）。8 个 GPT 系模型（5.5、5.6-terra/sol/luna、6-sol/luna/astra、6.1-sol）另有 gpt-image 生图，额度按美元显示。邮箱验证或 GitHub 登录，有人机验证；**无每日签到**。 | [注册](https://jojatoken.com/sign-up?aff=kdie) |
+| SheApi | **付费站（鸡蛋，展示在公益区），注册送 1、签到 0.2 左右。** 33 个模型 13 个分组：**cc-max 满血且带防封微注入**、gpt-max 满血官 key、pro 号池、**grok 不降智**；**plus_0720 倍率 0.04** 最便宜，deepseek / glm / kimi 0.07，另有 gpt-image-2 生图（0.04 每张）。**注册只支持 QQ 邮箱**，禁止跑蒸馏。 | [注册](https://www.sheapi.top/sign-up?aff=moEE) |
 | Nofx | 注册链接注册送 20，**加入 Discord 另送 5**，每天可签到 5（签到上限 50），GPT-5.6-sol 可用且倍率 0.6x；站内没找到充值入口，已归到公益区。 | [注册链接](https://nofx.one/zh-CN/sign-in?ref=PWF8Z79Q) |
 | Rinko NAI 生图公益站 | 专注 API 生图，使用 NAI Diffusion 模型；每日签到 25 代币，带作品广场。 | [注册](https://nai.rinko.ai/sign-up?aff=OQhG) |
 | 北执半公益站 | 半公益站，仅支持主流邮箱注册，有统一 OpenAI 格式接口，签到额度较多，含 Gemini 新模型和 Claude。已更换域名，**现已支持 https 访问**。 | [注册](https://beizhi.dedyn.io/sign-up?aff=hk5Q) |
@@ -102,7 +106,7 @@
 
 ## 需要付费的站点
 
-以下站点都需要充值才能持续使用，注册赠送只够试用。页面上切到「付费」标签就是这一批。
+以下站点都需要充值才能持续使用，注册赠送只够试用。页面上切到「付费」标签看到的就是这一批；带鸡蛋标记的站本质也是付费站，但展示在公益区，不在付费标签里。
 
 > **充值前先看这条**：最近 GPT 风控比较严，降智很影响体验。建议优先选有降智检测或者有说明的站点；实在不行，充值前先让模型画一个鹈鹕骑自行车的 SVG 自测一下，别钱白花了还没推进进度。
 
@@ -113,18 +117,14 @@
 | 梦幻API | **付费站，008 倍、80 缓存，GPT 全模型不降智**（用户提供）。 | [注册](https://mhapi.net/register?aff=MPFATHYUYACF) |
 | beiluoxi | **付费站，GPT 007 不降智**（用户提供）。 | [注册](https://beiluoxi.ccwu.cc/register?aff=EKZSES6FNVPX) |
 | 秋刀鱼 | **付费酒馆站，注册送 2.5，没有签到**（用户提供）。**重点：argon 0.02/次**（用户提供），适合酒馆场景；邮箱注册，额度按自定义货币 🐟️ 显示。 | [注册](https://qiudaoy.com/sign-up?aff=V9zw) |
-| DZH Smart AI | **付费站，注册送 0.1，有不降智 GPT，QQ 群 613833653 经常发红包**（用户提供）。**0.08 倍不降智 astra，缓存命中 80% 左右**；**AWS Bedrock 0.4 倍**（用户提供）。ChatGPT-PRO企业 组 0.18 倍，站方标注 gpt-6-astra、gpt-6.1-sol 不降智 100%；ChatGPT-PRO稳定 0.05 倍标注 90%+。**无签到**；每日抽奖 $0-1，需当日消费后才能参与，充值只增加次数。88 个模型，另有 Claude / Gemini / DeepSeek / grok / Kimi 与生图。 | [注册](https://dzhsmartai.com/register?aff=Y9UH5YBU33UB) |
-| Prime Relay | **付费站，一个密钥接 Claude、GPT、Gemini 等主流模型，倍率公开**：GPT 福利组 0.015、Claude 福利组 0.02、DeepSeek 0.015、Kimi 0.025、Grok / Gemini 0.015。QQ 邮箱注册；**拉新福利：邀请好友注册并进 QQ 群，双方各得 $10 额度（每账号最多邀请 10 人）**；**充值 1:10**；签到 $1-3/天（需先累计充值满 5 元且当日调用一次）。12 个分组 36 个模型，含 Claude opus 5-5、GPT 5.6 系列、Grok 4.6、Kimi K3 与 gpt-image 生图。 | [注册](https://www.primerelay.online/register?aff=W24WQGYYH84S) |
 | STA1N API | **付费酒馆站、源头站**（用户提供）。**QQ 邮箱注册送 30 🍪**；按次计费：**Claude Opus 5-5 1.6🍪/次**、Sonnet 5 1.1🍪/次、Gemini 3.8 Flash 0.22🍪/次（1🍪≈¥0.1）。含 Claude（Kiro 渠道）、Gemini 3.1-3.8、DeepSeek、Kimi-K3、GLM、豆包、NAI 生图等 **115 个模型**。**三万人福利：限时免费领 500🍪 订阅（两天，含全部 Gemini 与特价 DeepSeek）**。**站方禁止拿邀请链接拉陌生人，核实即永久封号**。 | [注册](https://cdn.sta1n.cn/sign-up?aff=7zlp) |
 | Aotera | **付费站，Plus 分组 0.1 倍率不降智 GPT**（Pro 0.17、Pro 500 0.24）；7 个模型全是 GPT 系。邮箱验证加人机验证注册。**无签到**（原开业第一天签到送 6 已取消）。开业活动：进群人数每到一个阶段领红包（以群内公告和站内为准）。 | [注册](https://aotera.cc/sign-up?aff=NYYY) |
 | Edge API | **付费站，走 aff 注册送 0.1、进群由管理发给 1**；有 **0.07 倍率的不降智 GPT**（用户提供）。额度按人民币显示，邮箱验证注册。 | [注册](https://ai.lffm.cn/sign-up?aff=Xw7r) |
-| SheApi | **付费站，注册送 1、签到 0.2 左右。** 33 个模型 13 个分组：**cc-max 满血且带防封微注入**、gpt-max 满血官 key、pro 号池、**grok 不降智**；**plus_0720 倍率 0.04** 最便宜，deepseek / glm / kimi 0.07，另有 gpt-image-2 生图（0.04 每张）。**注册只支持 QQ 邮箱**，禁止跑蒸馏。 | [注册](https://www.sheapi.top/sign-up?aff=moEE) |
 | zquant | **付费站，本人充值 20 多。** 倍率约 0.15，有 GPT 全模型和 Grok，**GPT 不降智**。**这家带降智检测**：最近 GPT 风控比较严，降智很影响体验，**使用前先看站内降智雷达**；进 QQ 群 738420477 可领 1 块钱试用，**国庆活动期间充值 1:1.1**；站内还有签到，每次 0.1-1 刀，但现在需要充值满 20 才能签到。 | [注册](https://sub2api.zquant.site/register?aff=Y2YY4BZ5MSD4) |
 | AbinAPI | **需进官方 QQ 群 547911817 领注册金。** Grok Heavy 倍率 **0.08**，其他模型也有，但这个倍率更低且好用；签到 **0.1-0.5 元**。 | [注册](https://www.abinapi.com/register?aff=Q8KA3A9E6CBR) |
 | Xingya | 付费代币站，注册领试吃 50 芽点，邀请好友注册并加入 QQ 群再送 80 芽点，每日签到 20-50 芽点；**签到需先进 QQ 群，在群精华里取签到码**。充值比例 1:100，按次计费约 4 代币/请求，含小克与 Gemini 新模型。 | [注册](https://xingya.site/sign-up?aff=SV10) |
 | Hubway | 老牌中转，本人充值 50 长期自用；注册并进群送 10，充值比例 1:10，标示倍率约 0.6 但**实际约 0.06**。 | [注册](https://hubway.cc/register?aff=H8ET6TLL4AEP) |
 | AIHub | 本人实测，聚合多家上游可自选渠道，**渠道异常时自动切换**，适合持续工作；进群送 10 刀，L 站好评再送 10 刀，最低倍率 0.06。**进群还能看到各个渠道的智力状态**，挑渠道前可以先看一眼，避开正在降智或掺水的渠道。 | [站点](https://aihub.top/) |
-| Joja Token | **付费新站，走邀请链接注册送 1 刀**；**0.25 倍率不降智 GPT**（用户提供）。8 个 GPT 系模型（5.5、5.6-terra/sol/luna、6-sol/luna/astra、6.1-sol）另有 gpt-image 生图，额度按美元显示。邮箱验证或 GitHub 登录，有人机验证；**无每日签到**。 | [注册](https://jojatoken.com/sign-up?aff=kdie) |
 
 ## 暂停注册的站点
 

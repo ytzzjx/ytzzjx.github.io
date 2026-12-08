@@ -66,9 +66,9 @@ window.entryTranslationsData = {
   },
   "雍和AI": {
     name: "Yonghe AI",
-    kind: "Public service / egg / 100 on registration / 0.3x budget groups",
-    updateNote: "New listing: a public service (egg group) granting 100 on registration, with ds 0.3 jailbroken, Kimi at 0.3x, and GLM models at 0.3x (all per user report).",
-    summary: "A public service in the egg group, granting 100 on registration (per user report). ds 0.3 jailbroken, Kimi at 0.3x, and GLM models at 0.3x (all per user report). Email registration with email verification; endpoint https://a.12300.top/v1, model plaza enabled.",
+    kind: "Paid service / egg / 100 on registration / 0.3x budget groups",
+    updateNote: "New listing: a paid service (egg, shown in the public section) granting 100 on registration, with ds 0.3 jailbroken, Kimi at 0.3x, and GLM models at 0.3x (all per user report).",
+    summary: "A paid service (egg, shown in the public section), granting 100 on registration (per user report). ds 0.3 jailbroken, Kimi at 0.3x, and GLM models at 0.3x (all per user report). Email registration with email verification; endpoint https://a.12300.top/v1, model plaza enabled.",
     details:
       "The service calls itself Yonghe AI (a.12300.top), subtitled a relay under Zhihui AI, running an AI API gateway. Registration uses email with email verification and no GitHub / Linux DO / Google login or Turnstile; registration grants 100 (per user report). ds 0.3 jailbroken, Kimi at 0.3x, and GLM models at 0.3x (all per user report). The model plaza is enabled but requires login, so the full list and rates are unconfirmed; the public status/pricing/notice endpoints all return 404. Endpoint https://a.12300.top/v1, contact QQ 2161674593 from the site config.",
     registration: "Register with an email address and email verification through the referral link.",
@@ -78,13 +78,13 @@ window.entryTranslationsData = {
     models: "ds 0.3 jailbroken, Kimi at 0.3x, and GLM models at 0.3x (all per user report); the full list and rates are unconfirmed",
     experience: "100 on registration; ds 0.3 jailbroken, Kimi 0.3x, GLM 0.3x (all per user report)",
     caveat: "Egg group (named by the user): only the free sign-up credit has been claimed, the paid experience is unverified, so top up with caution. The sign-up credit and group rates are per user report — confirm them on the service. The public endpoints return 404, so the full model list and currency unit are unverified.",
-    benefits: ["Public service", "Egg credit", "Email registration", "100 on registration", "ds 0.3 jailbroken", "0.3x Kimi / GLM"],
+    benefits: ["Paid service (egg)", "Egg credit", "Email registration", "100 on registration", "ds 0.3 jailbroken", "0.3x Kimi / GLM"],
   },
   "甜橙派": {
     name: "Sweet Orange Pie",
-    kind: "Public service / egg / 100 credit on registration / Cookie gemini-4-hydrogen",
-    updateNote: "New listing: a public service treated as an egg and discarded after use, granting 100 credit on registration with no check-in; the Cookie gemini-4-hydrogen costs 4 credit per call (all per user report).",
-    summary: "A public service treated as an egg and discarded after use. It grants 100 credit on registration with no check-in (both per user report), and the Cookie gemini-4-hydrogen costs 4 credit per call (per user report). Email registration with email verification; credit uses the custom currency orange.",
+    kind: "Paid service / egg / 100 credit on registration / Cookie gemini-4-hydrogen",
+    updateNote: "New listing: a paid service (egg, shown in the public section) treated as an egg and discarded after use, granting 100 credit on registration with no check-in; the Cookie gemini-4-hydrogen costs 4 credit per call (all per user report).",
+    summary: "A paid service (egg, shown in the public section) treated as an egg and discarded after use. It grants 100 credit on registration with no check-in (both per user report), and the Cookie gemini-4-hydrogen costs 4 credit per call (per user report). Email registration with email verification; credit uses the custom currency orange.",
     details:
       "The service calls itself Sweet Orange Pie (i.orangepie.org), runs on New API, and displays credit in the custom currency orange; the operator notice says the top-up rate is 1:100. Registration uses email with email verification and no GitHub / Linux DO / Telegram login or Turnstile captcha. It grants 100 credit on registration with no check-in, and the user names the Cookie gemini-4-hydrogen at 4 credit per call (all per user report); treat it as an egg and discard it after use. The model plaza lists 95 models across 14 groups (Cookie, Pancake, King Cake, Raspberry Financier, and more), all at 1x, and the public price list marks the Cookie gemini-4-hydrogen as billed per request.",
     registration: "Register with an email address and email verification through the referral link.",
@@ -94,7 +94,7 @@ window.entryTranslationsData = {
     models: "Cookie gemini-4-hydrogen at 4 credit per call (per user report); the plaza lists 95 models across 14 groups, all at 1x",
     experience: "100 credit on registration with no check-in; the Cookie gemini-4-hydrogen at 4 credit per call (all per user report); treat it as an egg and discard after use",
     caveat: "Treated as an egg: only the free sign-up credit has been claimed, it is discarded after use, the paid experience is unverified, so top up with caution. The sign-up credit, the lack of a check-in, and the model price are all per user report — confirm them on the service; the public price list marks the Cookie gemini-4-hydrogen as per-request billing, and any conflict follows the service. All group rates are 1x and can change.",
-    benefits: ["Public service", "Egg credit", "Email registration", "100 credit on registration", "No check-in", "Cookie gemini-4-hydrogen"],
+    benefits: ["Paid service (egg)", "Egg credit", "Email registration", "100 credit on registration", "No check-in", "Cookie gemini-4-hydrogen"],
   },
   "风辞云": {
     name: "Fengciyun",
@@ -130,9 +130,9 @@ window.entryTranslationsData = {
   },
   "渡舟AI": {
     name: "Duzhou AI",
-    kind: "Public service / egg / 5 yuan on registration / 3 yuan per valid referral",
+    kind: "Paid service / egg / 5 yuan on registration / 3 yuan per valid referral",
     updateNote: "New welfare notice: 5 yuan on registration (once per account) and 3 yuan per valid referral (the invitee must top up or use at least 1 yuan, credited at the same time, promo period only); the former 30 for joining the group and 10 per referral are pending verification (per user report).",
-    summary: "A public service treated as an egg, per user report. New welfare notice: 5 yuan on registration (once per account) and 3 yuan per valid referral — the invitee must top up at least 1 yuan or actually use at least 1 yuan of credit; rewards are credited at the same time and only during the promo period. The former 30 yuan for joining the group, 10 yuan per referral, a check-in after five referrals, and a buy-one-get-one opening promo are pending verification. GitHub registration.",
+    summary: "A paid service (egg, shown in the public section) treated as an egg, per user report. New welfare notice: 5 yuan on registration (once per account) and 3 yuan per valid referral — the invitee must top up at least 1 yuan or actually use at least 1 yuan of credit; rewards are credited at the same time and only during the promo period. The former 30 yuan for joining the group, 10 yuan per referral, a check-in after five referrals, and a buy-one-get-one opening promo are pending verification. GitHub registration.",
     details:
       "The service calls itself Duzhou AI (duzhouai.ccwu.cc), an AI API gateway; its public homepage config shows GitHub-only registration, with referral rewards, check-in, redemption codes, and payments enabled, and the model plaza disabled. New welfare notice (per user report): welfare one, 5 yuan on registration, claimable after signing up, once per account; welfare two, 3 yuan for each valid referral — a valid invitee must top up at least 1 yuan or actually use at least 1 yuan of credit, and the reward is credited at the same time, only during the promo period. Former figures were 5 on registration, 30 for joining the group (the operator said it would be sent the next morning), 10 per referral, GPT at 0.05x, a check-in after five referrals, and a buy-one-get-one opening promo; anything inconsistent with the new notice is pending verification. Contact QQ 202227370 from the site config. The model plaza and pricing endpoint are not public, so the model list is unconfirmed.",
     registration: "GitHub registration only (through the referral link).",
@@ -142,7 +142,7 @@ window.entryTranslationsData = {
     models: "GPT at 0.05x (per user report); the model plaza and pricing endpoint are not public, so the list is unconfirmed",
     experience: "5 yuan on registration and 3 yuan per valid referral (per user report); GPT at 0.05x",
     caveat: "A big egg per user report: only the free credit has been claimed, the paid experience is unverified, so top up with caution. New welfare notice: 5 yuan on registration once per account and 3 yuan per valid referral (the invitee must top up or use at least 1 yuan), credited at the same time and only during the promo period; confirm amounts on the service. The former 30 for joining the group, 10 per referral, check-in after five referrals, and buy-one-get-one opening promo conflict with the new notice and are pending verification. The model plaza and pricing endpoint are not public; GPT at 0.05x is per user report.",
-    benefits: ["Public service", "Egg credit", "5 yuan on registration", "3 yuan per valid referral", "Credited at the same time", "GPT at 0.05x"],
+    benefits: ["Paid service (egg)", "Egg credit", "5 yuan on registration", "3 yuan per valid referral", "Credited at the same time", "GPT at 0.05x"],
   },
   "南源API": {
     name: "Nanyuan API",
@@ -228,9 +228,9 @@ window.entryTranslationsData = {
   },
   "芋头饭 API": {
     name: "Yutoufan API",
-    kind: "Public service / egg / 150 on registration / gemini-4-hydrogen-c at 4 yuan per call",
-    updateNote: "New listing: a public service (egg group) granting 150 on registration with no check-in; the self-operated gemini-4-hydrogen-c costs 4 yuan per call (all per user report).",
-    summary: "A public service treated as an egg, granting 150 on registration with no check-in (both per user report). The self-operated gemini-4-hydrogen-c costs 4 yuan per call (per user report). The public price list covers 54 models, with both the default and vip groups at 1x; credit is displayed in USD.",
+    kind: "Paid service / egg / 150 on registration / gemini-4-hydrogen-c at 4 yuan per call",
+    updateNote: "New listing: a paid service (egg, shown in the public section) granting 150 on registration with no check-in; the self-operated gemini-4-hydrogen-c costs 4 yuan per call (all per user report).",
+    summary: "A paid service (egg, shown in the public section) treated as an egg, granting 150 on registration with no check-in (both per user report). The self-operated gemini-4-hydrogen-c costs 4 yuan per call (per user report). The public price list covers 54 models, with both the default and vip groups at 1x; credit is displayed in USD.",
     details:
       "The service calls itself 芋头饭 API (api.yutou.fun), runs on New API, and displays credit in USD. Registration uses email with email verification and no GitHub / Linux DO / Telegram login or captcha; registration grants 150 and there is no check-in (both per user report). The user names the self-operated gemini-4-hydrogen-c at 4 yuan per call. The model plaza lists 54 models, with both the default and vip groups at 1x, covering the official-key / Kiro Claude line and the P / self-operated / APP / E Gemini lines, with per-call and expression billing side by side.",
     registration: "Register with an email address and email verification through the referral link.",
@@ -239,13 +239,13 @@ window.entryTranslationsData = {
     models: "The self-operated gemini-4-hydrogen-c at 4 yuan per call (per user report); the plaza lists 54 models, with both the default and vip groups at 1x, across several Claude and Gemini prefixed groups",
     experience: "150 on registration; the self-operated gemini-4-hydrogen-c at 4 yuan per call (both per user report)",
     caveat: "Treated as an egg: only the free sign-up credit has been claimed, the paid experience is unverified, so top up with caution. The sign-up credit, the lack of a check-in, and the model price are all per user report — confirm them on the service. Rates follow the public price list and can change.",
-    benefits: ["Public service", "Egg credit", "Email registration", "150 on registration", "gemini-4-hydrogen-c at 4 yuan per call", "54 models"],
+    benefits: ["Paid service (egg)", "Egg credit", "Email registration", "150 on registration", "gemini-4-hydrogen-c at 4 yuan per call", "54 models"],
   },
   "kevo": {
     name: "kevo",
-    kind: "Public service / egg / 5 on registration / GPT from 0.05x",
-    updateNote: "New listing: a public service (egg group) granting 5 on registration with no check-in; GPT starts at 0.05x (both per user report).",
-    summary: "A public service treated as an egg, granting 5 on registration with no check-in (both per user report). GPT starts at 0.05x (per user report; the operator notice says the GPT promo undumbed group is at 0.055x). It serves users outside mainland China only (per the operator notice).",
+    kind: "Paid service / egg / 5 on registration / GPT from 0.05x",
+    updateNote: "New listing: a paid service (egg, shown in the public section) granting 5 on registration with no check-in; GPT starts at 0.05x (both per user report).",
+    summary: "A paid service (egg, shown in the public section) treated as an egg, granting 5 on registration with no check-in (both per user report). GPT starts at 0.05x (per user report; the operator notice says the GPT promo undumbed group is at 0.055x). It serves users outside mainland China only (per the operator notice).",
     details:
       "The service calls itself kevo (ai.xiaowumin.top), runs on New API, and displays credit in USD at 1 USD = 500,000 quota with a 1:1 top-up rate (one yuan equals one dollar). Registration uses email with email verification and a Turnstile check, and GitHub login is supported; registration grants 5 (per user report; the operator notice says sign-up grants a $1 trial credit), and joining QQ group 835662486 and binding grants another 5 USD (per the operator notice). There is no check-in (per user report). GPT starts at 0.05x (per user report; the operator notice says the GPT promo undumbed group dropped to 0.055x), and gpt 6.2 is live at official pricing. Long-context requests (input over 272,000 tokens) are surcharged per official rules: 2x input and 1.5x output. Operator notices: top up via redemption codes at catfk.com/shop/BRJHTAPV; an IQ observation page at iq-ai.xiaowumin.top; servers are outside mainland China and the service is not provided to users in mainland China.",
     registration: "Register with an email address and email verification; registration has a Turnstile check and GitHub login is supported (through the referral link); joining QQ group 835662486 and binding grants another 5 USD.",
@@ -254,7 +254,7 @@ window.entryTranslationsData = {
     models: "GPT from 0.05x (per user report; the operator notice says the promo undumbed group is at 0.055x); gpt 6.2 is live at official pricing; the model plaza requires login and is not public",
     experience: "5 on registration; GPT from 0.05x (both per user report)",
     caveat: "Treated as an egg: only the free credit from registration and the group has been claimed, the paid experience is unverified, so top up with caution. The sign-up credit, the lack of a check-in, and the GPT rate are all per user report — confirm them on the service and in the group; the operator notice says $1 on sign-up, 5 USD for binding in the group, and 0.055x for the GPT promo undumbed group. The operator says it serves users outside mainland China only and does not provide service in mainland China.",
-    benefits: ["Public service", "Egg credit", "5 on registration", "GPT from 0.05x", "Another 5 USD for joining the group", "GitHub login"],
+    benefits: ["Paid service (egg)", "Egg credit", "5 on registration", "GPT from 0.05x", "Another 5 USD for joining the group", "GitHub login"],
   },
   "MyAPI公益": {
     name: "MyAPI Public",
@@ -288,9 +288,9 @@ window.entryTranslationsData = {
   },
   "Moto API": {
     name: "Moto API",
-    kind: "Public service / egg / 1 USD for sending your ID in the group / GPT at 0.01x",
-    updateNote: "New listing: a public service (egg group) granting 1 USD for sending your ID in the group and 1 USD per referral; GPT is currently at 0.01x and DeepSeek is free (all per user report).",
-    summary: "A public service treated as an egg. Join group 1135947685 and send your ID for 1 USD, and each referral pays 1 USD (both per user report). GPT is currently at 0.01x and DeepSeek is free (per user report). Credit is displayed in USD.",
+    kind: "Paid service / egg / 1 USD for sending your ID in the group / GPT at 0.01x",
+    updateNote: "New listing: a paid service (egg, shown in the public section) granting 1 USD for sending your ID in the group and 1 USD per referral; GPT is currently at 0.01x and DeepSeek is free (all per user report).",
+    summary: "A paid service (egg, shown in the public section) treated as an egg. Join group 1135947685 and send your ID for 1 USD, and each referral pays 1 USD (both per user report). GPT is currently at 0.01x and DeepSeek is free (per user report). Credit is displayed in USD.",
     details:
       "The service calls itself Moto API (motoapi.com), runs on New API, and displays credit in USD. Registration uses email with email verification and a Turnstile captcha, with no GitHub / Linux DO / Telegram login. Join QQ group 1135947685 and send your ID for 1 USD, and each referral pays 1 USD (both per user report); GPT is currently at 0.01x and DeepSeek is free (per user report). The operator notice says it unifies access to OpenAI, Claude, Gemini, and other model platforms and gives group 1135947685; the model plaza and pricing endpoint require login and are not public.",
     registration: "Register with an email address and email verification; registration has a Turnstile check (through the referral link); join group 1135947685 and send your ID for 1 USD.",
@@ -299,7 +299,7 @@ window.entryTranslationsData = {
     models: "GPT is currently at 0.01x and DeepSeek is free (both per user report); the model plaza is not public",
     experience: "1 USD for sending your ID in the group and 1 USD per referral; GPT at 0.01x and DeepSeek free (all per user report)",
     caveat: "Treated as an egg: only the free credit from the group and referrals has been claimed, the paid experience is unverified, so top up with caution. The credit amounts, the referral reward, and the GPT / DeepSeek prices are all per user report — confirm them on the service and in the group; the 0.01x GPT rate is a current snapshot and can change.",
-    benefits: ["Public service", "Egg credit", "1 USD for joining the group", "1 USD per referral", "GPT at 0.01x", "DeepSeek free"],
+    benefits: ["Paid service (egg)", "Egg credit", "1 USD for joining the group", "1 USD per referral", "GPT at 0.01x", "DeepSeek free"],
   },
   "Huan api": {
     name: "Huan api",
@@ -318,9 +318,9 @@ window.entryTranslationsData = {
   },
   "Axo AI": {
     name: "Axo AI",
-    kind: "Public service / 5 on registration / undumbed GPT at 0.03x",
-    updateNote: "New listing: a public service granting 2 on registration and another 3 for contacting the group owner in the group — 5 in total — with undumbed GPT at 0.03x and no check-in (all per user report).",
-    summary: "A public service granting 2 on registration and another 3 for contacting the group owner in the group — 5 in total (all per user report). It has undumbed GPT at 0.03x (per user report; the operator's notice says the GPT-undumbed promo group at 0.03x has continuous supply). No check-in. The public price list covers 25 models, and credit is displayed in CNY.",
+    kind: "Paid service / egg / 5 on registration / undumbed GPT at 0.03x",
+    updateNote: "New listing: a paid service (egg, shown in the public section) granting 2 on registration and another 3 for contacting the group owner in the group — 5 in total — with undumbed GPT at 0.03x and no check-in (all per user report).",
+    summary: "A paid service (egg, shown in the public section) granting 2 on registration and another 3 for contacting the group owner in the group — 5 in total (all per user report). It has undumbed GPT at 0.03x (per user report; the operator's notice says the GPT-undumbed promo group at 0.03x has continuous supply). No check-in. The public price list covers 25 models, and credit is displayed in CNY.",
     details:
       "The service calls itself Axo AI (axoai.cc), runs on New API, and displays credit in CNY. Registration supports email (with email verification), GitHub, and Linux DO login, with no Turnstile captcha; registration grants 2, and contacting the group owner in the group grants another 3 — 5 in total (both per user report). There is no check-in (per user report). The group is 149635520 and the group owner's QQ is 1439346723; the operator's notice says to join the group or contact that QQ and send your ID to claim test credit. The model plaza lists 25 models with group rates: GPT-undumbed promo 0.03, deepseek 0.12, Claude-Kiro 0.35, Gemini Ultra 0.45, Claude enterprise 0.5, image-1k 0.5, the two CCMax groups 0.9, GPT-undumbed 0.2, GPT official / GPT enterprise-stable-undumbed 0.3, and image 1. Coverage includes gpt-6.1-sol / terra / 6-astra / 6-sol, claude-opus-5-5 / fable-5, gemini-3.8-flash / 4-argon, deepseek-v4.1-flash / v4-pro, and the gpt-image-2 image series. Operator notices: the GPT-undumbed promo group at 0.03x has continuous supply; ccmax at 0.9x is fairly stable and can take volume; a Claude Cursor channel is live at full strength with no limits at 0.2x.",
     registration: "Register with email (email verification), GitHub, or Linux DO through the referral link; join group 149635520 and contact the group owner for another 3.",
@@ -329,7 +329,7 @@ window.entryTranslationsData = {
     models: "25 models with group rates: GPT-undumbed promo 0.03, deepseek 0.12, Claude-Kiro 0.35, Gemini Ultra 0.45, Claude enterprise 0.5, CCMax 0.9, GPT-undumbed 0.2, GPT official / GPT enterprise-stable-undumbed 0.3, image 1; covers gpt-6.1-sol / terra, claude-opus-5-5, gemini-3.8-flash / 4-argon, deepseek-v4.1-flash, and image models",
     experience: "5 in total on registration; undumbed GPT at 0.03x (both per user report)",
     caveat: "Treated as an egg: only the free credit from registration and the group has been claimed, the paid experience is unverified, so top up with caution. The sign-up credit and the 3 for contacting the group owner are per user report — confirm them on the service and in the group; group 149635520 and the group owner's QQ 1439346723 come from the operator's notice. The 0.03x rate is an in-site group price that the notice says has continuous supply, and it can change. There is no check-in (per user report).",
-    benefits: ["Public service", "Egg credit", "5 in total on registration", "Undumbed GPT at 0.03x", "25 models", "GitHub / Linux DO login"],
+    benefits: ["Paid service (egg)", "Egg credit", "5 in total on registration", "Undumbed GPT at 0.03x", "25 models", "GitHub / Linux DO login"],
   },
   "星驰API公益站": {
     name: "Xingchi API",
@@ -438,9 +438,9 @@ window.entryTranslationsData = {
   },
   "稳token": {
     name: "Wen Token",
-    kind: "Public service / 3 yuan on registration / egg",
+    kind: "Paid service / 3 yuan on registration / egg",
     updateNote: "New listing: a paid service filed under the public section as an egg. Sign-up grants 3 yuan; gemini-3.8-flash is 0.0035 per call and gemini-4-argon-count is 0.08 per call; do not use the other models on the site (per user report).",
-    summary: "A paid service filed under the public section as an egg, granting 3 yuan on sign-up with no check-in (per user report). Only use gemini-3.8-flash at 0.0035 per call and gemini-4-argon-count at 0.08 per call; do not use the other models.",
+    summary: "A paid service (egg, shown in the public section), granting 3 yuan on sign-up with no check-in (per user report). Only use gemini-3.8-flash at 0.0035 per call and gemini-4-argon-count at 0.08 per call; do not use the other models.",
     details:
       "The service calls itself 稳token (api.wentoken.si), runs on New API, and displays credit in CNY. Registration uses email with email verification and no GitHub / Linux DO / Telegram login or Turnstile captcha; sign-up grants 3 yuan of credit (per the operator's notice, matching the user's report) and there is no check-in. The model plaza lists 102 models. The user names only two worth using: gemini-3.8-flash at ¥0.0035 per call in the limited-time Gemini promo group (0.35x; the operator's notice says the promo started on November 4 and runs for one week), and gemini-4-argon-count at ¥0.08 per call in the Gemini per-call welfare group (1x). The operator's notice also says Gemini 3.8 flash and 4a stay at cost price permanently. The remaining groups (AWS Bedrock official key at 3.2x, CC Max enterprise-stable at 1.5x, default at 1x, GPT enterprise-stable at 0.3x, GPT image at 1x, and the flagship domestic-model group) price foreign models at a CNY multiplier, which the user explicitly says is not worth it — do not use them. Endpoint https://wentoken.si/v1; QQ groups 418438107 (group 2) and 1127420849 (group 3), WeChat support wxai2366.",
     registration: "Register with an email address and email verification through the referral link.",
@@ -483,9 +483,9 @@ window.entryTranslationsData = {
   },
   "芙卡卡の小食堂": {
     name: "Fukaka's Little Canteen",
-    kind: "Public service / 150 gemini-3.8-flash calls / no check-in / egg",
-    updateNote: "New listing: a public service whose sign-up credit covers 150 gemini-3.8-flash calls, with no check-in (per user report), treated as egg credit to use and discard.",
-    summary: "A public service whose sign-up credit covers 150 gemini-3.8-flash calls, with no check-in (per user report). Treat it as egg credit and discard it once spent. Credit is shown in the custom currency 🍭.",
+    kind: "Paid service / 150 gemini-3.8-flash calls / no check-in / egg",
+    updateNote: "New listing: a paid service (egg, shown in the public section) whose sign-up credit covers 150 gemini-3.8-flash calls, with no check-in (per user report), treated as egg credit to use and discard.",
+    summary: "A paid service (egg, shown in the public section) whose sign-up credit covers 150 gemini-3.8-flash calls, with no check-in (per user report). Treat it as egg credit and discard it once spent. Credit is shown in the custom currency 🍭.",
     details:
       "The service calls itself 芙卡卡の小食堂 (Fukaka AI, api.fuka.win), runs on New API, and displays credit in the custom currency 🍭. Registration uses email with email verification and no GitHub / Linux DO / Telegram login or Turnstile captcha; the sign-up credit covers 150 gemini-3.8-flash calls and there is no check-in (both per user report). The logged-in model plaza lists 64 models (34 Anthropic, 20 Google, 4 OpenAI, 3 DeepSeek, 3 Zhipu) across the default, Hakimi exclusive, Hakimi metered, Claude exclusive, and Claude metered groups, all shown at 1x; 26 are billed per token and 38 per request. Spot-checked prices: claude-4.x at 6 per request, claude-4.5/4.6 at 8 per request, a metered claude-4.5 at 100 input / 500 output / 10 cache per million, gemini-4-argon at 140 input / 700 output per million, and originali and deepseek at 1 per request. The footer says it is an independent third-party relay that does not take payment directly — top-ups go through redemption codes sold on third-party stores.",
     registration: "Register with an email address and email verification through the referral link.",
@@ -494,7 +494,7 @@ window.entryTranslationsData = {
     models: "The sign-up credit covers 150 gemini-3.8-flash calls (per user report). The plaza lists 64 models (34 Anthropic, 20 Google, 4 OpenAI, 3 DeepSeek, 3 Zhipu); default / Hakimi exclusive / Hakimi metered / Claude exclusive / Claude metered groups all at 1x; 38 per request and 26 per token. Spot checks: claude-4.x at 6 per request, claude-4.5/4.6 at 8, metered claude-4.5 at 100 input / 500 output, gemini-4-argon at 140 input / 700 output, deepseek at 1 per request",
     experience: "Sign-up credit covers 150 gemini-3.8-flash calls, with no check-in (per user report); treat it as egg credit and discard it once spent",
     caveat: "Treated as egg credit: only the free sign-up credit has been claimed, the paid experience is unverified, so top up with caution and discard it once spent. The 150 gemini-3.8-flash calls and the lack of a check-in are per user report — confirm them on the service. Other model prices are spot checks from the logged-in plaza and groups and prices can change, so confirm them on the service. Credit uses the custom currency 🍭.",
-    benefits: ["Public service", "Egg credit", "Email registration", "150 gemini-3.8-flash calls", "No check-in", "64 models", "Use and discard"],
+    benefits: ["Paid service (egg)", "Egg credit", "Email registration", "150 gemini-3.8-flash calls", "No check-in", "64 models", "Use and discard"],
   },
   "ZOO API": {
     name: "ZOO API",

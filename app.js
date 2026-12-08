@@ -129,6 +129,8 @@ const siteConfig = {
   // 「公益 / 付费」两个分区靠条目上的 pricing 字段区分：
   // 只有纯付费站要写 pricing: "paid"，不写就是公益区。半公益站（有免费额度、也能充值）
   // 归公益区，因为大家找它们是为了免费额度；但要在文案里说清充值部分。
+  // 鸡蛋站（egg: true）本质是付费站，同样写 pricing: "paid" 记录属性，
+  // 但展示分区由 entryPricing 强制归公益区，不按付费区渲染。
   // 已失效的站点搬到这里：页面不再渲染，但数据完整保留，万一恢复就把对象移回 entries
   // 并把名字加回 displayOrder。英文文案仍留在 entryTranslations 里，不用来回搬。
   archivedEntries: [
@@ -553,12 +555,13 @@ const siteConfig = {
     {      publishedAt: "2026-11-30 00:00",
       addedAt: "2026-11-30",
       updatedAt: "2026-11-30",
-      updateNote: "新收录：公益站（鸡蛋分组），注册送 100，ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM 模型（均为用户提供）。",
-      kind: "公益站 / 鸡蛋 / 注册送 100 / 0.3 倍低价组",
+      updateNote: "新收录：付费站（鸡蛋，展示在公益区），注册送 100，ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM 模型（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 注册送 100 / 0.3 倍低价组",
       name: "雍和AI",
       egg: true,
+      pricing: "paid",
       summary:
-        "公益站，鸡蛋分组，注册送 100（用户提供）。ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM 模型（均为用户提供）。邮箱注册，需邮箱验证；接入地址 https://a.12300.top/v1，模型广场已开启。",
+        "付费站（鸡蛋，展示在公益区），注册送 100（用户提供）。ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM 模型（均为用户提供）。邮箱注册，需邮箱验证；接入地址 https://a.12300.top/v1，模型广场已开启。",
       details:
         "站内名称雍和AI（a.12300.top），站方副标题「智汇AI旗下中转站」，AI API Gateway 中转。邮箱注册，需邮箱验证，无 GitHub / Linux DO / Google 登录，无 Turnstile 验证；注册送 100（用户提供）。ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM 模型（均为用户提供）。模型广场已开启但需登录，完整清单与倍率待确认；公开 status/pricing/notice 接口均 404。接入地址 https://a.12300.top/v1，联系 QQ 2161674593（站点公开联系方式）。",
 
@@ -568,19 +571,20 @@ const siteConfig = {
       models: "ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM 模型（均为用户提供）；完整清单与倍率待确认",
       experience: "注册送 100；ds 0.3 破甲、0.3 倍 Kimi、0.3 倍 GLM（均为用户提供）",
       caveat: "鸡蛋分组（用户点名）：只薅注册送的免费额度，付费体验没验证过，充值请谨慎。注册赠送与分组倍率均为用户提供，以站内实际显示为准。公开接口 404，完整模型清单与货币单位未核实，待确认。",
-      benefits: ["公益站", "鸡蛋福利", "邮箱注册", "注册送 100", "ds 0.3 破甲", "0.3 倍 Kimi / GLM"],
+      benefits: ["付费站（鸡蛋）", "鸡蛋福利", "邮箱注册", "注册送 100", "ds 0.3 破甲", "0.3 倍 Kimi / GLM"],
       url: "https://a.12300.top/register?aff=DDCLFK5ECQPK",
       tone: "active",
     },
     {      publishedAt: "2026-11-27 00:00",
       addedAt: "2026-11-27",
       updatedAt: "2026-11-27",
-      updateNote: "新收录：公益站（鸡蛋，用完就丢），注册 100 额度，无签到，[曲奇]gemini-4-hydrogen 4 额度一次（均为用户提供）。",
-      kind: "公益站 / 鸡蛋 / 注册 100 额度 / 曲奇 gemini-4-hydrogen",
+      updateNote: "新收录：付费站（鸡蛋，展示在公益区，用完就丢），注册 100 额度，无签到，[曲奇]gemini-4-hydrogen 4 额度一次（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 注册 100 额度 / 曲奇 gemini-4-hydrogen",
       name: "甜橙派",
       egg: true,
+      pricing: "paid",
       summary:
-        "公益站，按鸡蛋对待，用完就丢。注册送 100 额度，无签到；[曲奇]gemini-4-hydrogen 4 额度一次（均为用户提供）。邮箱注册，需邮箱验证；额度按自定义货币 🍊 显示。",
+        "付费站（鸡蛋，展示在公益区），按鸡蛋对待，用完就丢。注册送 100 额度，无签到；[曲奇]gemini-4-hydrogen 4 额度一次（均为用户提供）。邮箱注册，需邮箱验证；额度按自定义货币 🍊 显示。",
       details:
         "站内名称 🍊甜橙派🍊（i.orangepie.org），New API 程序，额度按自定义货币 🍊 显示，站方公告充值比例为 1:100 🍊。邮箱注册，需邮箱验证，无 GitHub / Linux DO / Telegram 登录，无 Turnstile 人机验证。注册送 100 额度，无签到，用户点名 [曲奇]gemini-4-hydrogen 4 额度一次（均为用户提供）；当鸡蛋用，用完就丢。模型广场公开 95 个模型、14 个分组（曲奇、松饼、国王饼、树莓费南雪等），分组倍率均为 1 倍，公开价目中 [曲奇]gemini-4-hydrogen 标为按次计费。",
       registration: "邮箱注册，需邮箱验证（走邀请链接）。",
@@ -589,7 +593,7 @@ const siteConfig = {
       models: "[曲奇]gemini-4-hydrogen 4 额度一次（用户提供）；广场共 95 个模型、14 个分组均 1 倍",
       experience: "注册送 100 额度、无签到；[曲奇]gemini-4-hydrogen 4 额度一次（均为用户提供），当鸡蛋用完就丢",
       caveat: "按鸡蛋对待：只薅注册送的免费额度，用完就丢，付费体验没验证过，充值请谨慎。注册赠送、无签到与模型价格均为用户提供，以站内实际显示为准；公开价目里 [曲奇]gemini-4-hydrogen 标为按次计费，与用户口径 4 额度一次不一致时以站内为准。分组倍率均为 1 倍，可能随时调整。",
-      benefits: ["公益站", "鸡蛋福利", "邮箱注册", "注册送 100 额度", "无签到", "曲奇 gemini-4-hydrogen"],
+      benefits: ["付费站（鸡蛋）", "鸡蛋福利", "邮箱注册", "注册送 100 额度", "无签到", "曲奇 gemini-4-hydrogen"],
       url: "https://i.orangepie.org/sign-up?aff=dHKQ",
       tone: "active",
     },
@@ -619,11 +623,12 @@ const siteConfig = {
       addedAt: "2026-11-24",
       updatedAt: "2026-11-27",
       updateNote: "新福利公告：注册送 5 刀（每账号限领一次）、邀请有效用户送 3 刀（被邀请人充值满 1 刀或实际用满 1 刀，同步到账，仅限活动期间）；此前进群送 30、邀请送 10 等口径待核实（用户提供）。",
-      kind: "公益站 / 鸡蛋 / 注册送 5 刀 / 邀请有效用户送 3 刀",
+      kind: "付费站 / 鸡蛋 / 注册送 5 刀 / 邀请有效用户送 3 刀",
       name: "渡舟AI",
       egg: true,
+      pricing: "paid",
       summary:
-        "公益站，超级大鸡蛋（用户提供）。新福利公告：注册送 5 刀（每个账号限领一次），邀请有效用户送 3 刀（被邀请人充值满 1 刀及以上或实际使用额度满 1 刀，赠送额度同步到账，仅限活动期间）。此前进群送 30、邀请送 10、拉 5 人有签到、开业充一送一等口径待核实。GitHub 注册。",
+        "付费站（鸡蛋，展示在公益区），超级大鸡蛋（用户提供）。新福利公告：注册送 5 刀（每个账号限领一次），邀请有效用户送 3 刀（被邀请人充值满 1 刀及以上或实际使用额度满 1 刀，赠送额度同步到账，仅限活动期间）。此前进群送 30、邀请送 10、拉 5 人有签到、开业充一送一等口径待核实。GitHub 注册。",
       details:
         "站内名称渡舟AI（duzhouai.ccwu.cc），AI API Gateway 中转；首页公开配置显示仅支持 GitHub 注册（github_only_auth_enabled=true），邀请奖励、签到功能、兑换码功能与支付入口均已开启，模型广场未公开。新福利公告（用户提供）：福利一，注册送 5 刀，新用户注册后即可领取，每个账号限领一次；福利二，邀请一个有效用户送 3 刀，有效用户条件为被邀请用户充值满 1 刀及以上或实际使用额度满 1 刀，赠送额度同步到账，仅限活动期间。此前口径为注册送 5、进群送 30（站长说明早起来发）、邀请送 10、GPT 倍率 0.05、拉 5 人有签到、开业充一送一，与新公告不一致的部分待核实。联系 QQ 202227370（站点公开联系方式）。模型广场与价格接口未公开，模型清单待确认。",
       registration: "仅 GitHub 注册（走邀请链接）；进群联系站长领 30。",
@@ -632,7 +637,7 @@ const siteConfig = {
       models: "GPT 倍率 0.05（用户提供）；模型广场与价格接口未公开，模型清单待确认",
       experience: "注册送 5 刀、邀请有效用户送 3 刀（用户提供）；GPT 0.05 倍",
       caveat: "超级大鸡蛋（用户提供）：只薅免费额度，付费体验没验证过，充值请谨慎。新福利公告：注册送 5 刀每账号限领一次，邀请有效用户送 3 刀（被邀请人充值满 1 刀或实际用满 1 刀），赠送额度同步到账、仅限活动期间，以站内实际发放为准。此前进群送 30、邀请送 10、拉 5 人有签到、开业充一送一等口径与新公告不一致，待核实。模型广场与价格接口未公开，GPT 0.05 倍为用户提供，以站内实际显示为准。",
-      benefits: ["公益站", "鸡蛋福利", "注册送 5 刀", "邀请有效用户送 3 刀", "同步到账", "GPT 0.05 倍"],
+      benefits: ["付费站（鸡蛋）", "鸡蛋福利", "注册送 5 刀", "邀请有效用户送 3 刀", "同步到账", "GPT 0.05 倍"],
       url: "https://duzhouai.ccwu.cc/register?aff=UXDLBD783ZYB",
       tone: "active",
     },
@@ -725,12 +730,13 @@ const siteConfig = {
       publishedAt: "2026-11-20 00:00",
       addedAt: "2026-11-20",
       updatedAt: "2026-11-20",
-      updateNote: "新收录：公益站（鸡蛋分组），注册送 150，无签到；[自营]gemini-4-hydrogen-c 4 元一次（均为用户提供）。",
-      kind: "公益站 / 鸡蛋 / 注册送 150 / gemini-4-hydrogen-c 4 元一次",
+      updateNote: "新收录：付费站（鸡蛋，展示在公益区），注册送 150，无签到；[自营]gemini-4-hydrogen-c 4 元一次（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 注册送 150 / gemini-4-hydrogen-c 4 元一次",
       name: "芋头饭 API",
       egg: true,
+      pricing: "paid",
       summary:
-        "公益站，按鸡蛋对待，注册送 150，无签到（均为用户提供）。[自营]gemini-4-hydrogen-c 4 元一次（用户提供）。公开价目 54 个模型，default 与 vip 两组均 1 倍，额度按美元显示。",
+        "付费站（鸡蛋，展示在公益区），按鸡蛋对待，注册送 150，无签到（均为用户提供）。[自营]gemini-4-hydrogen-c 4 元一次（用户提供）。公开价目 54 个模型，default 与 vip 两组均 1 倍，额度按美元显示。",
       details:
         "站内名称芋头饭 API（api.yutou.fun），New API 程序，额度按美元显示。邮箱注册，需邮箱验证，无 GitHub / Linux DO / Telegram 登录，无人机验证；注册送 150，无签到（均为用户提供）。用户点名 [自营]gemini-4-hydrogen-c 4 元一次；模型广场公开 54 个模型，default 与 vip 两组均 1 倍，覆盖 [官Key] / [Kiro] Claude 系、[P] / [自营] / [APP] / [E] Gemini 系等，按次与表达式计费并存。",
       registration: "邮箱注册，需邮箱验证（走邀请链接）。",
@@ -739,7 +745,7 @@ const siteConfig = {
       models: "[自营]gemini-4-hydrogen-c 4 元一次（用户提供）；广场共 54 个模型，default 与 vip 两组均 1 倍，含 Claude 与 Gemini 多个前缀分组",
       experience: "注册送 150；[自营]gemini-4-hydrogen-c 4 元一次（均为用户提供）",
       caveat: "按鸡蛋对待：只薅注册送的免费额度，付费体验没验证过，充值请谨慎。注册赠送、无签到与模型价格均为用户提供，以站内实际显示为准。倍率为站内公开价目，可能随时调整。",
-      benefits: ["公益站", "鸡蛋福利", "邮箱注册", "注册送 150", "gemini-4-hydrogen-c 4 元一次", "54 个模型"],
+      benefits: ["付费站（鸡蛋）", "鸡蛋福利", "邮箱注册", "注册送 150", "gemini-4-hydrogen-c 4 元一次", "54 个模型"],
       url: "https://api.yutou.fun/sign-up?aff=Bzvp",
       tone: "active",
     },
@@ -747,12 +753,13 @@ const siteConfig = {
       publishedAt: "2026-11-20 00:00",
       addedAt: "2026-11-20",
       updatedAt: "2026-11-20",
-      updateNote: "新收录：公益站（鸡蛋分组），注册送 5，无签到；GPT 倍率最低 0.05（均为用户提供）。",
-      kind: "公益站 / 鸡蛋 / 注册送 5 / GPT 最低 0.05",
+      updateNote: "新收录：付费站（鸡蛋，展示在公益区），注册送 5，无签到；GPT 倍率最低 0.05（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 注册送 5 / GPT 最低 0.05",
       name: "kevo",
       egg: true,
+      pricing: "paid",
       summary:
-        "公益站，按鸡蛋对待，注册送 5，无签到（均为用户提供）。GPT 倍率最低 0.05（用户提供；站方公告称 GPT 特惠不降智分组 0.055x）。仅面向中国大陆以外地区用户（站方公告）。",
+        "付费站（鸡蛋，展示在公益区），按鸡蛋对待，注册送 5，无签到（均为用户提供）。GPT 倍率最低 0.05（用户提供；站方公告称 GPT 特惠不降智分组 0.055x）。仅面向中国大陆以外地区用户（站方公告）。",
       details:
         "站内名称 kevo（ai.xiaowumin.top），New API 程序，额度按美元显示，1 USD = 500,000 quota，充值汇率为 1:1（一元等于一美元）。邮箱注册需邮箱验证，有 Turnstile 验证，支持 GitHub 登录；注册送 5（用户提供；站方公告称注册送 $1 试用额度），进 QQ 群 835662486 绑定再得 5 刀（站方公告）；无签到（用户提供）。GPT 倍率最低 0.05（用户提供；站方公告称 GPT 特惠不降智分组降价 0.055x），gpt 6.2 已上架、价格和官方一样。长上下文请求（输入超过 272,000 token）按官方规则加价：输入 2 倍、输出 1.5 倍。站方公告：充值走 catfk.com/shop/BRJHTAPV 兑换码；智商观测 iq-ai.xiaowumin.top；服务器在中国大陆境外，仅面向中国大陆以外地区用户，不向中国大陆境内提供服务。",
       registration: "邮箱注册，需邮箱验证，有 Turnstile 验证，支持 GitHub 登录（走邀请链接）；进 QQ 群 835662486 绑定再得 5 刀。",
@@ -761,7 +768,7 @@ const siteConfig = {
       models: "GPT 倍率最低 0.05（用户提供；站方公告称特惠不降智分组 0.055x）；gpt 6.2 已上架、价格同官方；模型广场需登录，清单未公开",
       experience: "注册送 5；GPT 最低 0.05 倍（均为用户提供）",
       caveat: "按鸡蛋对待：只薅注册和进群送的免费额度，付费体验没验证过，充值请谨慎。注册赠送、无签到与 GPT 倍率均为用户提供，以站内和群内实际发放为准；站方公告口径为注册送 $1、进群绑定得 5 刀、GPT 特惠不降智分组 0.055x。站方称仅面向中国大陆以外地区用户，不向中国大陆境内提供服务。",
-      benefits: ["公益站", "鸡蛋福利", "注册送 5", "GPT 最低 0.05 倍", "进群再得 5 刀", "GitHub 登录"],
+      benefits: ["付费站（鸡蛋）", "鸡蛋福利", "注册送 5", "GPT 最低 0.05 倍", "进群再得 5 刀", "GitHub 登录"],
       url: "https://ai.xiaowumin.top/sign-up?aff=bWUy",
       tone: "active",
     },
@@ -811,12 +818,13 @@ const siteConfig = {
       publishedAt: "2026-11-16 00:00",
       addedAt: "2026-11-16",
       updatedAt: "2026-11-16",
-      updateNote: "新收录：公益站（鸡蛋分组），进群发 ID 送 1 刀、拉 1 人送 1 刀；GPT 目前 0.01 倍、DeepSeek 免费（均为用户提供）。",
-      kind: "公益站 / 鸡蛋 / 进群送 1 刀 / GPT 0.01 倍",
+      updateNote: "新收录：付费站（鸡蛋，展示在公益区），进群发 ID 送 1 刀、拉 1 人送 1 刀；GPT 目前 0.01 倍、DeepSeek 免费（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 进群送 1 刀 / GPT 0.01 倍",
       name: "Moto API",
       egg: true,
+      pricing: "paid",
       summary:
-        "公益站，按鸡蛋对待。进群 1135947685 发 ID 送 1 刀，拉 1 人送 1 刀（均为用户提供）。GPT 目前倍率 0.01x，DeepSeek 免费（用户提供）。额度按美元显示。",
+        "付费站（鸡蛋，展示在公益区），按鸡蛋对待。进群 1135947685 发 ID 送 1 刀，拉 1 人送 1 刀（均为用户提供）。GPT 目前倍率 0.01x，DeepSeek 免费（用户提供）。额度按美元显示。",
       details:
         "站内名称 Moto API（motoapi.com），New API 程序，额度按美元显示。邮箱注册，需邮箱验证，有 Turnstile 人机验证，无 GitHub / Linux DO / Telegram 登录。进 QQ 群 1135947685 发 ID 送 1 刀，拉 1 人送 1 刀（均为用户提供）；GPT 目前倍率 0.01x，DeepSeek 免费（用户提供）。站方公告：统一接入 OpenAI、Claude、Gemini 等多家模型平台，群号 1135947685；模型广场与价格接口需登录，未公开。",
       registration: "邮箱注册，需邮箱验证，有 Turnstile 验证（走邀请链接）；进群 1135947685 发 ID 领 1 刀。",
@@ -825,7 +833,7 @@ const siteConfig = {
       models: "GPT 目前倍率 0.01x，DeepSeek 免费（均为用户提供）；模型广场未公开",
       experience: "进群发 ID 送 1 刀、拉 1 人送 1 刀；GPT 0.01 倍、DeepSeek 免费（均为用户提供）",
       caveat: "按鸡蛋对待：只薅进群和拉新送的免费额度，付费体验没验证过，充值请谨慎。赠送金额、拉新奖励与 GPT / DeepSeek 价格均为用户提供，以站内和群内实际发放为准；GPT 0.01 倍为「目前」口径，可能随时调整。",
-      benefits: ["公益站", "鸡蛋福利", "进群送 1 刀", "拉 1 人送 1 刀", "GPT 0.01 倍", "DeepSeek 免费"],
+      benefits: ["付费站（鸡蛋）", "鸡蛋福利", "进群送 1 刀", "拉 1 人送 1 刀", "GPT 0.01 倍", "DeepSeek 免费"],
       url: "https://motoapi.com/sign-up?aff=JHXX",
       tone: "active",
     },
@@ -854,12 +862,13 @@ const siteConfig = {
       publishedAt: "2026-11-14 00:00",
       addedAt: "2026-11-14",
       updatedAt: "2026-11-14",
-      updateNote: "新收录：公益站，注册送 2，进群联系群主领 3，一共 5；0.03 倍率不降智 GPT；无签到（均为用户提供）。",
-      kind: "公益站 / 注册送 5 / 0.03 倍率不降智 GPT",
+      updateNote: "新收录：付费站（鸡蛋，展示在公益区），注册送 2，进群联系群主领 3，一共 5；0.03 倍率不降智 GPT；无签到（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 注册送 5 / 0.03 倍率不降智 GPT",
       name: "Axo AI",
       egg: true,
+      pricing: "paid",
       summary:
-        "公益站，注册送 2，进群联系群主领 3，一共 5（均为用户提供）。有 0.03 倍率不降智 GPT（用户提供，站方公告称「GPT-不降智-特价 0.03x 持续供给」）。无签到。公开价目 25 个模型，额度按人民币显示。",
+        "付费站（鸡蛋，展示在公益区），注册送 2，进群联系群主领 3，一共 5（均为用户提供）。有 0.03 倍率不降智 GPT（用户提供，站方公告称「GPT-不降智-特价 0.03x 持续供给」）。无签到。公开价目 25 个模型，额度按人民币显示。",
       details:
         "站内名称 Axo AI（axoai.cc），New API 程序，额度按人民币显示。注册支持邮箱（需邮箱验证）、GitHub 与 Linux DO 登录，无 Turnstile 人机验证；注册送 2，进群联系群主领 3，一共 5（均为用户提供）；无签到（用户提供）。群号 149635520、群主 QQ 1439346723，站方公告称进群或联系 QQ 发 ID 领测试额度。模型广场公开 25 个模型，分组倍率 GPT-不降智-特价 0.03、deepseek 0.12、Claude-Kiro-正价 0.35、Gemini UItra 0.45、Claude-企业 0.5、生图-1k 0.5、CCMax 两组 0.9、GPT-不降智 0.2、GPT-官方 / GPT企业-稳定-不降智 0.3、生图 1，含 gpt-6.1-sol / terra / 6-astra / 6-sol、claude-opus-5-5 / fable-5、gemini-3.8-flash / 4-argon、deepseek-v4.1-flash / v4-pro 与 gpt-image-2 系列生图。站方公告：GPT-不降智-特价 0.03x 持续供给；ccmax 0.9x 目前还算稳定、可上量；上线 Claude Cursor 渠道，满血高智商、不限制 0.2x。",
       registration: "邮箱（需邮箱验证）/ GitHub / Linux DO 登录注册（走邀请链接）；进群 149635520 联系群主领 3。",
@@ -868,7 +877,7 @@ const siteConfig = {
       models: "25 个模型，分组倍率 GPT-不降智-特价 0.03、deepseek 0.12、Claude-Kiro-正价 0.35、Gemini UItra 0.45、Claude-企业 0.5、CCMax 0.9、GPT-不降智 0.2、GPT-官方 / GPT企业-稳定-不降智 0.3、生图 1；含 gpt-6.1-sol / terra、claude-opus-5-5、gemini-3.8-flash / 4-argon、deepseek-v4.1-flash 与生图",
       experience: "注册一共送 5；0.03 倍率不降智 GPT（均为用户提供）",
       caveat: "按鸡蛋对待：只薅注册和进群送的免费额度，付费体验没验证过，充值请谨慎。注册赠送与进群领 3 为用户提供，以站内和群内实际发放为准；群号 149635520 与群主 QQ 1439346723 来自站方公告。0.03 倍率为站内分组价，站方公告称持续供给，可能随时调整。无签到（用户提供）。",
-      benefits: ["公益站", "鸡蛋福利", "注册一共送 5", "0.03 倍率不降智 GPT", "25 个模型", "GitHub / Linux DO 登录"],
+      benefits: ["付费站（鸡蛋）", "鸡蛋福利", "注册一共送 5", "0.03 倍率不降智 GPT", "25 个模型", "GitHub / Linux DO 登录"],
       url: "https://axoai.cc/sign-up?aff=QDqX",
       tone: "active",
     },
@@ -1023,12 +1032,13 @@ const siteConfig = {
       publishedAt: "2026-11-05 00:00",
       addedAt: "2026-11-05",
       updatedAt: "2026-11-05",
-      updateNote: "新收录：付费站按鸡蛋归入公益区。注册送 3 米，gemini-3.8-flash 0.0035/次、gemini-4-argon-count 0.08/次；不要使用站内其他模型（用户提供）。",
-      kind: "公益站 / 注册送 3 米 / 鸡蛋",
+      updateNote: "新收录：付费站（鸡蛋，展示在公益区）。注册送 3 米，gemini-3.8-flash 0.0035/次、gemini-4-argon-count 0.08/次；不要使用站内其他模型（用户提供）。",
+      kind: "付费站 / 注册送 3 米 / 鸡蛋",
       name: "稳token",
       egg: true,
+      pricing: "paid",
       summary:
-        "付费站，按鸡蛋归入公益区，注册送 3 米额度，无签到（用户提供）。只用 gemini-3.8-flash 0.0035/次 与 gemini-4-argon-count 0.08/次，不要使用站内其他模型。",
+        "付费站（鸡蛋，展示在公益区），注册送 3 米额度，无签到（用户提供）。只用 gemini-3.8-flash 0.0035/次 与 gemini-4-argon-count 0.08/次，不要使用站内其他模型。",
       details:
         "站内名称稳token（api.wentoken.si），New API 程序，额度按人民币显示。注册为邮箱注册，需邮箱验证，无 GitHub / Linux DO / Telegram 登录，无 Turnstile 人机验证；注册就送 3 米额度（站方公告，与用户口径一致），无签到。模型广场 102 个模型。用户点名只用两个：gemini-3.8-flash 每次调用 ¥0.0035，在 gemini限时超级特惠 组（0.35 倍，站方公告称 11 月 4 日起限时特惠一周）；gemini-4-argon-count 按次 ¥0.08，在 Gemini福利按次 组（1 倍）。站方公告另称 Gemini 3.8flash 和 4a 永久为成本价。其余分组（awsb官key可蒸馏 3.2 倍、cc max企业级稳定 1.5 倍、default 1 倍、gpt企业级稳定 0.3 倍、gpt-image生图 1 倍、旗舰国模等）的外国模型价格按人民币倍率计价，用户明确说不值、不要使用。接入地址 https://wentoken.si/v1；QQ 群 418438107（二群）、1127420849（三群），微信客服 wxai2366。",
       registration: "邮箱注册，需邮箱验证（走邀请链接）。",
@@ -1089,12 +1099,13 @@ const siteConfig = {
       publishedAt: "2026-11-02 00:00",
       addedAt: "2026-11-02",
       updatedAt: "2026-11-02",
-      updateNote: "新收录：公益站，注册送的额度能用 150 次 gemini-3.8-flash、无签到（用户提供），按鸡蛋福利对待、用完就扔。",
-      kind: "公益站 / 能用 150 次 gemini-3.8-flash / 无签到 / 鸡蛋",
+      updateNote: "新收录：付费站（鸡蛋，展示在公益区），注册送的额度能用 150 次 gemini-3.8-flash、无签到（用户提供），按鸡蛋福利对待、用完就扔。",
+      kind: "付费站（鸡蛋） / 能用 150 次 gemini-3.8-flash / 无签到 / 鸡蛋",
       name: "芙卡卡の小食堂",
       egg: true,
+      pricing: "paid",
       summary:
-        "公益站，注册送的额度能用 150 次 gemini-3.8-flash，没有签到（用户提供）。当鸡蛋福利用，用完就扔。额度按自定义货币 🍭 显示。",
+        "付费站（鸡蛋，展示在公益区），注册送的额度能用 150 次 gemini-3.8-flash，没有签到（用户提供）。当鸡蛋福利用，用完就扔。额度按自定义货币 🍭 显示。",
       details:
         "站内名称芙卡卡の小食堂（Fukaka AI，api.fuka.win），New API 程序，额度按自定义货币 🍭 显示。注册为邮箱注册，需邮箱验证，无 GitHub / Linux DO / Telegram 登录，无 Turnstile 人机验证；注册送的额度能用 150 次 gemini-3.8-flash，没有签到（均为用户提供）。登录后模型广场 64 个模型（Anthropic 34、Google 20、OpenAI 4、DeepSeek 3、智谱 3），分组有 default、哈基米专享、哈基米按量、小克专享、小克按量，倍率均显示 1 倍；按量计费 26 个、按次计费 38 个。抽看到的价格：百香果+ 的 claude-4.x 6/次、覆盆子的 claude-4.5/4.6 8/次、孤生竹的 claude-4.5 输入 100 / 输出 500 / 缓存 10（每百万）、芙容浦的 gemini-4-argon 输入 140 / 输出 700（每百万）、originali 与 deepseek 1/次。站方页脚称是独立第三方聚合转发，不直接收款，充值只走第三方寄售的兑换码。",
       registration: "邮箱注册，需邮箱验证（走邀请链接）。",
@@ -1103,7 +1114,7 @@ const siteConfig = {
       models: "注册额度能用 150 次 gemini-3.8-flash（用户提供）。广场共 64 个模型（Anthropic 34、Google 20、OpenAI 4、DeepSeek 3、智谱 3）；分组 default / 哈基米专享 / 哈基米按量 / 小克专享 / 小克按量均 1 倍；按次 38 个、按量 26 个。抽查：claude-4.x 6/次、claude-4.5/4.6 8/次、claude-4.5 按量输入 100/输出 500、gemini-4-argon 输入 140/输出 700、deepseek 1/次",
       experience: "注册额度能用 150 次 gemini-3.8-flash、无签到（用户提供）；当鸡蛋福利，用完就扔",
       caveat: "按鸡蛋福利对待：只薅注册送的免费额度，付费体验没验证过，充值请谨慎，用完就扔。能用 150 次 gemini-3.8-flash 与无签到为用户提供，以站内实际显示为准。其余模型价格为登录后广场抽查，分组与价格随时可能变，以站内为准。额度按自定义货币 🍭 显示。",
-      benefits: ["公益站", "鸡蛋福利", "邮箱注册", "能用 150 次 gemini-3.8-flash", "无签到", "64 个模型", "用完就扔"],
+      benefits: ["付费站（鸡蛋）", "鸡蛋福利", "邮箱注册", "能用 150 次 gemini-3.8-flash", "无签到", "64 个模型", "用完就扔"],
       url: "https://api.fuka.win/sign-up?aff=Erxa",
       tone: "active",
     },
@@ -2792,7 +2803,7 @@ const pageCopy = {
     pricingLabel: "站点类型",
     pricingPublic: "公益",
     pricingPaid: "付费",
-    pricingPublicNote: "免费额度为主，部分半公益站也支持充值",
+    pricingPublicNote: "免费额度为主，部分半公益站也支持充值；带鸡蛋标记的站本质是付费站，只薅免费额度即可，充值请谨慎",
     pricingPaidNote: "以下都需要充值，注册赠送只够试用。最近 GPT 风控比较严，降智很影响体验，建议优先选有降智检测或有说明的站点；实在不行，充值前先让模型画一个鹈鹕骑自行车的 SVG 自测一下，别钱白花了还没推进进度。",
     pricingSwitched: "已切换到{tab}，共 {count} 个站点",
     changesAddedLabel: "新收录",
@@ -2886,7 +2897,7 @@ const pageCopy = {
     pricingLabel: "Service type",
     pricingPublic: "Free",
     pricingPaid: "Paid",
-    pricingPublicNote: "Mostly free credit; some freemium services also accept top-ups",
+    pricingPublicNote: "Mostly free credit; some freemium services also accept top-ups. Sites marked with an egg are paid services in nature — claim only the free credit and top up with caution",
     pricingPaidNote: "All of these need a top-up, and sign-up credit only covers a trial. GPT risk control has been strict lately and dumbing-down heavily affects the experience, so prefer services with dumbing-down detection or a stated policy; failing that, before paying, have the model draw an SVG of a pelican riding a bicycle as a self-test — don't waste money without making progress.",
     pricingSwitched: "Switched to {tab}, {count} services",
     changesAddedLabel: "New",
@@ -3178,7 +3189,8 @@ const showCopyFeedback = (element, text) => {
 };
 
 // 不写 pricing 就算公益，这样只有纯付费站需要标注。
-const entryPricing = (entry) => (entry.pricing === "paid" ? "paid" : "public");
+// 鸡蛋站本质是付费站（pricing: "paid"），但只在公益区展示，所以这里强制归公益。
+const entryPricing = (entry) => (entry.egg ? "public" : entry.pricing === "paid" ? "paid" : "public");
 
 const getStoredLocale = () => {
   try {
