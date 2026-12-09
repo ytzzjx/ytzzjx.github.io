@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "路明非": {
+    name: "Lumingfei",
+    kind: "Public service / 5 per daily check-in / 10 relief credit monthly / 1:10 top-up",
+    updateNote: "New listing: a public service with registration now open, a fixed 5 credit per daily check-in, and one free 10-credit relief claim per month; top-ups convert 1:10, and four per-request prices are known (all per user report).",
+    summary: "A public service with registration now open (per user report). The daily check-in grants a fixed 5 credit, and relief credit of 10 can be claimed free once a month; top-ups convert 1:10. Per-request models: 3.8 at 0.2 credit (0.02 RMB), 4h at 0.3 credit (0.03 RMB), full-blood official-reverse 4a4c4n at 0.35 credit (0.035 RMB), and full-blood enterprise ent4a at 0.6 credit (0.06 RMB) per call (all per user report).",
+    details:
+      "The service calls itself 路明非 (lumingfei.cc). Registration is now open (per user report). The daily check-in grants a fixed 5 credit, and relief credit of 10 can be claimed free once a month (both per user report); top-ups convert 1:10 (per user report). Per-request prices (all per user report): 3.8 at 0.2 credit / 0.02 RMB per call; 4h at 0.3 credit / 0.03 RMB; full-blood official-reverse 4a4c4n at 0.35 credit / 0.035 RMB; full-blood enterprise ent4a at 0.6 credit / 0.06 RMB. Registration method, sign-up credit, check-in conditions, full model list, and credit unit are all unverified, pending confirmation.",
+    registration: "Registration is now open (per user report) through the referral link; the registration method is unverified.",
+    signupBonus: "To confirm",
+    dailyCheckin: "A fixed 5 credit (per user report); plus relief credit of 10, claimable once a month",
+    models: "Per-request billing (all per user report): 3.8 at 0.2 credit (0.02 RMB), 4h at 0.3 credit (0.03 RMB), full-blood official-reverse 4a4c4n at 0.35 credit (0.035 RMB), full-blood enterprise ent4a at 0.6 credit (0.06 RMB)",
+    experience: "5 per daily check-in and 10 relief credit monthly; from 0.02 RMB per call (all per user report)",
+    caveat: "The 5 check-in, the 10 relief credit, the top-up rate, and the model prices are per user report — confirm them on the service. The relief credit is monthly, not daily. Registration method and the full model list are unverified.",
+    benefits: ["Public service", "5 per daily check-in", "10 relief credit monthly", "1:10 top-up", "From 0.02 RMB per call"],
+  },
   "墨航": {
     name: "Mohang",
     kind: "Paid service / egg / 1:1 top-up / GPT multipliers 0.06-0.2",
