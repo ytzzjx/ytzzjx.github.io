@@ -1383,22 +1383,23 @@ const siteConfig = {
     {
       publishedAt: "2026-10-23 00:00",
       addedAt: "2026-10-23",
-      updatedAt: "2026-11-08",
-      updateNote: "现已开放注册（用户提供；公开接口 register_enabled=true 确认）。",
+      updatedAt: "2026-12-09",
+      updateNote:
+        "换域名至 changchunxu.si（用户提供）；顺手核对新域名公开价目：122 个模型、13 个分组（原 44 个模型、5 组），新增生图分组、kimi-k3 等。",
       kind: "公益站 / 注册送 4.16（明天起 1）/ 签到 0.2 左右",
       name: "长春叙",
       summary:
-        "公益站，注册送 4.16，明天起改为送 1，签到 0.2 左右（用户提供）。gemini-3.8-flash 按次 0.01、gemini-4-argon 按次 0.2；44 个模型，分 ds按次、哈基米按次/按量、小克按次/按量 五组。",
+        "公益站，注册送 4.16，明天起改为送 1，签到 0.2 左右（用户提供）。已换域名至 changchunxu.si（用户提供）。公开价目 122 个模型、13 个分组，含 Gemini / Claude / DeepSeek 与新增的生图、kimi-k3 等。",
       details:
-        "站内名称长春叙（changchunxu.xyz），New API 程序，额度按人民币（￥）显示，汇率 7.3。邮箱注册，需邮箱验证，无 GitHub / Linux DO 登录；注册送 4.16，明天起改为送 1，每日签到 0.2 左右（均为用户提供）。模型广场公开 44 个模型，分 5 个分组：ds按次、哈基米按次、哈基米按量、小克按次、小克按量。Gemini 按次：gemini-3.8-flash 0.01/次、gemini-4-argon 0.2/次、gemini-3.5-flash 0.01/次、gemini-2.5-flash 0.01/次、gemini-2.5-pro 0.06/次；Gemini 按量：3.x 系列约 0.0247/0.0904 每 1M（输入/输出）；Claude 按次分 kiro、企业、酒馆、反重力等渠道，kiro 渠道 opus/sonnet 系列约 0.06/次、企业渠道约 0.5/次、claude-fable-5 企业 1.0/次；Claude 按量：opus 4-6~5-5 约 0.274/1.37 每 1M、sonnet 4-6/5 约 0.593/2.96 每 1M、fable-5 约 1.37/6.92 每 1M；DeepSeek 按次：deepseek-v4.1-flash、v4-flash、v3.2 与「（0.01/次）法王d老师」均 0.01/次。站内提示：创建 API 密钥时要选分组，否则拉取不到模型。",
+        "站内名称长春叙（changchunxu.si，原 changchunxu.xyz，2026-12-09 换域名，用户提供），New API 程序，额度按人民币（￥）显示，汇率 7.3。邮箱注册，需邮箱验证，无 GitHub / Linux DO 登录；注册送 4.16，明天起改为送 1，每日签到 0.2 左右（均为用户提供）。公开价目（2026-12-09 新域名核对）共 122 个模型、13 个分组：哈基米按次 41、小克按次 37、小克按量 18、哈基米按量 6、ds按次 5、生图 6、minimax语音 4，另有小红书、豆包生图、gpt破甲、kimi k3、小米按量各 1；原有 ds按次、哈基米按次/按量、小克按次/按量五组仍在，新增生图（gpt-image-2 / 2.6 及 flare 变体）、kimi-k3、doubao-seedream-5-0-pro 生图等。同名模型常带价位前缀（如 gemini-3.8-flash 有 0.02 / 0.025 / 0.04 多个价位、gemini-4-argon 有 0.1 / 0.15 价位），具体单价以站内为准。站内提示：创建 API 密钥时要选分组，否则拉取不到模型。",
       registration: "邮箱注册，需邮箱验证（走邀请链接）。",
       signupBonus: "4.16（明天起改为 1，用户提供）",
       dailyCheckin: "0.2 左右（用户提供）",
-      models: "44 个模型：Gemini（3.8-flash、4-argon、3.5-flash、2.5 系列）/ Claude（opus 4-6~5-5、sonnet 4-5~5、fable-5，分 kiro / 企业 / 酒馆 / 反重力渠道）/ DeepSeek（v4.1-flash、v4-flash、v3.2）",
-      experience: "注册送 4.16（明天起 1）、签到 0.2 左右；Gemini 按次最低 0.01/次",
-      caveat: "注册赠送金额、改为 1 的时间与签到金额为用户提供，以站内实际显示为准。创建 API 密钥时必须选分组，否则拉取不到模型。按次与按量计费并存，倍率与渠道差异较大，实际扣费以站内记录为准。",
-      benefits: ["公益站", "注册送 4.16（明天起 1）", "签到 0.2 左右", "gemini-3.8-flash 0.01/次", "gemini-4-argon 0.2/次", "44 个模型", "Claude 分渠道计费"],
-      url: "https://changchunxu.xyz/sign-up?aff=YRjX",
+      models: "公开价目 122 个模型、13 个分组（哈基米按次 41、小克按次 37、小克按量 18、哈基米按量 6、ds按次 5、生图 6、minimax语音 4 等）；Gemini / Claude / DeepSeek 按次与按量并存，同名模型多个价位变体",
+      experience: "注册送 4.16（明天起 1）、签到 0.2 左右；公开价目 122 个模型，新增生图分组与 kimi-k3",
+      caveat: "注册赠送金额、改为 1 的时间与签到金额为用户提供，以站内实际显示为准。域名已由 changchunxu.xyz 换至 changchunxu.si（用户提供）；换域名后公开价目大幅扩充（此前接口快照为 44 个模型、5 组），同名模型价位变体多，实际扣费以站内记录为准。创建 API 密钥时必须选分组，否则拉取不到模型。",
+      benefits: ["公益站", "注册送 4.16（明天起 1）", "签到 0.2 左右", "122 个模型 13 组", "生图分组", "Claude 分渠道计费"],
+      url: "https://changchunxu.si/sign-up?aff=YRjX",
       tone: "active",
     },
     {
