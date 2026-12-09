@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-08",
+  lastUpdated: "2026-12-09",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -26,6 +26,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "KEY RUO 公益站",
     "OpenMinds 公益站",
     "回声API",
     "生图小站",
@@ -465,6 +466,28 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-09 00:00",
+      addedAt: "2026-12-09",
+      updatedAt: "2026-12-09",
+      updateNote: "新收录：公益站，登录送 100 积分（青春版不能登录），进 TG 群可签到并领取 100 积分，可用 gpt 和 Claude-opus-5.5（均为用户提供）。",
+      kind: "公益站 / 登录送 100 积分 / TG 群签到领 100 / gpt 与 Claude-opus-5.5",
+      name: "KEY RUO 公益站",
+      summary:
+        "公益站，登录送 100 积分（青春版不能登录），进 TG 群可签到并领取 100 积分（均为用户提供）。可用 gpt 和 Claude-opus-5.5（用户提供）。邮箱注册、无需邮箱验证，支持 Linux DO 登录，无 Turnstile 人机验证，支付入口关闭；接入地址 https://api.keyruo.com。",
+      details:
+        "站内名称 KEY RUO（keyruo.com），副标题「Public AI Gateway」，Sub2API 程序，接入地址 https://api.keyruo.com。登录送 100 积分（青春版不能登录）、进 TG 群可签到并领取 100 积分、可用 gpt 和 Claude-opus-5.5（均为用户提供）。公开首页配置：注册开启、邮箱注册无需邮箱验证、无 Turnstile 验证、无密码找回，支持 Linux DO 登录；支付入口关闭。TG 群：https://t.me/+uaOHemKMxUhkZTkx（用户提供）。",
+
+      registration: "邮箱注册，无需邮箱验证；支持 Linux DO 登录。",
+      signupBonus: "100 积分（用户提供；青春版不能登录）",
+      dailyCheckin: "进 TG 群可签到并领取 100 积分（用户提供）",
+      models: "gpt 和 Claude-opus-5.5（用户提供）；模型广场未公开，完整清单与倍率待确认",
+      experience: "登录送 100 积分，进 TG 群签到再领 100 积分；有 gpt 和 Claude-opus-5.5（均为用户提供）",
+      caveat: "登录送 100 积分、TG 群签到 100 积分与可用模型均为用户提供，以站内实际显示为准。青春版不能登录（用户提供）。公开配置未提供模型广场与价目，模型清单、倍率与积分兑换比例未核实。",
+      benefits: ["公益站", "登录送 100 积分", "TG 群签到领 100", "gpt", "Claude-opus-5.5", "Linux DO 登录"],
+      url: "https://keyruo.com",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-06 00:00",
       addedAt: "2026-12-06",

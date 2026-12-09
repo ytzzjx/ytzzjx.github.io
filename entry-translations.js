@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "KEY RUO 公益站": {
+    name: "KEY RUO",
+    kind: "Public service / 100 points on login / 100 points for the TG group check-in / gpt and Claude-opus-5.5",
+    updateNote: "New listing: a public service granting 100 points on login (the youth edition cannot log in); joining the Telegram group lets you check in and claim 100 points. gpt and Claude-opus-5.5 are available (all per user report).",
+    summary: "A public service granting 100 points on login (the youth edition cannot log in) and another 100 points for checking in via the Telegram group (all per user report). gpt and Claude-opus-5.5 are available (per user report). Email registration needs no email verification and supports Linux DO login, with no Turnstile captcha; payments are disabled. API base: https://api.keyruo.com.",
+    details:
+      "The service calls itself KEY RUO (keyruo.com), subtitled \"Public AI Gateway\", running on Sub2API, with API base https://api.keyruo.com. The 100 points on login (the youth edition cannot log in), the 100 points claimable by checking in through the Telegram group, and the availability of gpt and Claude-opus-5.5 are all per user report. The public homepage config shows registration enabled, email registration without email verification, no Turnstile captcha, no password reset, and Linux DO login supported; payments are disabled. Telegram group: https://t.me/+uaOHemKMxUhkZTkx (per user report).",
+    registration: "Email registration, no email verification needed; Linux DO login supported.",
+    signupBonus: "100 points (per user report; the youth edition cannot log in)",
+    dailyCheckin: "100 points claimable by checking in via the Telegram group (per user report)",
+    models: "gpt and Claude-opus-5.5 (per user report); the model plaza is not public, full list and multipliers unconfirmed",
+    experience: "100 points on login plus another 100 for checking in through the Telegram group; gpt and Claude-opus-5.5 available (all per user report)",
+    caveat: "The 100 points on login, the 100-point Telegram group check-in, and the available models are all per user report — confirm them on the service. The youth edition cannot log in (per user report). The public config exposes no model plaza or price list, so the model list, multipliers, and points-to-credit rate are unverified.",
+    benefits: ["Public service", "100 points on login", "100 points via the TG group check-in", "gpt", "Claude-opus-5.5", "Linux DO login"],
+  },
   "OpenMinds 公益站": {
     name: "OpenMinds",
     kind: "Public service / $200 daily quota / GPT",
