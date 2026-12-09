@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "墨航": {
+    name: "Mohang",
+    kind: "Paid service / egg / 1:1 top-up / GPT multipliers 0.06-0.2",
+    updateNote: "New listing: a paid service (egg, shown in the public section) with 1:1 top-ups, GPT multipliers of 0.06-0.2, and degraded-output detection; joining its QQ group grants 5 each to the inviter and the invitee, claimed by contacting the admin (the 5-credit grant is verified — all per user report).",
+    summary: "A paid service (egg, shown in the public section) with 1:1 top-ups, GPT multipliers of 0.06-0.2, and degraded-output detection (all per user report). Join QQ group 1081941852 and the inviter and invitee each receive 5, obtained by contacting the admin (the 5-credit grant is verified).",
+    details:
+      "The service calls itself 墨航 (mohang.cc), titled \"墨航 - AI API Gateway\" (public homepage). It is a paid service treated as an egg and shown in the public section: 1:1 top-ups, GPT multipliers of 0.06-0.2, and degraded-output detection (all per user report). After joining QQ group 1081941852, the inviter and the invitee each receive 5, claimed by contacting the admin (the 5-credit grant is verified, per user report). Registration method, sign-up credit, check-in, model list, and credit unit are all unverified, pending confirmation.",
+    registration: "Register through the referral link (registration method unverified).",
+    signupBonus: "To confirm",
+    dailyCheckin: "To confirm",
+    models: "GPT multipliers 0.06-0.2 (per user report); the full list is unverified",
+    experience: "1:1 top-ups; GPT multipliers of 0.06-0.2; degraded-output detection (all per user report)",
+    caveat: "Marked as an egg group by the user: claim only free credit such as the referral reward; the paid experience has not been tested, so top up with caution. The 1:1 top-up rate, GPT multipliers, and degraded-output detection are per user report — confirm them on the service. The registration method and model list are unverified.",
+    benefits: ["Paid service (egg)", "Egg perks", "1:1 top-up", "GPT multipliers 0.06-0.2", "5 each for referral"],
+  },
   "KEY RUO 公益站": {
     name: "KEY RUO",
     kind: "Public service / 100 points on login / 100 points for the TG group check-in / gpt and Claude-opus-5.5",
