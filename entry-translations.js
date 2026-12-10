@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "GameArtAI 公益站": {
+    name: "GameArtAI",
+    kind: "Public service / 50 per daily check-in / referrals raise concurrency / gpt-6.2-astra at 0.01x (sample)",
+    updateNote: "New listing: a public service granting 50 credit per daily check-in; referrals raise the concurrency cap (first invite +1, second +3, per-account cap 16); the sample model gpt-6.2-astra runs at 0.01x; jailbreaking and out-of-scope use are banned (repeat violations get you banned), and request/response data is recorded and may be used for model training with authorization (all from the operator's public page).",
+    summary: "A public service granting 50 credit per daily check-in (operator page). Inviting friends raises the concurrency cap (first invite +1, second +3, per-account cap 16); the sample model gpt-6.2-astra runs at 0.01x. Only the /v1/responses endpoint is supported, at https://gameartai.top/v1. Jailbreaking and out-of-scope use are banned.",
+    details:
+      "The service calls itself GameArtAI (gameartai.top, titled \"GameArtAI · Developer Workbench\"). Registration uses a username plus email with an email verification code and a captcha, with the inviter field optional, or login with a Zenshi account (all from the public page). The daily check-in grants 50 credit; the first invite adds 1 concurrency and the second adds 3, with a per-account concurrency cap of 16 (operator page). 1000 credit = 3 shop points; credit redemption codes are issued by the shop or admin; only the /v1/responses endpoint is supported, with API base https://gameartai.top/v1. Operator rules: jailbreaking, political / pornographic / gambling / drugs / classified content (banned after 2 violations), pure chat (banned after 10 non-programming uses), and pelican testing are forbidden; requests and responses made through the service are fully recorded and uploaded, so do not submit private or confidential information, and GameArtAI intends to use approved data for model training (authorized separately, not authorized by default). Sample on the page: gpt-6.2-astra at 0.01x.",
+    registration: "Register with a username and email, needing an email verification code and a captcha, with the inviter optional (use the referral link); or log in with a Zenshi account.",
+    signupBonus: "To confirm",
+    dailyCheckin: "One check-in per day grants 50 credit (operator page)",
+    models: "Sample model gpt-6.2-astra at 0.01x (operator page); the full list is not public on the homepage, to confirm",
+    experience: "50 per daily check-in; the sample model gpt-6.2-astra runs at 0.01x (both from the operator page)",
+    caveat: "Jailbreaking, political / pornographic / gambling / drugs / classified content (banned after 2 violations), pure chat (banned after 10 non-programming uses), and pelican testing are all forbidden (operator rules; violations get you banned). Requests and responses are fully recorded and uploaded — do not submit private or confidential information; the operator intends to use the data for model training with separate authorization (not authorized by default). Only the /v1/responses endpoint is supported, so check client compatibility before integrating. The sign-up credit and full model list are unverified.",
+    benefits: ["Public service", "50 per daily check-in", "Referrals raise concurrency", "gpt-6.2-astra at 0.01x (sample)", "/v1/responses access"],
+  },
   "ChatflowsAI 公益站": {
     name: "ChatflowsAI",
     kind: "Public service / TG registration / 50 per daily check-in / 0.05x multiplier",
