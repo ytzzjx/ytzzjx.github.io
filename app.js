@@ -26,6 +26,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "ChatflowsAI 公益站",
     "路明非",
     "墨航",
     "KEY RUO 公益站",
@@ -468,6 +469,29 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-10 00:00",
+      addedAt: "2026-12-10",
+      updatedAt: "2026-12-10",
+      updateNote:
+        "新收录：公益站，TG 注册，每日签到 50 额度、TG 群另有定时签到 3 额度/小时（一天 24 次）、新人进群一键到账，倍率 0.05；模型为 gpt-6-astra、gpt-6.1-sol（均 272K 上下文、推理与图片）；不准破甲，破甲会封号（均为用户提供）。",
+      kind: "公益站 / TG 注册 / 每日签到 50 / 倍率 0.05",
+      name: "ChatflowsAI 公益站",
+      summary:
+        "公益站，TG 注册（用户提供）。每日签到 50 额度；TG 群福利：新人进群一键到账、定时签到 3 额度/小时、一天可签 24 次（均为用户提供）。倍率 0.05（用户提供）。模型：gpt-6-astra、gpt-6.1-sol（均 272K 上下文、支持推理与图片，openai 端点，用户提供）。不准破甲，破甲会封号（用户提供）。",
+      details:
+        "站内名称 ChatflowsAI（ai.chatflowsai.com），副标题「Subscription to API Conversion Platform」，Sub2API 程序。TG 注册（用户提供）；每日签到 50 额度（用户提供）。TG 群（https://t.me/+FSgo-MTBEN5hNGY0）福利（均为用户提供）：领取额度——新人进群一键到账；立即签到——定时签到持续加额度，3 额度/一小时，一天签到 24 次。倍率 0.05（用户提供）。模型广场（用户提供截图）：gpt-6-astra、gpt-6.1-sol，均标注 272K 上下文、推理、图片能力，openai 端点。不准破甲，破甲会封号（用户提供）。公开 settings 接口：注册开启、无 Turnstile 验证、支付入口关闭，支持 Linux DO 登录、邀请码注册开启。",
+
+      registration: "TG 注册（用户提供），走邀请链接。",
+      signupBonus: "新人进 TG 群一键到账（用户提供，金额未说明）",
+      dailyCheckin: "每天 50 额度（用户提供）；TG 群定时签到 3 额度/小时、一天可签到 24 次（用户提供）",
+      models: "gpt-6-astra、gpt-6.1-sol（均 272K 上下文、推理、图片，openai 端点，均为用户提供）；倍率 0.05（用户提供）",
+      experience: "每日签到 50；TG 群新人一键到账、定时签到 3 额度/小时；倍率 0.05（均为用户提供）",
+      caveat: "不准破甲，破甲会封号（用户提供，请遵守）。每日签到金额、TG 群福利与倍率均为用户提供，以站内实际显示为准；新人进群到账的金额未说明。公开 settings 未提供模型广场与价目，完整模型清单未核实。",
+      benefits: ["公益站", "TG 注册", "每日签到 50", "TG 签到 3 额度/小时", "新人进群一键到账", "gpt-6-astra / 6.1-sol"],
+      url: "https://ai.chatflowsai.com/register?aff=YS7T2GKQZH6P",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-10 00:00",
       addedAt: "2026-12-10",

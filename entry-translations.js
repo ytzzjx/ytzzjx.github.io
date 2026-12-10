@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "ChatflowsAI 公益站": {
+    name: "ChatflowsAI",
+    kind: "Public service / TG registration / 50 per daily check-in / 0.05x multiplier",
+    updateNote: "New listing: a public service with Telegram registration, a 50-credit daily check-in, and Telegram group perks: a one-click grant for new members and timed check-ins of 3 credit per hour, up to 24 times a day; the multiplier is 0.05. Models are gpt-6-astra and gpt-6.1-sol (both 272K context, reasoning and image). Jailbreaking is banned and gets accounts banned (all per user report).",
+    summary: "A public service with Telegram registration (per user report). The daily check-in grants 50 credit; the Telegram group grants new members credit in one click and runs timed check-ins of 3 credit per hour, up to 24 times a day (all per user report). The multiplier is 0.05 (per user report). Models: gpt-6-astra and gpt-6.1-sol (both 272K context with reasoning and image support, openai endpoint, per user report). Jailbreaking is not allowed — it gets accounts banned (per user report).",
+    details:
+      "The service calls itself ChatflowsAI (ai.chatflowsai.com), subtitled \"Subscription to API Conversion Platform\", running on Sub2API. Registration is via Telegram (per user report); the daily check-in grants 50 credit (per user report). Telegram group perks (https://t.me/+FSgo-MTBEN5hNGY0, all per user report): claim credit — new members receive it in one click on joining; timed check-ins keep adding credit at 3 credit per hour, 24 check-ins a day. The multiplier is 0.05 (per user report). The model plaza (per user report screenshot) shows gpt-6-astra and gpt-6.1-sol, both marked 272K context with reasoning and image support on the openai endpoint. Jailbreaking is not allowed — it gets accounts banned (per user report). The public settings API shows registration enabled, no Turnstile check, payments disabled, Linux DO login supported, and invitation-code registration enabled.",
+    registration: "Telegram registration (per user report), through the referral link.",
+    signupBonus: "New Telegram group members receive credit in one click (per user report; the amount is unspecified)",
+    dailyCheckin: "50 credit a day (per user report); the Telegram group runs timed check-ins of 3 credit per hour, up to 24 times a day (per user report)",
+    models: "gpt-6-astra and gpt-6.1-sol (both 272K context, reasoning, image, openai endpoint — all per user report); 0.05x multiplier (per user report)",
+    experience: "50 per daily check-in; one-click credit for new Telegram group members and timed check-ins of 3 credit per hour; 0.05x multiplier (all per user report)",
+    caveat: "Jailbreaking is not allowed — it gets accounts banned (per user report; please comply). The daily check-in amount, the Telegram group perks, and the multiplier are per user report — confirm them on the service; the one-click grant amount for new members is unspecified. The public settings expose no model plaza or price list, so the full model list is unverified.",
+    benefits: ["Public service", "Telegram registration", "50 per daily check-in", "TG check-ins of 3 credit per hour", "One-click credit for new members", "gpt-6-astra / 6.1-sol"],
+  },
   "路明非": {
     name: "Lumingfei",
     kind: "Public service / 5 per daily check-in / 10 relief credit monthly / 1:10 top-up",
