@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "Ninek中转": {
+    name: "Ninek Relay",
+    kind: "Paid service / egg / 5 on registration / 1-5 per check-in",
+    updateNote: "New listing: a paid service (egg, shown in the public section) granting 5 on registration; the check-in runs 1-5 a day during a 15-day event that lasts through Sunday, after which the regular check-in returns. Recently usage is unlimited, and you can ask the operator to add credit when it runs out (all per user report).",
+    summary: "A paid service (egg, shown in the public section) granting 5 on registration (per user report). The check-in runs 1-5 a day (per user report): the check-in event lasts 15 days, through Sunday, after which the regular check-in returns. Recently usage is unlimited, and you can ask the operator to add credit when it runs out (per user report).",
+    details:
+      "The service calls itself Ninek中转 (ninek.eu.cc; public homepage title). It is a paid service treated as an egg and shown in the public section (marked as an egg station by the user). Registration grants 5 (per user report). Check-in: 1-5 a day, during a 15-day event that lasts through Sunday, after which the regular check-in returns (all per user report). Recently usage is unlimited, and you can ask the operator to add credit when it runs out (per user report). Model list, multipliers, credit unit, and registration method are unverified, pending confirmation.",
+    registration: "Register through the referral link (invite parameter inviteCode; registration method unverified).",
+    signupBonus: "5 (per user report)",
+    dailyCheckin: "1-5 a day (per user report); the check-in event lasts 15 days, through Sunday, after which the regular check-in returns",
+    models: "To confirm (per user report: usage is unlimited recently)",
+    experience: "5 on registration; 1-5 per check-in; usage is unlimited recently and you can ask the operator to add credit when it runs out (all per user report)",
+    caveat: "Marked as an egg group by the user: claim only free credit such as the sign-up gift and check-in; the paid experience has not been tested, so top up with caution. The sign-up gift, check-in amounts, and \"unlimited usage\" are per user report — confirm them on the service. The check-in event lasts 15 days and ends on Sunday, and the regular check-in amount after it returns is unspecified. Model list, multipliers, and credit unit are unverified.",
+    benefits: ["Paid service (egg)", "Egg perks", "5 on registration", "1-5 per check-in", "Unlimited usage (per user report)"],
+  },
   "GameArtAI 公益站": {
     name: "GameArtAI",
     kind: "Public service / 50 per daily check-in / referrals raise concurrency / gpt-6.2-astra at 0.01x (sample)",
