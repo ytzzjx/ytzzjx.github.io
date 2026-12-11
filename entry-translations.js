@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "Penguin Go": {
+    name: "Penguin Go",
+    kind: "Public service / 50 on registration (after review) / 100 Gemini-only check-in / relay plugin",
+    updateNote: "New listing: a public service granting 50 yuan of general model credit on link registration (50 after review, 5 upfront) and a daily check-in of 100 yuan in Gemini-only credit; the operator provides a Magpie relay plugin (all per user report).",
+    summary: "A public service granting 50 yuan of general model credit on link registration — 50 after review, 5 upfront — and a daily check-in of 100 yuan in Gemini-only credit (all per user report). The operator provides a Magpie relay plugin (GitHub repository per user report). Access is limited to the PenguinHarness client (operator notice).",
+    details:
+      "The service calls itself Penguin Go (go.penguin.ooo; public homepage title). It is a public service (per user report): link registration grants 50 yuan of general model credit, with 50 after review and 5 upfront (all per user report); the daily check-in grants 100 yuan of Gemini-only credit (per user report; the in-site copy reads \"check in daily for free Gemini credit\", and the general/Gemini dual-balance design is the site's own). The operator provides a Magpie relay plugin: github.com/codeXz001/magpie-plugin-penguin-go, converting the OpenAI protocol to Penguin Go's MMSP, with four login methods — browser session capture, cookie string, ep_ API key, and one-click temp-email registration that auto-claims 5 yuan of general credit (all from the plugin repo README). Operator notice: third-party client access has been narrowed, and the service by default supports use only inside PenguinHarness; contact the admin for special needs. Credit displays in USD (displayCurrency USD). Registration method, model list, and multipliers are unverified, pending confirmation.",
+    registration: "Register through the link (per user report: 50 after review, 5 upfront); registration method unverified.",
+    signupBonus: "50 yuan general credit (granted after review, 5 upfront) (per user report)",
+    dailyCheckin: "100 yuan Gemini-only credit (per user report)",
+    models: "Unverified (the in-site model catalog syncs from /api/v1/models; Gemini / DeepSeek groups carry discounts — both the site's own design)",
+    experience: "50 yuan general credit on registration (after review) plus a 100 yuan Gemini-only daily check-in (all per user report)",
+    caveat: "The sign-up grant and check-in amount are per user report — confirm them on the service; the review standard for the post-review 50 is unspecified. The operator notice says access by default runs only through PenguinHarness, and third-party clients need admin approval; the relay plugin is a third-party script — assess the risk yourself. Model list and multipliers are unverified.",
+    benefits: ["Public service", "50 yuan on registration (after review)", "100 yuan Gemini-only check-in", "Magpie relay plugin", "PenguinHarness access"],
+  },
   "Solare": {
     name: "Solare",
     kind: "VPS section / 5 per daily check-in / free VPS after 20 days",

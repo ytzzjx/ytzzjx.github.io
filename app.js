@@ -26,6 +26,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "Penguin Go",
     "Solare",
     "Ninek中转",
     "GameArtAI 公益站",
@@ -514,6 +515,29 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-11 00:00",
+      addedAt: "2026-12-11",
+      updatedAt: "2026-12-11",
+      updateNote:
+        "新收录：公益站，链接注册送 50 元（通用模型额度）、审核之后送 50、注册先送 5；每日签到送 100 元（Gemini 专用额度）；站方提供 Magpie 反代插件（均为用户提供）。",
+      kind: "公益站 / 注册送 50（审核后）/ 签到 100 Gemini 专用 / 反代插件",
+      name: "Penguin Go",
+      summary:
+        "公益站，链接注册送 50 元（通用模型额度），审核之后送 50、注册先送 5；每日签到送 100 元（Gemini 专用额度）（均为用户提供）。站方提供 Magpie 反代插件（用户提供的 GitHub 仓库）。仅支持 PenguinHarness 客户端接入（站方公告）。",
+      details:
+        "站内名称 Penguin Go（go.penguin.ooo，公开首页标题）。公益站（用户提供）：链接注册送 50 元通用模型额度，审核之后送 50、注册先送 5（均为用户提供）；每日签到送 100 元 Gemini 专用额度（用户提供，站内文案为「每日签到免费领取 Gemini 额度」，通用/Gemini 双余额体系为站内既有设计）。站方提供 Magpie 反代插件：github.com/codeXz001/magpie-plugin-penguin-go，做 OpenAI 协议 ↔ Penguin Go MMSP 转换，支持浏览器 Cookie、Cookie 字符串、ep_ API Key 与临时邮箱一键建号（自动领 5 元通用余额）四种登录（均为插件仓库 README）。站方公告：已调整第三方客户端接入范围，默认仅支持在 PenguinHarness 中使用，特殊需求可联系管理员。货币按美元显示（displayCurrency USD）。注册方式、模型清单与倍率未核实，待确认。",
+
+      registration: "链接注册（用户提供：审核之后送 50、注册先送 5）；注册方式未核实。",
+      signupBonus: "50 元通用额度（审核后到账，注册先送 5）（用户提供）",
+      dailyCheckin: "100 元 Gemini 专用额度（用户提供）",
+      models: "未核实（站内模型目录经 /api/v1/models 动态同步，Gemini / DeepSeek 分组有折扣，均为站内既有设计）",
+      experience: "注册送 50 元通用额度（审核后）+ 每日签到 100 元 Gemini 专用额度（均为用户提供）",
+      caveat: "注册赠送与签到额度均为用户提供，以站内实际显示为准；「审核之后送 50」的审核标准未说明。站方公告默认仅支持 PenguinHarness 客户端接入，第三方客户端需联系管理员；反代插件为第三方脚本，自行评估风险。模型清单与倍率未核实。",
+      benefits: ["公益站", "注册送 50 元（审核后）", "签到 100 元 Gemini 专用", "Magpie 反代插件", "PenguinHarness 接入"],
+      url: "https://go.penguin.ooo/?invite=tK4Z5xOIB2Wq",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-11 00:00",
       addedAt: "2026-12-11",
