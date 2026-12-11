@@ -70,7 +70,6 @@
 | OmniRush | 公益站，**每天 10M gpt-6-astra**（用户提供）。**需绑定 Discord 和 GitHub，GitHub 账号注册不能短于 7 天**；免费额度每天刷新、无付费档，另有 GPT 6.1 Sol / GPT 6 Sol。 | [注册](https://omnirush.ai/console?ref=SUS3JHD9) |
 | 风绘 API | 公益站，**只能 GitHub 注册，注册送 2、签到 0.3**（用户提供）。目前只有 DeepSeek：**deepseek-flash 已是最新的 1017 版本**（当前限时免费）、deepseek-v4-pro。 | [注册](https://api.huidev.com/sign-up?aff=SPqL) |
 | 慧慧云 | 公益站，**注册送 1，签到随机 0.4~1，有免费分组**（用户提供）。**注册开放到 11 月 11 日**（用户提供）。免费分组实测可调 **auto（随机路由高级模型）、grok-4.7、grok-composer-2.5-fast、sensenova-6.8-flash-lite** 共 4 个模型；模型广场另有 Gemini、Claude (kiro)、按次计费的 Gemini 与 DeepSeek 分组。 | [注册](https://api.huihuiyun.top/register?aff=AHAL3TAU466P) |
-| 10API | 公益站，**每日签到可得 10M token**，可用 **deepseek-v4.1-flash** 与 **glm-5.3-flash**（均为用户提供）。QQ 群 1085268015。 | [注册](https://nextapi.store/login?inv=INVY5KXY1ZN) |
 | 大肥鱼公益站 | **公益新站（自研对话站，非 New API）**，仅 QQ 邮箱注册。聊天界面 + OpenAI 兼容 /v1 接口，**85 个模型**（Claude / GPT / Gemini / DeepSeek / GLM / Grok / Kimi 等），接口实测可调通。**注册即用基础套餐、当前无用量限制**；每日签到，**连续 5 天领重置卡**；**开服冲福利进行中**（按人数解锁全站额度翻倍等）。 | [注册](https://arc.103-121-95-72.sslip.io/register?invite=XXPSNBJP) |
 | xxzl 公益站 | 公益站，**新注册需注册满一年的 GitHub 账号；邮箱注册将不再开放，老用户需尽快绑定 GitHub 否则删号**。**邀请注册送 200、签到 5**。模型增至 **23 个、8 个分组**，含 Claude（opus 5-5、sonnet 5 等）/ GPT（astra、sol 等）/ DeepSeek（官方 key，每天 1000 刀共享池）/ GLM / Kimi；Claude、GPT、DeepSeek 另有**群友贡献高可用分组**。用户反馈 **astra 满血可过糖果题**。 | [注册](https://ai.1tim.com/sign-up?aff=TyKU) |
 | Artbloom 公益站 | 公益站，GitHub 注册（**账号需满一年**）送 **100 刀**，即到账。有 claude-opus-5、**claude-opus-5-5**（均 $2/$10 每百万 token）、DeepSeek-V4-Flash、kimi-k3（均 $1/$3）与生图模型（$0.02-0.5/张），OpenAI 兼容接口，模型页透明计价。 | [注册](https://api.artbloom.tech/signup?ref=564I5GN2SY) |
@@ -145,6 +144,7 @@
 
 当前归档（均不再提供访问链接）：
 
+- 10API（2026-12-11 下架）：站点要关闭了（用户提供），恢复后需重新核实。
 - 墨航（2026-12-10 下架）：进群邀请双方各送 5 的活动已取消（用户提供），恢复或重新核实时需确认现行福利。
 - 风辞云（2026-12-08 下架）：站点已下线（用户提供），恢复后需重新核实。
 - Fate New API（2026-09-09 下架）：站点暂时无法使用，恢复后需重新核实。
