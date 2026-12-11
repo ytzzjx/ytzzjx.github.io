@@ -520,7 +520,7 @@ const siteConfig = {
       addedAt: "2026-12-11",
       updatedAt: "2026-12-11",
       updateNote:
-        "新收录：公益站，链接注册送 50 元（通用模型额度）、审核之后送 50、注册先送 5；每日签到送 100 元（Gemini 专用额度）；站方提供 Magpie 反代插件（均为用户提供）。",
+        "新收录：公益站，链接注册送 50 元（通用模型额度）、审核之后送 50、注册先送 5；每日签到送 100 元（Gemini 专用额度）；站方提供 Magpie 反代插件（均为用户提供）。随后补公开价目：DeepSeek 工具按次计费、Gemini 系 5-7.5 折（用户提供）。",
       kind: "公益站 / 注册送 50（审核后）/ 签到 100 Gemini 专用 / 反代插件",
       name: "Penguin Go",
       summary:
@@ -531,9 +531,10 @@ const siteConfig = {
       registration: "邮箱或 GitHub 登录（用户提供），走邀请链接。",
       signupBonus: "50 元通用额度（审核后到账，注册先送 5）（用户提供）",
       dailyCheckin: "100 元 Gemini 专用额度（用户提供）",
-      models: "未核实（站内模型目录经 /api/v1/models 动态同步，Gemini / DeepSeek 分组有折扣，均为站内既有设计）",
-      experience: "注册送 50 元通用额度（审核后）+ 每日签到 100 元 Gemini 专用额度（均为用户提供）",
-      caveat: "注册赠送与签到额度均为用户提供，以站内实际显示为准；「审核之后送 50」的审核标准未说明。站方公告默认仅支持 PenguinHarness 客户端接入，第三方客户端需联系管理员；反代插件为第三方脚本，自行评估风险。模型清单与倍率未核实。",
+      models:
+        "公开价目（用户提供，人民币计价）：DeepSeek 工具按次计费——deepseek-asr ¥0.78/小时音频、deepseek-fetch 与 deepseek-search ¥5/1,000 次、deepseek-tts ¥3/10,000 字符；deepseek-flash（deepseek-v4.1-flash-1017）输入 ¥0.6/M、缓存 ¥0.012/M、输出 ¥2.4/M（省 40%）；deepseek-v4-pro（deepseek-v4-pro-0813）输入 ¥2.7/M、缓存 ¥0.09/M、输出 ¥8.1/M（省 40%）。Gemini 系多数 5 折（省 50%）：gemini-3.1-flash-image 输入 ¥1.75/M、图片输出 ¥210/M；3.1-flash-lite 输入 ¥0.875/M；3.1-pro-preview 输入 ¥7/M、输出 ¥42/M；3.5-flash 输入 ¥5.25/M；3.5-flash-lite 输入 ¥1.05/M；3.6-flash 与 3.8-flash 输入 ¥2.625/M（省 75%）；3.8-flash-tts 音频输出 ¥31.5/M；4-argon 输入 ¥14/M、输出 ¥70/M；4-hydrogen 输入 ¥5.25/M；embedding-001 ¥0.525/M、embedding-2 ¥0.7/M；nano-banana-2.1 与 nano-banana-3 图片输出 ¥105/M；omni-1.2-flash 视频输出 ¥42/M。完整清单与倍率以站内为准。",
+      experience: "注册送 50 元通用额度（审核后）+ 每日签到 100 元 Gemini 专用额度（均为用户提供）；DeepSeek 6 折、Gemini 5 折起（站内优惠横幅）",
+      caveat: "注册赠送与签到额度均为用户提供，以站内实际显示为准；「审核之后送 50」的审核标准未说明。模型价目为用户提供，站内优惠横幅为「DeepSeek-4.1F-1017 6 折，Gemini / NanoBanana 模型 5 折」，价目可能随时调整，以站内为准。站方公告默认仅支持 PenguinHarness 客户端接入，第三方客户端需联系管理员；反代插件为第三方脚本，自行评估风险。完整模型清单未核实。",
       benefits: ["公益站", "注册送 50 元（审核后）", "签到 100 元 Gemini 专用", "Magpie 反代插件", "PenguinHarness 接入"],
       url: "https://go.penguin.ooo/?invite=tK4Z5xOIB2Wq",
       tone: "active",
