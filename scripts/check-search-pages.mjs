@@ -20,7 +20,7 @@ export const checkSearchPages = async () => {
     const source = await readFile(path.join(ROOT, route.file), "utf8");
     const locale = route.path.startsWith("/en/") ? "en" : "zh-CN";
     const topic = TOPICS.find(({ slug }) => route.path.endsWith(`/topics/${slug}/`));
-    const expectedEntries = topic ? allEntries.filter((entry) => entry.pricing !== "paid" && topic.select(entry)) : allEntries;
+    const expectedEntries = topic ? allEntries.filter((entry) => (topic.slug === "vps" ? entry.vps : !entry.vps && entry.pricing !== "paid") && topic.select(entry)) : allEntries;
     const names = [...source.matchAll(/<article\b[^>]*data-entry-name="([^"]+)"/g)].map((match) => decode(match[1]));
     assert.equal(new Set(names).size, names.length, `${route.file} 出现重复站点`);
     assert.deepEqual([...names].sort(), expectedEntries.map(({ name }) => name).sort(), `${route.file} 原始 HTML 中的站点缺失或分组错误`);
@@ -46,7 +46,7 @@ export const checkSearchPages = async () => {
       if (asset && asset !== "favicon.svg") assert.equal(target.searchParams.get("v"), versions[asset], `${route.file} 的 ${asset} 版本未同步`);
     }
     if (!topic) {
-      for (const hook of ["data-brand", "data-language-switcher", "data-feed-search", "data-topic-path", "data-static-paid"]) assert.ok(source.includes(hook), `${route.file} 缺少 ${hook}`);
+      for (const hook of ["data-brand", "data-language-switcher", "data-feed-search", "data-topic-path", "data-static-paid", "data-static-vps"]) assert.ok(source.includes(hook), `${route.file} 缺少 ${hook}`);
       assert.equal((source.match(/data-brand(?:\s|>)/g) || []).length, 1, `${route.file} 品牌挂载点缺失`);
       assert.ok(source.includes('class="static-language-link"'), `${route.file} 缺少无需脚本的语言入口`);
     }

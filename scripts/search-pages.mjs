@@ -81,6 +81,29 @@ export const TOPICS = [
       ],
     },
   },
+  {
+    slug: "vps",
+    // 只收 VPS 专区条目；公益/付费区的 API 中转站不进这个页。
+    select: (entry) => Boolean(entry.vps),
+    zh: {
+      title: "免费 VPS 与云服务器白嫖导航",
+      description: "整理可通过注册赠送、每日签到或任务攒额度兑换的免费 VPS / 云服务器，对照获取方式、兑换条件与配置上限。",
+      paragraphs: [
+        "这里收录目录中 VPS 专区的免费或可白嫖服务器：额度通常来自注册赠送、每日签到或活动任务，攒够后可兑换或续期服务器。",
+        "「免费」多指用签到额度抵扣，不是无限制白送：注意兑换所需天数、服务器有效期、续期条件与超量收费。配置（CPU、内存、磁盘、槽位）以站内实时显示为准。",
+        "目录保留用户提供与站方页面等来源说明。活动随时可能调整或结束，注册前请确认当前规则。",
+      ],
+    },
+    en: {
+      title: "Free VPS and Cloud Server Directory",
+      description: "Compare free VPS / cloud servers earned through sign-up credit, daily check-ins, or tasks, with claim methods, redemption rules, and spec caps.",
+      paragraphs: [
+        "These are the free or claimable servers in the directory's VPS section: credit usually comes from sign-up gifts, daily check-ins, or event tasks, then converts into or renews a server.",
+        "Free often means paid by check-in credit rather than unlimited: watch the days needed to redeem, server expiry, renewal conditions, and overage billing. Specs (CPU, memory, disk, slots) follow the service's live display.",
+        "User reports and operator pages stay labeled in the records. Activities can change or end at any time; confirm current rules before registering.",
+      ],
+    },
+  },
 ];
 
 export const SEARCH_ROUTES = [
@@ -161,7 +184,7 @@ const schema = (entries, locale, config, title, description, canonical) => `<scr
 
 const topicLinks = (locale, copy) => `<nav class="topic-links" aria-label="${escape(copy.topicsLabel)}">
   <span>${escape(copy.topicsLabel)}</span>
-  ${TOPICS.map(({ slug }, index) => `<a href="${locale === "en" ? "/en" : ""}/topics/${slug}/">${escape([copy.topicClaude, copy.topicCheckin, copy.topicRegistration][index])}</a>`).join("\n")}
+  ${TOPICS.map(({ slug }, index) => `<a href="${locale === "en" ? "/en" : ""}/topics/${slug}/">${escape([copy.topicClaude, copy.topicCheckin, copy.topicRegistration, copy.topicVps][index])}</a>`).join("\n")}
 </nav>`;
 
 const replaceText = (html, hook, text) => html.replace(
@@ -177,8 +200,9 @@ const replaceRegion = (html, name, content) => {
 const renderHome = (template, locale, config) => {
   const copy = config.pageCopy[locale];
   const entries = orderedEntries(config);
-  const publicEntries = entries.filter((entry) => entry.pricing !== "paid");
-  const paidEntries = entries.filter((entry) => entry.pricing === "paid");
+  const vpsEntries = entries.filter((entry) => entry.vps);
+  const publicEntries = entries.filter((entry) => !entry.vps && entry.pricing !== "paid");
+  const paidEntries = entries.filter((entry) => !entry.vps && entry.pricing === "paid");
   let html = template.replace(/<html lang="[^"]*">/, `<html lang="${locale}">`);
   const hooks = {
     "data-brand": copy.brand, "data-title": copy.title, "data-intro": copy.intro,
@@ -190,6 +214,7 @@ const renderHome = (template, locale, config) => {
     "data-disclaimer": copy.disclaimer, "data-usage-notice": copy.usageNotice,
     "data-topics-label": copy.topicsLabel, "data-topic-claude": copy.topicClaude,
     "data-topic-checkin": copy.topicCheckin, "data-topic-registration": copy.topicRegistration,
+    "data-topic-vps": copy.topicVps,
     "data-filter-label": copy.filterLabel,
   };
   for (const [hook, value] of Object.entries(hooks)) html = replaceText(html, hook, value);
@@ -198,6 +223,7 @@ const renderHome = (template, locale, config) => {
   }
   html = replaceText(html, 'data-pricing-option="public"', `${copy.pricingPublic} ${publicEntries.length}`);
   html = replaceText(html, 'data-pricing-option="paid"', `${copy.pricingPaid} ${paidEntries.length}`);
+  html = replaceText(html, 'data-pricing-option="vps"', `${copy.pricingVps} ${vpsEntries.length}`);
   html = html.replace(/(<input[\s\S]*?data-feed-search[\s\S]*?>)/, (input) => input.replace(/placeholder="[^"]*"/, `placeholder="${escape(copy.searchPlaceholder)}"`).replace(/aria-label="[^"]*"/, `aria-label="${escape(copy.searchPlaceholder)}"`));
   html = html.replace(/<noscript>[\s\S]*?<\/noscript>/, `<noscript><p class="site-disclaimer">${locale === "en" ? "The full directory is available below. Open a service or expand its details. Enable JavaScript for search, filters, and theme switching." : "当前显示完整静态目录，可直接打开站点或展开详情。启用 JavaScript 后可搜索、筛选和切换主题。"}</p></noscript>`);
   // 绝对路径让 /en/ 和 History API 切换后的资源请求仍指向同一份文件。
@@ -206,6 +232,7 @@ const renderHome = (template, locale, config) => {
   html = html.replace(/aria-label="按需求浏览"/, `aria-label="${escape(copy.topicsLabel)}"`);
   html = replaceRegion(html, "static-directory", publicEntries.map((entry) => renderCard(entry, locale, config)).join("\n"));
   html = replaceRegion(html, "static-paid", `<details class="static-paid" data-static-paid><summary>${escape(copy.pricingPaid)} ${paidEntries.length}</summary><p class="site-disclaimer">${escape(copy.pricingPaidNote)}</p><div class="feed-list">${paidEntries.map((entry) => renderCard(entry, locale, config)).join("\n")}</div></details>`);
+  html = replaceRegion(html, "static-vps", `<div class="static-paid" data-static-vps><p class="site-disclaimer">${escape(copy.pricingVpsNote)}</p><div class="feed-list">${vpsEntries.map((entry) => renderCard(entry, locale, config)).join("\n")}</div></div>`);
   const canonical = `${ORIGIN}${locale === "en" ? "/en/" : "/"}`;
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escape(copy.documentTitle)}</title>`);
   html = html.replace(/(<meta\s+name="description"\s+content=")[^"]*/, `$1${escape(copy.metaDescription)}`);
@@ -228,7 +255,7 @@ const renderHome = (template, locale, config) => {
 const renderTopic = (topic, locale, config) => {
   const content = topic[locale === "en" ? "en" : "zh"];
   const copy = config.pageCopy[locale];
-  const entries = orderedEntries(config).filter((entry) => entry.pricing !== "paid" && topic.select(entry));
+  const entries = orderedEntries(config).filter((entry) => (topic.slug === "vps" ? entry.vps : !entry.vps && entry.pricing !== "paid") && topic.select(entry));
   const zhPath = `/topics/${topic.slug}/`;
   const enPath = `/en/topics/${topic.slug}/`;
   const canonical = `${ORIGIN}${locale === "en" ? enPath : zhPath}`;

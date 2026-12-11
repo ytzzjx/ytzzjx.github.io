@@ -222,8 +222,9 @@ for (const entry of siteConfig.entries) {
   if (!entry.kind) fail(`「${entry.name}」缺少 kind，新收录进「最近变更」时会没有说明`);
 }
 
-// 5g. 「公益 / 付费」展示分区：付费站写 pricing: "paid"，不写即公益；
+// 5g. 「公益 / 付费 / VPS」展示分区：付费站写 pricing: "paid"，不写即公益；
 //     鸡蛋站（egg: true）本质是付费站，必须写 "paid"，但展示上强制归公益区。
+//     VPS 专区用 vps: true 标记，不再参与公益/付费划分。
 //     写错值会被当成公益，站点静默出现在错误的分区里，所以这里卡住。
 for (const entry of [...siteConfig.entries, ...archivedEntries]) {
   if (entry.pricing !== undefined && entry.pricing !== "paid") {
@@ -234,11 +235,13 @@ for (const entry of [...siteConfig.entries, ...archivedEntries]) {
   }
 }
 const eggEntries = siteConfig.entries.filter((entry) => entry.egg);
-const paidEntries = siteConfig.entries.filter((entry) => !entry.egg && entry.pricing === "paid");
-const publicEntries = siteConfig.entries.filter((entry) => entry.egg || entry.pricing !== "paid");
+const vpsEntries = siteConfig.entries.filter((entry) => entry.vps);
+const paidEntries = siteConfig.entries.filter((entry) => !entry.vps && !entry.egg && entry.pricing === "paid");
+const publicEntries = siteConfig.entries.filter((entry) => !entry.vps && (entry.egg || entry.pricing !== "paid"));
 if (!paidEntries.length) fail("付费分区没有任何站点，切到付费会是空列表");
 if (!publicEntries.length) fail("公益分区没有任何站点，默认打开会是空列表");
-notes.push(`分区：公益 ${publicEntries.length} 个（含鸡蛋站 ${eggEntries.length} 个），付费 ${paidEntries.length} 个`);
+if (!vpsEntries.length) fail("VPS 分区没有任何站点，切到 VPS 会是空列表");
+notes.push(`分区：公益 ${publicEntries.length} 个（含鸡蛋站 ${eggEntries.length} 个），付费 ${paidEntries.length} 个，VPS ${vpsEntries.length} 个`);
 
 // 6. 两份 README 都要覆盖到每个站点。英文 README 用英文名，且两份都带直达链接，
 //    所以中文名、英文名、URL 命中任意一个就算已覆盖。

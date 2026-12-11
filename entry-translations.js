@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "Solare": {
+    name: "Solare",
+    kind: "VPS section / 5 per daily check-in / free VPS after 20 days",
+    updateNote: "New listing: the first entry in the VPS section — the daily check-in grants 5, and 20 days of check-ins can be redeemed for a free VPS (all per user report).",
+    summary: "A free VPS / cloud server: the daily check-in grants 5, and 20 days of check-ins can be redeemed for a free VPS (all per user report). Free servers need no card (operator page); the credit currency is Sun, spendable on CPU, memory, disk, and slots.",
+    details:
+      "The service calls itself Solare (me.solare.cc, titled \"Solare Console\"; public homepage). It is a free VPS / cloud server: the daily check-in grants 5, and 20 days of check-ins can be redeemed for a free VPS (all per user report). The operator page says free servers are \"free forever\" with \"no card required\"; the free plan includes 2 server slots with 5 GB memory / 25 GB disk and 1 extra port each; the credit currency is Sun, claimed via daily rewards with a streak bonus, spendable on CPU / memory / disk upgrades, slots, and ports, and a mini-game quest can unlock an upgrade. Registration method and app templates are unverified, pending confirmation.",
+    registration: "Register through the referral link (invite path /r/; registration method unverified).",
+    signupBonus: "To confirm",
+    dailyCheckin: "5 (per user report); 20 days of check-ins can be redeemed for a free VPS (per user report)",
+    models: "Not applicable: a VPS / cloud server, offering servers rather than AI models",
+    experience: "5 per daily check-in, 20 days toward a free VPS; free slots carry 5 GB memory / 25 GB disk (check-in and redemption per user report, specs from the operator page)",
+    caveat: "The 5 check-in and the 20-day free-VPS redemption are per user report — confirm them on the service. The free plan's specs, expiry, and renewal conditions follow the operator page and may change; accounts go through operator review, during which rewards and new servers are paused (operator notice). The invite path /r/kjz3vecv is kept as recorded.",
+    benefits: ["VPS section", "5 per daily check-in", "Free VPS after 20 days", "No card required", "2 server slots"],
+  },
   "Ninek中转": {
     name: "Ninek Relay",
     kind: "Paid service / egg / 5 on registration / 1-5 per check-in",

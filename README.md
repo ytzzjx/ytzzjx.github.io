@@ -4,7 +4,7 @@
 
 整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务；带鸡蛋标记的站本质是付费站，展示在公益区。
 
-**[打开导航](https://ytzzjx.github.io/)** · [Claude 公益 API](https://ytzzjx.github.io/topics/claude/) · [每日签到与免费额度](https://ytzzjx.github.io/topics/daily-checkin/) · [邮箱注册与账号绑定条件](https://ytzzjx.github.io/topics/registration/)
+**[打开导航](https://ytzzjx.github.io/)** · [Claude 公益 API](https://ytzzjx.github.io/topics/claude/) · [每日签到与免费额度](https://ytzzjx.github.io/topics/daily-checkin/) · [邮箱注册与账号绑定条件](https://ytzzjx.github.io/topics/registration/) · [免费 VPS 专区](https://ytzzjx.github.io/topics/vps/)
 
 **使用提醒：不建议拿中转站的模型做逆向、蒸馏、涩情等操作，除非站点明确公告不禁止。** 这类用法会把站方买来的上游账号搞封，最后是整站的人一起没得用。
 
@@ -20,6 +20,7 @@
 
 | 站点 | 简介 | 直达 |
 | --- | --- | --- |
+| Solare | **VPS 专区**：免费 VPS / 云服务器，**每日签到 5，签到满 20 天能换一台免费 VPS**（均为用户提供）。免费服务器**无需银行卡**（站方页面），免费套餐含 2 个服务器槽位（每槽位 5 GB 内存 / 25 GB 磁盘）；额度货币为 Sun，可升级配置。 | [注册](https://me.solare.cc/r/kjz3vecv) |
 | Ninek中转 | 付费站（鸡蛋，展示在公益区），**GitHub 与 linux.sb 登录，注册送 5**；**签到每天 1-5**——签到活动有效期 15 天、持续到周日结束，之后恢复日常签到额度；**最近是无限使用，没额度了可以找站长加**；记得调用，小心删额度（均为用户提供）。 | [注册](https://ninek.eu.cc/register?inviteCode=EA7G0R) |
 | GameArtAI 公益站 | 公益站，**注册送 50**（用户提供），**每日签到一次得 50 额度**；**邀请加并发**（第 1 人 +1、第 2 人 +3，单账号上限 16）；页面示例 **gpt-6.2-astra 倍率 0.01x**。仅支持 **/v1/responses** 端点，接入 https://gameartai.top/v1（签到、邀请、倍率为站方页面）。**严禁破甲与越界使用（超限封号）**；数据会被记录上传，站长拟用于模型训练（需单独授权）。 | [注册](https://gameartai.top/?invite=requiem) |
 | ChatflowsAI 公益站 | 公益站，**TG 注册，每日签到 50 额度**；**TG 群福利：新人进群一键到账、定时签到 3 额度/小时（一天 24 次）**（均为用户提供）。**倍率 0.05**；模型 **gpt-6-astra、gpt-6.1-sol**（均 272K 上下文、推理与图片）。**不准破甲，破甲会封号**。TG 群 https://t.me/+FSgo-MTBEN5hNGY0。 | [注册](https://ai.chatflowsai.com/register?aff=YS7T2GKQZH6P) |
