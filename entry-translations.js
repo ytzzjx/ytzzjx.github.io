@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "DSH API": {
+    name: "DSH API",
+    kind: "Paid service / egg / 250M tokens on registration / 550M per referral",
+    updateNote: "New listing: a paid service (egg, shown in the public section) granting 250 million tokens on registration, usable on the reverse-proxy group; the domestic-model referral bonus has been raised again — 550 million for one referral (all per user report).",
+    summary: "A paid service (egg, shown in the public section) granting 250 million tokens on registration, usable on the reverse-proxy group; the domestic-model referral bonus has been raised again — 550 million for one referral (all per user report). QQ email registration only, with email verification and a captcha; official QQ group 1005310288 (operator page).",
+    details:
+      "The service calls itself DSH API (api.dshapi.icu), subtitled \"AI 大模型聚合中转-官方QQ群：1005310288\". It is a paid service treated as an egg and shown in the public section (marked as an egg station by the user): registration grants 250 million tokens, usable on the reverse-proxy group; the domestic-model referral bonus has been raised again, with 550 million for one referral (all per user report; the unit of the referral bonus is unspecified). The public homepage config (operator page) shows registration enabled, QQ email only (@qq.com), email verification required, a Turnstile captcha, no GitHub / Linux DO or other third-party login, and no password reset; payments are enabled; credit displays in CNY (¥); API base https://api.dshapi.icu/v1; a custom menu item \"务必加入官方Q群\" links to https://qm.qq.com/q/oiafFy2678. Model list, check-in, and multipliers are unverified, pending confirmation.",
+    registration: "QQ email registration only (@qq.com), with email verification and a captcha (operator page); use the referral link.",
+    signupBonus: "250 million tokens, usable on the reverse-proxy group (per user report)",
+    dailyCheckin: "To confirm",
+    models: "To confirm (the user mentions a domestic-model group and a reverse-proxy group; the full list is unverified)",
+    experience: "250 million tokens on registration (usable on the reverse-proxy group); 550 million for one referral (all per user report)",
+    caveat: "Marked as an egg group by the user: claim only free credit such as the sign-up gift and referral rewards; the paid experience has not been tested, so top up with caution. The sign-up gift and referral bonus are per user report — confirm them on the service; the unit of the 550 million referral bonus is unspecified, and the billing group and validity of the granted tokens are unstated. Payments are enabled (operator page). Model list and multipliers are unverified.",
+    benefits: ["Paid service (egg)", "Egg perks", "250M tokens on registration", "Reverse-proxy group access", "550M per referral", "QQ email registration"],
+  },
   "Penguin Go": {
     name: "Penguin Go",
     kind: "Public service / 50 on registration (after review) / 100 Gemini-only check-in / relay plugin",

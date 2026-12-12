@@ -20,6 +20,7 @@
 
 | 站点 | 简介 | 直达 |
 | --- | --- | --- |
+| DSH API | 付费站（鸡蛋，展示在公益区），**注册获赠 2.50 亿 Tokens，可使用逆向分组；国模邀请再次加码，邀请 1 人送 5.5 亿**（均为用户提供）。**仅限 QQ 邮箱注册**，需邮箱验证与人机验证；官方 QQ 群 1005310288（站方页面）。 | [注册](https://api.dshapi.icu/register?aff=MWQE2EBPLT3V) |
 | Penguin Go | 公益站，**邮箱 / GitHub 登录**；**链接注册送 50 元（通用模型额度）——审核之后送 50、注册先送 5**；**每日签到送 100 元（Gemini 专用额度）**（均为用户提供）。**DeepSeek 6 折、Gemini 5 折起**：deepseek-flash 输入 ¥0.6/M、gemini-3.8-flash 输入 ¥2.625/M 等公开价目（用户提供）。站方提供 **Magpie 反代插件**；默认仅支持 PenguinHarness 客户端接入（站方公告）。 | [注册](https://go.penguin.ooo/?invite=tK4Z5xOIB2Wq) |
 | Solare | **VPS 专区**：免费 VPS / 云服务器，**每日签到 5，签到满 20 天能换一台免费 VPS**（均为用户提供）。免费服务器**无需银行卡**（站方页面），免费套餐含 2 个服务器槽位（每槽位 5 GB 内存 / 25 GB 磁盘）；额度货币为 Sun，可升级配置。 | [注册](https://me.solare.cc/r/kjz3vecv) |
 | Ninek中转 | 付费站（鸡蛋，展示在公益区），**GitHub 与 linux.sb 登录，注册送 5**；**签到每天 1-5**——签到活动有效期 15 天、持续到周日结束，之后恢复日常签到额度；**最近是无限使用，没额度了可以找站长加**；记得调用，小心删额度（均为用户提供）。 | [注册](https://ninek.eu.cc/register?inviteCode=EA7G0R) |

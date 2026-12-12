@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-11",
+  lastUpdated: "2026-12-12",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -32,6 +32,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "DSH API",
     "Penguin Go",
     "Solare",
     "Ninek中转",
@@ -521,6 +522,31 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-12 00:00",
+      addedAt: "2026-12-12",
+      updatedAt: "2026-12-12",
+      updateNote:
+        "新收录：付费站（鸡蛋，展示在公益区），注册获赠 2.50 亿 Tokens、可使用逆向分组；国模邀请再次加码，邀请 1 人送 5.5 亿（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 注册送 2.50 亿 Tokens / 邀请 1 人送 5.5 亿",
+      name: "DSH API",
+      egg: true,
+      pricing: "paid",
+      summary:
+        "付费站（鸡蛋，展示在公益区），注册获赠 2.50 亿 Tokens，可使用逆向分组；国模邀请再次加码，邀请 1 人送 5.5 亿（均为用户提供）。仅限 QQ 邮箱注册，需邮箱验证与人机验证；官方 QQ 群 1005310288（站方页面）。",
+      details:
+        "站内名称 DSH API（api.dshapi.icu），副标题「AI 大模型聚合中转-官方QQ群：1005310288」。付费站，按鸡蛋对待、展示在公益区（用户点名鸡蛋分区）：注册获赠 2.50 亿 Tokens，可使用逆向分组；国模邀请再次加码，邀请 1 人送 5.5 亿（均为用户提供，邀请奖励的单位未注明）。公开首页配置（站方页面）：注册开启，仅限 @qq.com 邮箱注册，需邮箱验证，有 Turnstile 人机验证，无 GitHub / Linux DO 等第三方登录，未开放密码找回；支付入口开启；额度按人民币（¥）显示；接入地址 https://api.dshapi.icu/v1；自定义菜单「务必加入官方Q群」，加群链接 https://qm.qq.com/q/oiafFy2678。模型清单、签到与倍率未核实，待确认。",
+
+      registration: "仅限 QQ 邮箱注册（@qq.com），需邮箱验证与人机验证（站方页面）；走邀请链接。",
+      signupBonus: "2.50 亿 Tokens，可使用逆向分组（用户提供）",
+      dailyCheckin: "待确认",
+      models: "待确认（用户提到国模分组与逆向分组；完整清单未核实）",
+      experience: "注册送 2.50 亿 Tokens（可用逆向分组）；邀请 1 人送 5.5 亿（均为用户提供）",
+      caveat: "鸡蛋分组（用户点名）：只薅注册赠送与邀请奖励等免费额度，付费体验没验证过，充值请谨慎。注册赠送与邀请奖励为用户提供，以站内实际显示为准；邀请奖励 5.5 亿的单位未注明，赠送 Tokens 的计价分组与有效期未说明。支付入口开启（站方页面）。模型清单与倍率未核实。",
+      benefits: ["付费站（鸡蛋）", "鸡蛋福利", "注册送 2.50 亿 Tokens", "可用逆向分组", "邀请 1 人送 5.5 亿", "QQ 邮箱注册"],
+      url: "https://api.dshapi.icu/register?aff=MWQE2EBPLT3V",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-11 00:00",
       addedAt: "2026-12-11",
