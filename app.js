@@ -10,6 +10,11 @@ const siteConfig = {
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
     {
+      site: "鸡蛋交流群",
+      text: "鸡蛋交流群：QQ 1127560013（站长的群，欢迎鸡蛋站玩家进群交流）。",
+      textEn: "Egg exchange group: QQ 1127560013 (the maintainer's own group — egg-station players welcome).",
+    },
+    {
       site: "慧慧云",
       text: "慧慧云注册开放到 11 月 11 日，要注册的抓紧。",
       textEn: "HuiHuiYun registration is open until November 11 — register soon.",
@@ -22,7 +27,7 @@ const siteConfig = {
       expiresOn: "2026-11-18",
     },
   ],
-  announcementsEn: { 慧慧云: "HuiHuiYun", 晚晚舟: "Wanwanzhou" },
+  announcementsEn: { 慧慧云: "HuiHuiYun", 晚晚舟: "Wanwanzhou", 鸡蛋交流群: "Egg Exchange Group" },
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
