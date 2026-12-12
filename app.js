@@ -34,7 +34,6 @@ const siteConfig = {
   displayOrder: [
     "DSH API",
     "Penguin Go",
-    "Solare",
     "Ninek中转",
     "GameArtAI 公益站",
     "ChatflowsAI 公益站",
@@ -147,6 +146,27 @@ const siteConfig = {
   // 已失效的站点搬到这里：页面不再渲染，但数据完整保留，万一恢复就把对象移回 entries
   // 并把名字加回 displayOrder。英文文案仍留在 entryTranslations 里，不用来回搬。
   archivedEntries: [
+    {
+      archivedAt: "2026-12-12",
+      archivedReason: "站点已下线（用户提供）；已从在线列表下架并移入失效区，恢复后需重新核实。",
+      publishedAt: "2026-12-11 00:00",
+      addedAt: "2026-12-11",
+      updatedAt: "2026-12-12",
+      updateNote: "站点已下线（用户提供），已从在线列表下架并移入失效区。",
+      kind: "已下架 / 等待恢复",
+      name: "Solare",
+      summary: "站点已下线（用户提供），已移入失效区。此前为免费 VPS / 云服务器站点：每日签到 5，签到满 20 天能换一台免费 VPS（均为用户提供）。",
+      details: "站内名称 Solare（me.solare.cc，标题「Solare Console」）。站点已下线（用户提供），恢复时间未知。下线前的历史信息：免费 VPS / 云服务器，每日签到 5，签到满 20 天能换一台免费 VPS（均为用户提供）；站方页面显示免费服务器「无需银行卡」「永久免费」，免费套餐含 2 个服务器槽位、每槽位 5 GB 内存 / 25 GB 磁盘与 1 个额外端口，额度货币为 Sun，可用于升级配置（站方页面）。恢复后需重新核实签到、兑换与套餐。",
+      registration: "站点已下线；原为走邀请链接注册（邀请路径 /r/）。",
+      signupBonus: "原为待确认",
+      dailyCheckin: "原为 5（用户提供）；签到满 20 天能换一台免费 VPS",
+      models: "原为不适用（VPS / 云服务器站点，提供服务器而非 AI 模型）；当前站点已下线",
+      experience: "站点已下线，恢复时间未知；原为每日签到 5、攒 20 天换一台免费 VPS",
+      caveat: "站点已下线（用户提供），恢复时间未知；已从在线列表下架并移入失效区，恢复后需重新核实。此前的签到与兑换信息均为下线前口径。",
+      benefits: ["已下线", "原签到 5", "原满 20 天换免费 VPS"],
+      url: "https://me.solare.cc/r/kjz3vecv",
+      tone: "caution",
+    },
     {
       archivedAt: "2026-12-11",
       archivedReason: "站点要关闭了（用户提供）；已从在线列表下架并移入失效区，恢复后需重新核实。",
@@ -569,30 +589,6 @@ const siteConfig = {
       caveat: "注册赠送与签到额度均为用户提供，以站内实际显示为准；「审核之后送 50」的审核标准未说明。模型价目为用户提供，站内优惠横幅为「DeepSeek-4.1F-1017 6 折，Gemini / NanoBanana 模型 5 折」，价目可能随时调整，以站内为准。站方公告默认仅支持 PenguinHarness 客户端接入，第三方客户端需联系管理员；反代插件为第三方脚本，自行评估风险。完整模型清单未核实。",
       benefits: ["公益站", "注册送 50 元（审核后）", "签到 100 元 Gemini 专用", "Magpie 反代插件", "PenguinHarness 接入"],
       url: "https://go.penguin.ooo/?invite=tK4Z5xOIB2Wq",
-      tone: "active",
-    },
-    {
-      publishedAt: "2026-12-11 00:00",
-      addedAt: "2026-12-11",
-      updatedAt: "2026-12-11",
-      updateNote:
-        "新收录：VPS 专区首个站点，每日签到 5，签到满 20 天能换一台免费 VPS（均为用户提供）。",
-      kind: "VPS 专区 / 每日签到 5 / 满 20 天换免费 VPS",
-      name: "Solare",
-      vps: true,
-      summary:
-        "免费 VPS / 云服务器，每日签到 5，签到满 20 天能换一台免费 VPS（均为用户提供）。免费服务器无需银行卡（站方页面）；额度货币为 Sun，可升级 CPU、内存、磁盘与槽位。",
-      details:
-        "站内名称 Solare（me.solare.cc，标题「Solare Console」，公开首页）。免费 VPS / 云服务器：每日签到 5，签到满 20 天能换一台免费 VPS（均为用户提供）。站方页面显示免费服务器「无需银行卡」「永久免费」，免费套餐含 2 个服务器槽位、每槽位 5 GB 内存 / 25 GB 磁盘与 1 个额外端口；额度货币为 Sun，每日签到领取，连续领取有加成，可用来升级 CPU / 内存 / 磁盘、槽位与端口，也有小游戏任务可解锁升级。注册方式与模型（应用模板）清单未核实，待确认。",
-
-      registration: "走邀请链接注册（邀请路径 /r/；注册方式未核实）。",
-      signupBonus: "待确认",
-      dailyCheckin: "5（用户提供）；签到满 20 天能换一台免费 VPS（用户提供）",
-      models: "不适用：VPS / 云服务器站点，提供服务器而非 AI 模型",
-      experience: "每日签到 5，攒 20 天换一台免费 VPS；免费槽位 5 GB 内存 / 25 GB 磁盘（签到与兑换为用户提供，配置为站方页面）",
-      caveat: "签到 5 与「满 20 天换免费 VPS」为用户提供，以站内实际显示为准。免费套餐的配置、有效期与续期条件为站方页面口径，可能调整；账号需通过站方审核，审核期间奖励与新服务器会暂停（站方提示）。邀请参数 /r/kjz3vecv 原样保留。",
-      benefits: ["VPS 专区", "每日签到 5", "满 20 天换免费 VPS", "无需银行卡", "2 个服务器槽位"],
-      url: "https://me.solare.cc/r/kjz3vecv",
       tone: "active",
     },
     {
@@ -3009,7 +3005,6 @@ const pageCopy = {
     topicClaude: "Claude 公益 API",
     topicCheckin: "每日签到与免费额度",
     topicRegistration: "邮箱注册与账号绑定条件",
-    topicVps: "免费 VPS 专区",
     lastUpdated: "更新于",
     signupBonus: "注册赠送",
     dailyCheckin: "每日签到",
@@ -3032,10 +3027,8 @@ const pageCopy = {
     pricingLabel: "站点类型",
     pricingPublic: "公益",
     pricingPaid: "付费",
-    pricingVps: "VPS",
     pricingPublicNote: "免费额度为主，部分半公益站也支持充值；带鸡蛋标记的站本质是付费站，只薅免费额度即可，充值请谨慎",
     pricingPaidNote: "以下都需要充值，注册赠送只够试用。最近 GPT 风控比较严，降智很影响体验，建议优先选有降智检测或有说明的站点；实在不行，充值前先让模型画一个鹈鹕骑自行车的 SVG 自测一下，别钱白花了还没推进进度。",
-    pricingVpsNote: "免费或可白嫖的 VPS / 云服务器专区：注册赠送、每日签到攒额度，攒够可换免费服务器；具体配置、有效期与续期条件以各站说明为准。",
     pricingSwitched: "已切换到{tab}，共 {count} 个站点",
     changesAddedLabel: "新收录",
     changesArchivedLabel: "下架",
@@ -3106,7 +3099,6 @@ const pageCopy = {
     topicClaude: "Claude API services with free credit",
     topicCheckin: "Daily check-ins and free credit",
     topicRegistration: "Email registration and account requirements",
-    topicVps: "Free VPS directory",
     lastUpdated: "Updated",
     signupBonus: "Sign-up bonus",
     dailyCheckin: "Daily check-in",
@@ -3129,10 +3121,8 @@ const pageCopy = {
     pricingLabel: "Service type",
     pricingPublic: "Free",
     pricingPaid: "Paid",
-    pricingVps: "VPS",
     pricingPublicNote: "Mostly free credit; some freemium services also accept top-ups. Sites marked with an egg are paid services in nature — claim only the free credit and top up with caution",
     pricingPaidNote: "All of these need a top-up, and sign-up credit only covers a trial. GPT risk control has been strict lately and dumbing-down heavily affects the experience, so prefer services with dumbing-down detection or a stated policy; failing that, before paying, have the model draw an SVG of a pelican riding a bicycle as a self-test — don't waste money without making progress.",
-    pricingVpsNote: "A section for free or claimable VPS / cloud servers: sign-up credit and daily check-ins build up toward a free server; exact specs, expiry, and renewal conditions follow each service's own terms.",
     pricingSwitched: "Switched to {tab}, {count} services",
     changesAddedLabel: "New",
     changesArchivedLabel: "Delisted",
@@ -3212,7 +3202,7 @@ let currentLocale = defaultLocale;
 
 // 公益区是主场，所以每次打开都从公益开始，不记住上次选的付费区。
 const defaultPricing = "public";
-const supportedPricing = new Set([defaultPricing, "paid", "vps"]);
+const supportedPricing = new Set([defaultPricing, "paid"]);
 let currentPricing = defaultPricing;
 
 // 搜索与快捷标签过滤状态
@@ -3424,8 +3414,7 @@ const showCopyFeedback = (element, text) => {
 
 // 不写 pricing 就算公益，这样只有纯付费站需要标注。
 // 鸡蛋站本质是付费站（pricing: "paid"），但只在公益区展示，所以这里强制归公益。
-// vps: true 的站进 VPS 专区，不再参与公益/付费划分。
-const entryPricing = (entry) => (entry.vps ? "vps" : entry.egg ? "public" : entry.pricing === "paid" ? "paid" : "public");
+const entryPricing = (entry) => (entry.egg ? "public" : entry.pricing === "paid" ? "paid" : "public");
 
 const getStoredLocale = () => {
   try {
@@ -3949,7 +3938,6 @@ const renderPage = () => {
   applyText("[data-topic-claude]", copy.topicClaude);
   applyText("[data-topic-checkin]", copy.topicCheckin);
   applyText("[data-topic-registration]", copy.topicRegistration);
-  applyText("[data-topic-vps]", copy.topicVps);
   document.querySelectorAll("[data-topic-path]").forEach((link) => {
     link.setAttribute("href", `${currentLocale === "en" ? "/en" : ""}/topics/${link.dataset.topicPath}/`);
   });
@@ -4048,13 +4036,13 @@ const renderPage = () => {
     btn.setAttribute("aria-pressed", String(btn.dataset.filterTag === currentFilterTag));
   });
 
-  applyText("[data-section-note]", currentPricing === "paid" ? copy.pricingPaidNote : currentPricing === "vps" ? copy.pricingVpsNote : copy.pricingPublicNote);
+  applyText("[data-section-note]", currentPricing === "paid" ? copy.pricingPaidNote : copy.pricingPublicNote);
   applyText("[data-site-count]", String(visibleEntries.length).padStart(2, "0"));
   document.querySelector("[data-pricing-switcher]")?.setAttribute("aria-label", copy.pricingLabel);
   document.querySelectorAll("[data-pricing-option]").forEach((button) => {
     const value = button.dataset.pricingOption;
     const count = orderedEntries.filter((entry) => entryPricing(entry) === value).length;
-    button.textContent = `${value === "paid" ? copy.pricingPaid : value === "vps" ? copy.pricingVps : copy.pricingPublic} ${count}`;
+    button.textContent = `${value === "paid" ? copy.pricingPaid : copy.pricingPublic} ${count}`;
     button.setAttribute("aria-pressed", String(value === currentPricing));
   });
 
@@ -4107,7 +4095,7 @@ const setPricing = (pricing, { announce = true } = {}) => {
       const copy = pageCopy[currentLocale];
       const count = siteConfig.entries.filter((entry) => entryPricing(entry) === pricing).length;
       status.textContent = copy.pricingSwitched
-        .replace("{tab}", pricing === "paid" ? copy.pricingPaid : pricing === "vps" ? copy.pricingVps : copy.pricingPublic)
+        .replace("{tab}", pricing === "paid" ? copy.pricingPaid : copy.pricingPublic)
         .replace("{count}", String(count));
     }
   }

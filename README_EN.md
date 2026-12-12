@@ -4,7 +4,7 @@
 
 A directory of Claude, GPT, and Gemini API relay services, free credit, registration requirements, daily check-ins, and risk notes. Free, freemium, and paid services are listed separately. Sites marked with an egg are paid services in nature, shown in the public section.
 
-**[Open the English directory](https://ytzzjx.github.io/en/)** · [Claude API services](https://ytzzjx.github.io/en/topics/claude/) · [Daily check-ins and free credit](https://ytzzjx.github.io/en/topics/daily-checkin/) · [Email registration and account requirements](https://ytzzjx.github.io/en/topics/registration/) · [Free VPS directory](https://ytzzjx.github.io/en/topics/vps/)
+**[Open the English directory](https://ytzzjx.github.io/en/)** · [Claude API services](https://ytzzjx.github.io/en/topics/claude/) · [Daily check-ins and free credit](https://ytzzjx.github.io/en/topics/daily-checkin/) · [Email registration and account requirements](https://ytzzjx.github.io/en/topics/registration/)
 
 **Usage note: do not use a relay service's models for reverse engineering, distillation, or pornographic content unless the service explicitly says it allows them.** That kind of use gets the upstream accounts the operator paid for banned, and everyone on the service loses access.
 
@@ -21,8 +21,7 @@ These are the sites I currently track that still accept registration, with the m
 | Site | Summary | Link |
 | --- | --- | --- |
 | DSH API | A paid service (egg, shown in the public section): **registration grants 250 million tokens, usable on the reverse-proxy group; the domestic-model referral bonus has been raised again — 550 million for one referral** (all per user report). **QQ email registration only**, with email verification and a captcha; official QQ group 1005310288 (operator page). | [Register](https://api.dshapi.icu/register?aff=MWQE2EBPLT3V) |
-| Penguin Go | A public service with **email / GitHub login**: **link registration grants 50 yuan of general model credit — 50 after review, 5 upfront**; the **daily check-in grants 100 yuan of Gemini-only credit** (all per user report). **DeepSeek at 60%, Gemini from 50%** of list: deepseek-flash input ¥0.6/M, gemini-3.8-flash input ¥2.625/M, and more (per user report). The operator provides a **Magpie relay plugin**; access by default runs only through the PenguinHarness client (operator notice). | [Register](https://go.penguin.ooo/?invite=tK4Z5xOIB2Wq) |
-| Solare | **VPS section**: a free VPS / cloud server — **the daily check-in grants 5, and 20 days of check-ins can be redeemed for a free VPS** (all per user report). Free servers need **no card** (operator page); the free plan includes 2 server slots (5 GB memory / 25 GB disk each); credit currency is Sun, spendable on upgrades. | [Register](https://me.solare.cc/r/kjz3vecv) |
+| Penguin Go |
 | Ninek Relay | A paid service (egg, shown in the public section) with **GitHub and linux.sb login, granting 5 on registration**; **check-ins run 1-5 a day** during a 15-day event that lasts through Sunday, after which the regular check-in returns; **usage is unlimited recently, and you can ask the operator to add credit when it runs out**; keep using it and watch out for credit deductions (all per user report). | [Register](https://ninek.eu.cc/register?inviteCode=EA7G0R) |
 | GameArtAI | A public service **granting 50 credit on registration** (per user report) **and 50 credit per daily check-in**; **referrals raise the concurrency cap** (first invite +1, second +3, per-account cap 16); the sample model **gpt-6.2-astra runs at 0.01x**. Only the **/v1/responses** endpoint is supported, at https://gameartai.top/v1 (check-in, referrals, and multiplier from the operator page). **Jailbreaking and out-of-scope use are banned (repeat violations get you banned)**; request/response data is recorded and uploaded, and the operator intends to use it for model training (authorized separately). | [Register](https://gameartai.top/?invite=requiem) |
 | ChatflowsAI | A public service with **Telegram registration and a 50-credit daily check-in**; **Telegram group perks: one-click credit for new members and timed check-ins of 3 credit per hour (up to 24 times a day)** (all per user report). **0.05x multiplier**; models **gpt-6-astra and gpt-6.1-sol** (both 272K context, reasoning and image). **Jailbreaking is banned — it gets accounts banned.** Telegram group https://t.me/+FSgo-MTBEN5hNGY0. | [Register](https://ai.chatflowsai.com/register?aff=YS7T2GKQZH6P) |
@@ -147,6 +146,7 @@ Delisted services are kept as a record only and are no longer recommended. Full 
 
 Currently archived (no access links are provided):
 
+- Solare (delisted 2026-12-12): the service is down (per user report); re-verification is required if it returns. It was previously a free VPS / cloud server.
 - 10API (delisted 2026-12-11): the service is closing down (per user report); re-verification is required if it returns.
 - Mohang (delisted 2026-12-10): the QQ-group referral gift of 5 for both sides has been canceled (per user report); current perks need re-verification if it returns.
 - Fengciyun (delisted 2026-12-08): the service is down (per user report); re-verification is required if it returns.
