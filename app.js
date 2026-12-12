@@ -12,7 +12,8 @@ const siteConfig = {
     {
       site: "鸡蛋交流群",
       text: "鸡蛋交流群：QQ 1127560013（站长的群，欢迎鸡蛋站玩家进群交流）。",
-      textEn: "Egg exchange group: QQ 1127560013 (the maintainer's own group — egg-station players welcome).",
+      // 只在中文版展示：英文用户用不上 QQ 群。
+      zhOnly: true,
     },
     {
       site: "慧慧云",
@@ -27,7 +28,7 @@ const siteConfig = {
       expiresOn: "2026-11-18",
     },
   ],
-  announcementsEn: { 慧慧云: "HuiHuiYun", 晚晚舟: "Wanwanzhou", 鸡蛋交流群: "Egg Exchange Group" },
+  announcementsEn: { 慧慧云: "HuiHuiYun", 晚晚舟: "Wanwanzhou" },
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
@@ -3448,6 +3449,7 @@ const renderAnnouncements = (copy) => {
 
   const items = (siteConfig.announcements ?? []).filter((item) => {
     if (!item.text) return false;
+    if (item.zhOnly && currentLocale !== defaultLocale) return false;
     if (!item.expiresOn) return true;
     const expiry = new Date(`${item.expiresOn}T00:00:00`);
     return Number.isNaN(expiry.getTime()) || expiry >= today;
