@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-12",
+  lastUpdated: "2026-12-13",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -32,6 +32,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "贾维斯公益站",
     "DSH API",
     "Penguin Go",
     "Ninek中转",
@@ -542,6 +543,28 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-13 00:00",
+      addedAt: "2026-12-13",
+      updatedAt: "2026-12-13",
+      updateNote: "新收录：公益站，注册签到 300，有 6.3a，注意上下文限制 27w（均为用户提供）。",
+      kind: "公益站 / 注册签到 300 / 6.3a / 上下文 27w",
+      name: "贾维斯公益站",
+      summary:
+        "公益站，注册签到 300（用户提供）。有 6.3a，注意上下文限制 27w（用户提供）。邮箱注册需验证，仅限白名单邮箱后缀，有 Turnstile 验证；支付入口关闭。",
+      details:
+        "站内名称贾维斯公益站（jarvisai.to），副标题「Jarvis · AI 编程助手公益额度」。注册签到 300，有 6.3a，上下文限制 27w（均为用户提供）；站方福利页写有「今日 Astra 额度（含 6.3）」。公开首页配置（站方页面）：邮箱注册需验证，仅限 16 个邮箱后缀白名单（Gmail、QQ、163、126、yeah.net、Foxmail、Outlook、Hotmail、Live、iCloud、me、Yahoo、Proton、新浪、阿里云），有 Turnstile 人机验证，无 GitHub / Linux DO 等第三方登录，未开放密码找回；支付入口关闭，模型广场未开启。站方福利：每日签到，连签越久越多；多用返还，每用满 $100 返 $50（每天最多 10 次）；当天用满 $50 / $200 / $500 各得一个补给箱，可攒不过期，首页称最高开出 $2000；邀请一人得 $200 加一个 Mark II 补给箱。Codex 命令行和桌面版可直接接入。TG 频道 t.me/jarvisai_do，交流群 t.me/jarvisai_do_group，邮箱 admin@jarvisai.to。",
+
+      registration: "邮箱注册，需邮箱验证，仅限 16 个白名单邮箱后缀，有 Turnstile 验证（站方页面）；走邀请链接。",
+      signupBonus: "注册签到 300（用户提供）",
+      dailyCheckin: "有每日签到，连签越久越多（站方页面，金额登录后可见）；注册签到 300 的拆分未说明",
+      models: "6.3a（用户提供；站方称 Astra 额度含 6.3）；上下文限制 27w（用户提供）；模型广场未开启，完整清单未核实",
+      experience: "注册签到 300；有 6.3a，注意上下文限制 27w（均为用户提供）",
+      caveat: "注册签到 300、6.3a 与上下文限制 27w 为用户提供，以站内实际显示为准。站方用户守则：账号和密钥只限本人写代码用，不得转卖、出租或分享；不得用脚本或小号批量刷签到、刷补给箱、刷邀请，查实后封号并收回额度；同一个人只保留最早注册的账号，后注册的会被停用。站方数据条款：会记录发给模型的内容和模型的回复，并用于研究和提升 AI 模型的表现，请勿贴密码、密钥、证件号码或无权外传的代码资料。",
+      benefits: ["公益站", "注册签到 300", "6.3a", "每日签到", "多用返还", "邀请得 $200"],
+      url: "https://jarvisai.to/register?aff=UG6TBW3X6KHR",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-12 00:00",
       addedAt: "2026-12-12",

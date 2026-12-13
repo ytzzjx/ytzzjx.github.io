@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "贾维斯公益站": {
+    name: "Jarvis Public Service",
+    kind: "Public service / 300 on registration/check-in / 6.3a / 270k context",
+    updateNote: "New listing: a public service offering 300 for registration/check-in, model 6.3a, and a 270k context limit (all per user report).",
+    summary: "A public service offering 300 for registration/check-in (per user report). It offers 6.3a — note the 270k context limit (per user report). Email registration with verification, limited to whitelisted email suffixes, plus a Turnstile check; payments are disabled.",
+    details:
+      "The service calls itself 贾维斯公益站 (jarvisai.to), subtitled \"Jarvis · AI 编程助手公益额度\". 300 is offered for registration/check-in, model 6.3a is available, and the context limit is 270k (all per user report); the operator perks page mentions \"today's Astra quota (incl. 6.3)\". The public homepage config (operator page) shows email registration with verification, limited to 16 whitelisted email suffixes (Gmail, QQ, 163, 126, yeah.net, Foxmail, Outlook, Hotmail, Live, iCloud, me, Yahoo, Proton, Sina, Aliyun), a Turnstile captcha, no GitHub / Linux DO or other third-party login, and no password reset; payments are disabled and the model plaza is off. Operator perks: a daily check-in that grows with the streak; usage rebates of $50 back per $100 spent (up to 10 times a day); one supply crate for each of $50 / $200 / $500 spent in a day, stackable and non-expiring, with the homepage saying crates hold up to $2000; $200 plus a Mark II crate for each invitee. Codex CLI and desktop can connect directly. Telegram channel t.me/jarvisai_do, group t.me/jarvisai_do_group, email admin@jarvisai.to.",
+    registration: "Email registration with verification, limited to 16 whitelisted email suffixes, plus a Turnstile check (operator page); use the referral link.",
+    signupBonus: "300 for registration/check-in (per user report)",
+    dailyCheckin: "There is a daily check-in that grows with the streak (operator page; the amount is visible after login); whether the 300 covers sign-up, check-in, or both is unstated",
+    models: "6.3a (per user report; the operator says the Astra quota includes 6.3); 270k context limit (per user report); the model plaza is off, so the full list is unverified",
+    experience: "300 for registration/check-in; 6.3a available — note the 270k context limit (all per user report)",
+    caveat: "The 300, 6.3a, and the 270k context limit are per user report — confirm them on the service. Operator rules: accounts and keys are for the owner's own coding only, with no reselling, renting, or sharing; no scripts or alt accounts to mass-farm check-ins, crates, or referrals — verified abuse means a ban and reclaimed credit; only the earliest-registered account per person is kept, and later ones are disabled. Operator data terms: prompts and model replies are recorded and used to research and improve AI models, so do not paste passwords, keys, ID numbers, or code you lack permission to share.",
+    benefits: ["Public service", "300 on registration/check-in", "6.3a", "Daily check-in", "Usage rebates", "$200 per referral"],
+  },
   "DSH API": {
     name: "DSH API",
     kind: "Paid service / egg / 250M tokens on registration / 550M per referral",
