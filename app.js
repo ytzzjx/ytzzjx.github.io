@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-13",
+  lastUpdated: "2026-12-14",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -32,6 +32,8 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "AGI 公益站",
+    "12ZX API公益站",
     "贾维斯公益站",
     "DSH API",
     "Penguin Go",
@@ -543,6 +545,48 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-14 00:00",
+      addedAt: "2026-12-14",
+      updatedAt: "2026-12-14",
+      updateNote: "新收录：公益站（原域名 agi.zyxzy.top，已换至 api.duduplus.cv），绑定 TG 送 100 额度，目前只有国模（均为用户提供）。",
+      kind: "公益站 / 绑定 TG 送 100 额度 / 目前只有国模",
+      name: "AGI 公益站",
+      summary: "公益站，已换域名至 api.duduplus.cv（原 agi.zyxzy.top，用户提供）。绑定 TG 送 100 额度（用户提供）。目前只有国模（用户提供）。邮箱注册，需邮箱验证；支付入口关闭（站方页面）。",
+      details:
+        "站内名称 AGI（api.duduplus.cv；原域名 agi.zyxzy.top，已更换，用户提供），Sub2API 程序。绑定 TG 送 100 额度（用户提供）：TG 群 https://t.me/+PunrWW9FypYwNmIx。目前只有国模（用户提供）。公开配置（站方页面）：注册开启、邮箱注册需验证、无 Turnstile、无 GitHub / Linux DO 等第三方登录、支付入口关闭；副标题「防失联https://t.me/iosiosai」，联系方式 TG https://t.me/iosiosa；接入地址 https://api.duduplus.cv；低余额提示跳转 https://yun.zyxzy.top。模型清单、签到与倍率未核实，待确认。",
+
+      registration: "邮箱注册，需邮箱验证（站方页面）；走邀请链接。绑定 TG 送 100 额度（用户提供）。",
+      signupBonus: "绑定 TG 送 100 额度（用户提供）",
+      dailyCheckin: "待确认",
+      models: "目前只有国模（用户提供）；完整清单未核实",
+      experience: "绑定 TG 送 100 额度；目前只有国模（均为用户提供）",
+      caveat: "绑定 TG 送 100 额度与「目前只有国模」为用户提供，以站内实际显示为准；原域名已由 agi.zyxzy.top 换至 api.duduplus.cv（用户提供）。模型清单、倍率与签到未核实。",
+      benefits: ["公益站", "绑定 TG 送 100 额度", "目前只有国模", "邮箱注册"],
+      url: "https://api.duduplus.cv/register?aff=RWL4HDMD48G4",
+      tone: "active",
+    },
+    {
+      publishedAt: "2026-12-14 00:00",
+      addedAt: "2026-12-14",
+      updatedAt: "2026-12-14",
+      updateNote: "新收录：公益站，签到送 600，只有 6.3，邮箱注册（均为用户提供）。",
+      kind: "公益站 / 签到送 600 / 只有 6.3",
+      name: "12ZX API公益站",
+      summary: "公益站，签到送 600（用户提供）。目前只有 6.3（用户提供）。邮箱注册，需邮箱验证与人机验证（站方页面）；签到功能已开启（站方 status）。",
+      details:
+        "站内名称 12ZX API公益站（api.12zx.net），页面标题「12ZX AI中转 - 聚合全球顶尖大模型」，New API 程序。签到送 600（用户提供）；目前只有 6.3（用户提供）。公开 status（站方页面）：注册开启、邮箱验证、Turnstile 人机验证、签到功能开启，无 GitHub / Telegram OAuth；额度按货币显示；站方公告显示站点于 12.5 开放测试。模型清单与倍率未核实，待确认。",
+
+      registration: "邮箱注册（用户提供），需邮箱验证与人机验证（站方页面）；走邀请链接。",
+      signupBonus: "待确认",
+      dailyCheckin: "600（用户提供）",
+      models: "只有 6.3（用户提供）；完整清单未核实",
+      experience: "签到送 600；目前只有 6.3（均为用户提供）",
+      caveat: "签到 600 与「只有 6.3」为用户提供，以站内实际显示为准。模型清单与倍率未核实。",
+      benefits: ["公益站", "签到送 600", "只有 6.3", "邮箱注册"],
+      url: "https://api.12zx.net/register?aff=CJZE",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-13 00:00",
       addedAt: "2026-12-13",

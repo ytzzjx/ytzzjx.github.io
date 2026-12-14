@@ -2,6 +2,36 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "AGI 公益站": {
+    name: "AGI",
+    kind: "Public service / 100 credit for binding Telegram / domestic models only",
+    updateNote: "New listing: a public service (formerly agi.zyxzy.top, now at api.duduplus.cv) granting 100 credit for binding Telegram; currently domestic models only (all per user report).",
+    summary: "A public service that has moved to api.duduplus.cv (formerly agi.zyxzy.top, per user report). Binding Telegram grants 100 credit (per user report). Currently only domestic (Chinese) models are offered (per user report). Email registration with verification; payments are disabled (operator page).",
+    details:
+      "The service calls itself AGI (api.duduplus.cv; formerly agi.zyxzy.top, per user report), running on Sub2API. Binding Telegram grants 100 credit (per user report): Telegram group https://t.me/+PunrWW9FypYwNmIx. Currently only domestic (Chinese) models (per user report). The public config (operator page) shows registration enabled, email registration with verification, no Turnstile, no GitHub / Linux DO or other third-party login, and payments disabled; subtitle \"防失联https://t.me/iosiosai\", contact Telegram https://t.me/iosiosa; API base https://api.duduplus.cv; the low-balance notice points to https://yun.zyxzy.top. Model list, check-in, and multipliers are unverified, pending confirmation.",
+    registration: "Email registration with verification (operator page); use the referral link. Binding Telegram grants 100 credit (per user report).",
+    signupBonus: "100 credit for binding Telegram (per user report)",
+    dailyCheckin: "To confirm",
+    models: "Domestic (Chinese) models only for now (per user report); the full list is unverified",
+    experience: "100 credit for binding Telegram; domestic models only for now (all per user report)",
+    caveat: "The 100-credit Telegram bonus and \"domestic models only\" are per user report — confirm them on the service; the domain moved from agi.zyxzy.top to api.duduplus.cv (per user report). Model list, multipliers, and check-in are unverified.",
+    benefits: ["Public service", "100 credit for binding Telegram", "Domestic models only", "Email registration"],
+  },
+  "12ZX API公益站": {
+    name: "12ZX API",
+    kind: "Public service / 600 per check-in / only 6.3",
+    updateNote: "New listing: a public service granting 600 per check-in, offering only 6.3, with email registration (all per user report).",
+    summary: "A public service granting 600 per check-in (per user report). Only 6.3 is offered for now (per user report). Email registration with verification and a captcha (operator page); the check-in feature is on (operator status).",
+    details:
+      "The service calls itself 12ZX API公益站 (api.12zx.net), titled \"12ZX AI中转 - 聚合全球顶尖大模型\", running on New API. The check-in grants 600 (per user report); only 6.3 is offered for now (per user report). The public status (operator page) shows registration enabled, email verification, a Turnstile captcha, and the check-in feature on, with no GitHub / Telegram OAuth; credit is displayed in currency; an operator notice says the site opened for testing on Dec 5. Model list and multipliers are unverified, pending confirmation.",
+    registration: "Email registration (per user report), with email verification and a captcha (operator page); use the referral link.",
+    signupBonus: "To confirm",
+    dailyCheckin: "600 (per user report)",
+    models: "Only 6.3 for now (per user report); the full list is unverified",
+    experience: "600 per check-in; only 6.3 for now (all per user report)",
+    caveat: "The 600 check-in and \"only 6.3\" are per user report — confirm them on the service. Model list and multipliers are unverified.",
+    benefits: ["Public service", "600 per check-in", "Only 6.3", "Email registration"],
+  },
   "贾维斯公益站": {
     name: "Jarvis Public Service",
     kind: "Public service / 300 per check-in / gpt-6.3-astra / 270k context",
