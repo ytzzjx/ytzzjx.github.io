@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "玻尔科学空间": {
+    name: "Bohr Science Space",
+    kind: "Paid service / egg / up to 30,000 credits / DS4.1F1214 via API",
+    updateNote: "New listing: a paid service (egg, shown in the public section) with up to 30,000 credits for new users (10,000 photons for six chats + 20,000 for the academic-writing task), one month of membership, and DS4.1F1214 available via API (all per user report).",
+    summary: "A paid service (egg, shown in the public section) offering up to 30,000 credits (photons) (per user report): up to 10,000 photons for six chats, 20,000 photons for the academic-writing task, and one month of membership; each invitee who completes six chats earns 10,000 photons for both sides, with invite photons valid for 90 days (all per user report). Model DS4.1F1214 is available via API; the API key page is https://coding-plan.dp.tech/ (per user report).",
+    details:
+      "The service is 玻尔科学空间 (bohrium.com; the invite link l.dp-lib.com redirects to www.bohrium.com/bohrscience/invite, operator page), with the invite page titled \"邀请好友一起做科研\". A paid service treated as an egg and shown in the public section (per user report). New-user activity (per user report): six chats earn up to 10,000 photons — you must complete six chats to get the 10,000; one month of membership; the academic-writing task (【左边学术】) grants 20,000 photons; each invitee who completes six chats earns both sides 10,000 photons, and invite photons are valid for 90 days. Model DS4.1F1214 is available via API; the API key page is https://coding-plan.dp.tech/ (titled \"模型网关 · Bohrium\", operator page). The invite page copy (operator page) says both sides can earn up to 10,000 photons: 5,000 after one valid chat and another 5,000 after six chats within 7 days. Registration method, model list, multipliers, and photon pricing are unverified, pending confirmation.",
+    registration: "To confirm (the user did not state a registration method); use the referral link.",
+    signupBonus: "To confirm",
+    dailyCheckin: "To confirm",
+    models: "DS4.1F1214 (per user report, available via API); the full list and multipliers are unverified",
+    experience: "Six chats earn up to 10,000 photons (you must complete six to get them); one month of membership; the academic-writing task grants 20,000 photons; each invitee who completes six chats earns 10,000 photons for both sides, with invite photons valid for 90 days; DS4.1F1214 is available via API, key page https://coding-plan.dp.tech/ (all per user report)",
+    caveat: "An egg station (per user report): only use the free photons from the activity; paid usage is unverified — top up with caution. The activity rewards (10,000 photons for six chats, 20,000 for academic writing, one month of membership, 10,000 per invite) are per user report — confirm them on the service; invite photons are valid for 90 days. Registration method, model list, and multipliers are unverified.",
+    benefits: ["Paid service (egg)", "Up to 30,000 credits", "10,000 photons for six chats", "20,000 for academic writing", "One month of membership", "DS4.1F1214 via API"],
+  },
   "AGI 公益站": {
     name: "AGI",
     kind: "Public service / 100 credit for binding Telegram / domestic models only",

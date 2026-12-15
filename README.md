@@ -20,6 +20,7 @@
 
 | 站点 | 简介 | 直达 |
 | --- | --- | --- |
+| 玻尔科学空间 | 付费站（鸡蛋，展示在公益区），**领 3 万积分（光子）**：对话 6 次最高得 10000 光子（记得对话 6 次才能拿到）、点一下【左边学术】写作得 20000 光子、送一个月会员；**邀请对话 6 次各得 10000 光子，邀请光子有效期 90 天**；**可 API 调用 DS4.1F1214**，领 KEY 页面 https://coding-plan.dp.tech/（均为用户提供）。 | [注册](https://l.dp-lib.com/8yfb2Tcm) |
 | AGI 公益站 | 公益站，**已换域名至 api.duduplus.cv**（原 agi.zyxzy.top，用户提供）。**绑定 TG 送 100 额度**（用户提供）；**目前只有国模**（用户提供）。邮箱注册需验证；支付入口关闭（站方页面）。TG 群 https://t.me/+PunrWW9FypYwNmIx。 | [注册](https://api.duduplus.cv/register?aff=RWL4HDMD48G4) |
 | 12ZX API公益站 | 公益站，**签到送 600**，**只有 6.3**（均为用户提供）。需从 zx 社区（www.12zx.net）注册，推荐第三方注册（Google / GitHub / Telegram）以便签到；之后用 zx 社区第三方登录在 api.12zx.net 绑定；额度与兑换在 www.12zx.net/products/exchange（均为用户提供）。 | [注册](https://www.12zx.net/auth?mode=register&ref=KFZDWAR8&via=main) |
 | 贾维斯公益站 | 公益站，**签到送 300，有 gpt-6.3-astra，注意上下文限制 27w**（均为用户提供）。邮箱注册需验证，仅限白名单邮箱后缀，有 Turnstile 验证；支付入口关闭。站方福利（站方页面）：每日签到连签越久越多、每用满 $100 返 $50、当天用满 $50 / $200 / $500 各得一个补给箱、邀请一人得 $200。**会记录发给模型的内容和回复并用于研究**（站方数据条款）。 | [注册](https://jarvisai.to/register?aff=UG6TBW3X6KHR) |
