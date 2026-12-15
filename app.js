@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-14",
+  lastUpdated: "2026-12-15",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -569,22 +569,21 @@ const siteConfig = {
     {
       publishedAt: "2026-12-14 00:00",
       addedAt: "2026-12-14",
-      updatedAt: "2026-12-14",
-      updateNote: "新收录：公益站，签到送 600，只有 6.3，邮箱注册（均为用户提供）。",
+      updatedAt: "2026-12-15",
+      updateNote: "补充注册路径：需从 zx 社区（www.12zx.net）注册，推荐第三方注册以便签到；之后用 zx 社区第三方登录在 api.12zx.net 绑定；额度与兑换在 www.12zx.net/products/exchange（用户提供）。",
       kind: "公益站 / 签到送 600 / 只有 6.3",
       name: "12ZX API公益站",
-      summary: "公益站，签到送 600（用户提供）。目前只有 6.3（用户提供）。邮箱注册，需邮箱验证与人机验证（站方页面）；签到功能已开启（站方 status）。",
+      summary: "公益站，签到送 600（用户提供）。目前只有 6.3（用户提供）。需从 www.12zx.net 注册（推荐第三方注册以便签到），之后用 zx 社区第三方登录在 api.12zx.net 绑定；额度与兑换在 www.12zx.net/products/exchange（均为用户提供）。",
       details:
-        "站内名称 12ZX API公益站（api.12zx.net），页面标题「12ZX AI中转 - 聚合全球顶尖大模型」，New API 程序。签到送 600（用户提供）；目前只有 6.3（用户提供）。公开 status（站方页面）：注册开启、邮箱验证、Turnstile 人机验证、签到功能开启，无 GitHub / Telegram OAuth；额度按货币显示；站方公告显示站点于 12.5 开放测试。模型清单与倍率未核实，待确认。",
-
-      registration: "邮箱注册（用户提供），需邮箱验证与人机验证（站方页面）；走邀请链接。",
+        "站内名称 12ZX API公益站（api.12zx.net），页面标题「12ZX AI中转 - 聚合全球顶尖大模型」，New API 程序。签到送 600（用户提供）；目前只有 6.3（用户提供）。注册需走 zx 社区「十二在线」（www.12zx.net）的注册页，提供邮箱验证码、Google、GitHub、Telegram 登录（站方页面）；推荐第三方注册以便签到（用户提供）。之后使用 zx 社区第三方登录在 https://api.12zx.net/ 进行绑定，额度与额度兑换都在 https://www.12zx.net/products/exchange（用户提供）。API 站公开 status（站方页面）：注册开启、邮箱验证、Turnstile 人机验证、签到功能开启，无 GitHub / Telegram OAuth；额度按货币显示；站方公告显示站点于 12.5 开放测试。模型清单与倍率未核实，待确认。",
+      registration: "需从 zx 社区（www.12zx.net）注册页注册，推荐第三方注册（Google / GitHub / Telegram）以便签到（用户提供）；之后使用 zx 社区第三方登录在 https://api.12zx.net/ 绑定（用户提供）；走邀请链接。",
       signupBonus: "待确认",
       dailyCheckin: "600（用户提供）",
       models: "只有 6.3（用户提供）；完整清单未核实",
-      experience: "签到送 600；目前只有 6.3（均为用户提供）",
-      caveat: "签到 600 与「只有 6.3」为用户提供，以站内实际显示为准。模型清单与倍率未核实。",
-      benefits: ["公益站", "签到送 600", "只有 6.3", "邮箱注册"],
-      url: "https://api.12zx.net/register?aff=CJZE",
+      experience: "签到送 600；目前只有 6.3（均为用户提供）；需从 zx 社区注册并推荐第三方注册以便签到，之后在 api.12zx.net 绑定，额度与兑换在 www.12zx.net/products/exchange（用户提供）",
+      caveat: "签到 600 与「只有 6.3」为用户提供，以站内实际显示为准。注册需从 www.12zx.net 注册（推荐第三方），之后用 zx 社区第三方登录在 api.12zx.net 绑定，额度与兑换在 www.12zx.net/products/exchange（均为用户提供）。模型清单与倍率未核实。",
+      benefits: ["公益站", "签到送 600", "只有 6.3", "需从 zx 社区注册（推荐第三方）"],
+      url: "https://www.12zx.net/auth?mode=register&ref=KFZDWAR8&via=main",
       tone: "active",
     },
     {
