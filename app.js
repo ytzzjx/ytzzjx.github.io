@@ -11,7 +11,7 @@ const siteConfig = {
   announcements: [
     {
       site: "鸡蛋交流群",
-      text: "鸡蛋交流群：QQ 1127560013（站长的群，欢迎鸡蛋站玩家进群交流）。",
+      text: "鸡蛋交流群：QQ 1127560013，TG 频道 https://t.me/free_ai_eggs（站长的群，欢迎鸡蛋站玩家进群交流）。",
       // 只在中文版展示：英文用户用不上 QQ 群。
       zhOnly: true,
     },
