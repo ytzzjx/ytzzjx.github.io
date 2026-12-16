@@ -122,6 +122,7 @@ All of these need a top-up for sustained use; sign-up credit only covers a trial
 
 | Site | Summary | Link |
 | --- | --- | --- |
+| Sophteam | A paid service (described by the user as similar to 基元律动): **signing up grants 130 CNY in tokens — via the referral link both sides get 30, while signing up without it grants only 100 and no 30 bonus**. **Phone-number registration is required; email sign-up also misses the 30** (all per user report). **Model DS 1214 is available** (per user report). | [Register](https://sophteam.sophnet.com/?invite=6KFYTM) |
 | API Zhinu | **A paid service and the current main pick** (per user report). **GPT context is not billed at double.** **Double-11 promo**: 0.01x fully undumbed GPT with a 95% cache hit and a 1-second time to first token, and **the group is open right now** (per user report; the notice says one hour each night), through 23:59 on November 11 (personal use only, 10 RPM and 3 concurrent requests). No sign-up credit. 46 models, with credit in USD. | [Register](https://ai.apizn.com/sign-up?aff=AFT4) |
 | tntapi | **A paid service at 0.07x with a 90% cache hit and undumbed GPT across the board** (per user report). | [Register](https://tntapi.com/register?aff=YEHKYD842LNC) |
 | Menghuan API | **A paid service at 0.08x with an 80% cache hit and undumbed GPT across the board** (per user report). | [Register](https://mhapi.net/register?aff=MPFATHYUYACF) |

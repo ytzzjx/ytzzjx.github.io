@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-15",
+  lastUpdated: "2026-12-16",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -32,6 +32,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "Sophteam",
     "玻尔科学空间",
     "AGI 公益站",
     "12ZX API公益站",
@@ -546,6 +547,28 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-16 00:00",
+      addedAt: "2026-12-16",
+      updatedAt: "2026-12-16",
+      updateNote: "新收录：付费站，注册就送 130 元 token（邀请双方各得 30，不用邀请只有 100），必须手机号注册、邮箱注册没有 30，可用 DS 1214（均为用户提供）。",
+      kind: "付费站 / 注册送 130 元 token / 可用 DS 1214",
+      name: "Sophteam",
+      pricing: "paid",
+      summary: "付费站（用户称类似基元律动）。注册就送 130 元 token：走邀请链接双方各得 30，不用邀请只有 100、没有那 30（用户提供）。一定使用手机号注册，邮箱注册也没有 30（用户提供）。可以用 DS 1214（用户提供）。",
+      details:
+        "站内名称 Sophteam（sophteam.sophnet.com），页面描述「分组聊天、人与 Agent 协作、任务与文件、智能体管理」（站方页面）。用户称类似基元律动的平台。注册就送 130 元 token：使用邀请链接注册双方各得 30，不使用邀请只有 100、没有送的 30；一定使用手机号注册，邮箱注册也没有 30（均为用户提供）。可以用 DS 1214（用户提供）。注册方式（手机号之外）、模型清单、倍率、额度有效期与后续是否需充值未核实，待确认。",
+
+      registration: "必须使用手机号注册（用户提供）；邮箱注册拿不到邀请的 30（用户提供）；走邀请链接。",
+      signupBonus: "130 元 token（走邀请，用户提供；含 30 邀请奖励）；不用邀请只有 100",
+      dailyCheckin: "待确认",
+      models: "DS 1214（用户提供）；完整清单与倍率未核实",
+      experience: "注册送 130 元 token（邀请双方各得 30，不用邀请只有 100）；一定使用手机号，邮箱注册没有 30；可用 DS 1214（均为用户提供）",
+      caveat: "注册赠送与邀请奖励为用户提供，以站内实际显示为准；必须手机号注册，邮箱注册没有邀请的 30。模型清单、倍率与额度有效期未核实。",
+      benefits: ["付费站", "注册送 130 元 token", "邀请双方各得 30", "必须手机号注册", "可用 DS 1214"],
+      url: "https://sophteam.sophnet.com/?invite=6KFYTM",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-15 00:00",
       addedAt: "2026-12-15",

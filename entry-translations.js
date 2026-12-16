@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "Sophteam": {
+    name: "Sophteam",
+    kind: "Paid service / 130 CNY in tokens on sign-up / DS 1214 available",
+    updateNote: "New listing: a paid service (described by the user as similar to 基元律动) granting 130 CNY in tokens on sign-up; the referral link gives both sides 30, while signing up without it grants only 100. Phone-number registration is required, and email sign-up also misses the 30. Model DS 1214 is available (all per user report).",
+    summary: "A paid service (described by the user as similar to 基元律动). Signing up grants 130 CNY in tokens: via the referral link both sides get 30, while signing up without it grants only 100 with no 30 bonus (per user report). Phone-number registration is required, and email sign-up also misses the 30 (per user report). Model DS 1214 is available (per user report).",
+    details:
+      "The service is Sophteam (sophteam.sophnet.com), described on its page as \"分组聊天、人与 Agent 协作、任务与文件、智能体管理\" (operator page). The user describes it as a platform similar to 基元律动. Signing up grants 130 CNY in tokens: via the referral link both sides get 30, while signing up without it grants only 100 and no 30 bonus; phone-number registration is required, and email sign-up also misses the 30 (all per user report). Model DS 1214 is available (per user report). Registration methods other than the phone requirement, the model list, multipliers, credit validity, and whether top-ups are needed are unverified, pending confirmation.",
+    registration: "Phone-number registration is required (per user report); email sign-up misses the 30 referral bonus (per user report); use the referral link.",
+    signupBonus: "130 CNY in tokens via the referral link (incl. a 30 referral bonus, per user report); 100 without a referral",
+    dailyCheckin: "To confirm",
+    models: "DS 1214 (per user report); the full list and multipliers are unverified",
+    experience: "130 CNY in tokens on sign-up (30 for both sides via the referral link; only 100 without it); phone number required — email sign-up misses the 30; DS 1214 available (all per user report)",
+    caveat: "The sign-up grant and referral bonus are per user report — confirm them on the service; phone-number registration is required, and email sign-up misses the 30 referral bonus. Model list, multipliers, and credit validity are unverified.",
+    benefits: ["Paid service", "130 CNY in tokens on sign-up", "30 for both sides via referral", "Phone-number registration required", "DS 1214 available"],
+  },
   "玻尔科学空间": {
     name: "Bohr Science Space",
     kind: "Paid service / egg / up to 30,000 credits / DS4.1F1214 via API",
