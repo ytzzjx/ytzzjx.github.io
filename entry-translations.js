@@ -5,17 +5,17 @@ window.entryTranslationsData = {
   "Sophteam": {
     name: "Sophteam",
     kind: "130 CNY in tokens on sign-up / DS 1214 available",
-    updateNote: "Changed to an egg station shown in the public section, dropped the site-type wording, and removed the site comparison note (per user report).",
-    summary: "Signing up grants 130 CNY in tokens: via the referral link both sides get 30, while signing up without it grants only 100 with no 30 bonus (per user report). Phone-number registration is required, and email sign-up also misses the 30 (per user report). Model DS 1214 is available (per user report).",
+    updateNote: "Added the API key page https://www.sophnet.com/organization/overview (per user report).",
+    summary: "Signing up grants 130 CNY in tokens: via the referral link both sides get 30, while signing up without it grants only 100 with no 30 bonus (per user report). Phone-number registration is required, and email sign-up also misses the 30 (per user report). Model DS 1214 is available; the API key page is https://www.sophnet.com/organization/overview (per user report).",
     details:
-      "The service is Sophteam (sophteam.sophnet.com), described on its page as \"分组聊天、人与 Agent 协作、任务与文件、智能体管理\" (operator page). Signing up grants 130 CNY in tokens: via the referral link both sides get 30, while signing up without it grants only 100 and no 30 bonus; phone-number registration is required, and email sign-up also misses the 30 (all per user report). Model DS 1214 is available (per user report). Registration methods other than the phone requirement, the model list, multipliers, credit validity, and whether top-ups are needed are unverified, pending confirmation.",
+      "The service is Sophteam (sophteam.sophnet.com), described on its page as \"分组聊天、人与 Agent 协作、任务与文件、智能体管理\" (operator page). Signing up grants 130 CNY in tokens: via the referral link both sides get 30, while signing up without it grants only 100 and no 30 bonus; phone-number registration is required, and email sign-up also misses the 30 (all per user report). Model DS 1214 is available; the API key page is https://www.sophnet.com/organization/overview (per user report). Registration methods other than the phone requirement, the model list, multipliers, credit validity, and whether top-ups are needed are unverified, pending confirmation.",
     registration: "Phone-number registration is required (per user report); email sign-up misses the 30 referral bonus (per user report); use the referral link.",
     signupBonus: "130 CNY in tokens via the referral link (incl. a 30 referral bonus, per user report); 100 without a referral",
     dailyCheckin: "To confirm",
     models: "DS 1214 (per user report); the full list and multipliers are unverified",
-    experience: "130 CNY in tokens on sign-up (30 for both sides via the referral link; only 100 without it); phone number required — email sign-up misses the 30; DS 1214 available (all per user report)",
+    experience: "130 CNY in tokens on sign-up (30 for both sides via the referral link; only 100 without it); phone number required — email sign-up misses the 30; DS 1214 available, API key page https://www.sophnet.com/organization/overview (all per user report)",
     caveat: "Only use the free sign-up credit and referral bonus; paid usage is unverified — top up with caution. The sign-up grant and referral bonus are per user report — confirm them on the service; phone-number registration is required, and email sign-up misses the 30 referral bonus. Model list, multipliers, and credit validity are unverified.",
-    benefits: ["130 CNY in tokens on sign-up", "30 for both sides via referral", "Phone-number registration required", "DS 1214 available"],
+    benefits: ["130 CNY in tokens on sign-up", "30 for both sides via referral", "Phone-number registration required", "DS 1214 available", "API key: sophnet.com/organization/overview"],
   },
   "玻尔科学空间": {
     name: "Bohr Science Space",
