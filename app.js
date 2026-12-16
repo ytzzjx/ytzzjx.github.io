@@ -32,6 +32,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "OpenAstra",
     "Sophteam",
     "玻尔科学空间",
     "AGI 公益站",
@@ -547,6 +548,27 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-16 00:00",
+      addedAt: "2026-12-16",
+      updatedAt: "2026-12-16",
+      updateNote: "新收录：公益站，注册送 15，签到额度随机 1-25（均为用户提供）。",
+      kind: "公益站 / 注册送 15 / 签到随机 1-25",
+      name: "OpenAstra",
+      summary: "公益站，注册送 15，签到额度随机 1-25（均为用户提供，单位未注明）。",
+      details:
+        "站内域名 openastra.cloud（用户提供注册链接）。注册送 15，签到额度随机 1-25（均为用户提供，单位未注明）。注册方式、模型清单、倍率与签到细则未核实，待确认。",
+
+      registration: "待确认（用户未说明注册方式）；走邀请链接。",
+      signupBonus: "15（用户提供；单位未注明）",
+      dailyCheckin: "随机 1-25（用户提供）",
+      models: "待确认（用户未说明）；完整清单与倍率未核实",
+      experience: "注册送 15，签到额度随机 1-25（均为用户提供）",
+      caveat: "注册赠送 15 与签到随机 1-25 为用户提供，单位未注明，以站内实际显示为准；注册方式、模型清单与倍率未核实。",
+      benefits: ["公益站", "注册送 15", "签到随机 1-25"],
+      url: "https://www.openastra.cloud/sign-up?aff=K6Zh",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-16 00:00",
       addedAt: "2026-12-16",

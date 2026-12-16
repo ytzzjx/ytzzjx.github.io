@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "OpenAstra": {
+    name: "OpenAstra",
+    kind: "Public service / 15 on sign-up / check-in 1-25 at random",
+    updateNote: "New listing: a public service granting 15 on sign-up, with a daily check-in worth a random 1-25 (all per user report).",
+    summary: "A public service granting 15 on sign-up, with a daily check-in worth a random 1-25 (all per user report; the unit is not stated).",
+    details:
+      "The service is at openastra.cloud (registration link per user report). Signing up grants 15, and the daily check-in pays a random 1-25 (all per user report; the unit is not stated). Registration method, model list, multipliers, and the exact check-in rules are unverified, pending confirmation.",
+    registration: "To confirm (the user did not state a registration method); use the referral link.",
+    signupBonus: "15 (per user report; unit not stated)",
+    dailyCheckin: "A random 1-25 (per user report)",
+    models: "To confirm (not stated by the user); the full list and multipliers are unverified",
+    experience: "15 on sign-up and a random 1-25 per daily check-in (all per user report)",
+    caveat: "The 15 sign-up grant and the random 1-25 check-in are per user report, with the unit unstated — confirm them on the service. Registration method, model list, and multipliers are unverified.",
+    benefits: ["Public service", "15 on sign-up", "Check-in 1-25 at random"],
+  },
   "Sophteam": {
     name: "Sophteam",
     kind: "130 CNY in tokens on sign-up / DS 1214 available",
