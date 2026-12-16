@@ -4,18 +4,18 @@
 window.entryTranslationsData = {
   "OpenAstra": {
     name: "OpenAstra",
-    kind: "Public service / 15 on sign-up / check-in 1-25 at random",
-    updateNote: "New listing: a public service granting 15 on sign-up, with a daily check-in worth a random 1-25 (all per user report).",
-    summary: "A public service granting 15 on sign-up, with a daily check-in worth a random 1-25 (all per user report; the unit is not stated).",
+    kind: "Public service / registration closed / 15 on sign-up / check-in 1-25 at random",
+    updateNote: "Registration is now closed (per user report).",
+    summary: "A public service whose registration has now closed (per user report); it will be updated once registration reopens. Before the closure it granted 15 on sign-up, with a daily check-in worth a random 1-25 (all per user report; the unit is not stated).",
     details:
-      "The service is at openastra.cloud (registration link per user report). Signing up grants 15, and the daily check-in pays a random 1-25 (all per user report; the unit is not stated). Registration method, model list, multipliers, and the exact check-in rules are unverified, pending confirmation.",
-    registration: "To confirm (the user did not state a registration method); use the referral link.",
-    signupBonus: "15 (per user report; unit not stated)",
-    dailyCheckin: "A random 1-25 (per user report)",
+      "The service is at openastra.cloud (registration link per user report). Registration is now closed (per user report) with no known reopening date, and registration, perks, and models will need re-checking after it reopens. Figures from before the closure: 15 on sign-up and a random 1-25 per daily check-in (all per user report; the unit is not stated). Registration method, model list, multipliers, and the exact check-in rules are unverified, pending confirmation.",
+    registration: "Registration is closed (per user report); it will be updated once registration reopens.",
+    signupBonus: "Formerly 15 (per user report; unit not stated)",
+    dailyCheckin: "Formerly a random 1-25 (per user report)",
     models: "To confirm (not stated by the user); the full list and multipliers are unverified",
-    experience: "15 on sign-up and a random 1-25 per daily check-in (all per user report)",
-    caveat: "The 15 sign-up grant and the random 1-25 check-in are per user report, with the unit unstated — confirm them on the service. Registration method, model list, and multipliers are unverified.",
-    benefits: ["Public service", "15 on sign-up", "Check-in 1-25 at random"],
+    experience: "Registration is closed and will be updated once it reopens; it previously granted 15 on sign-up and a random 1-25 per check-in (all per user report)",
+    caveat: "Registration is closed (per user report) with no known reopening date. The earlier 15 sign-up grant and random 1-25 check-in are per user report with the unit unstated and must be re-checked after reopening; the model list and multipliers are unverified.",
+    benefits: ["Public service", "Registration closed", "Formerly 15 on sign-up", "Formerly a random 1-25 check-in"],
   },
   "Sophteam": {
     name: "Sophteam",

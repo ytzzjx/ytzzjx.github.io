@@ -20,7 +20,6 @@ These are the sites I currently track that still accept registration, with the m
 
 | Site | Summary | Link |
 | --- | --- | --- |
-| OpenAstra | A public service **granting 15 on sign-up, with a daily check-in worth a random 1-25** (all per user report; the unit is not stated). Registration method, models, and multipliers are unverified. | [Register](https://www.openastra.cloud/sign-up?aff=K6Zh) |
 | Bohr Science Space | **Up to 30,000 credits**: up to **10,000 photons for six chats** (you must complete six), **20,000 for the academic-writing task**, and **one month of membership**; **each invitee who completes six chats earns 10,000 photons for both sides, with invite photons valid for 90 days**; **model DS4.1F1214 is available via API** — key page https://coding-plan.dp.tech/ (all per user report). | [Register](https://l.dp-lib.com/8yfb2Tcm) |
 | Sophteam | **Signing up grants 130 CNY in tokens — via the referral link both sides get 30, while signing up without it grants only 100 and no 30 bonus**. **Phone-number registration is required; email sign-up also misses the 30** (all per user report). **Model DS 1214 is available**; **API key page: https://www.sophnet.com/organization/overview** (per user report). | [Register](https://sophteam.sophnet.com/?invite=6KFYTM) |
 | AGI | A public service that **has moved to api.duduplus.cv** (formerly agi.zyxzy.top, per user report). **Binding Telegram grants 100 credit** (per user report); **domestic models only for now** (per user report). Email registration with verification; payments are disabled (operator page). Telegram group https://t.me/+PunrWW9FypYwNmIx. | [Register](https://api.duduplus.cv/register?aff=RWL4HDMD48G4) |
@@ -142,6 +141,7 @@ All of these need a top-up for sustained use; sign-up credit only covers a trial
 
 | Site | Summary | Link |
 | --- | --- | --- |
+| OpenAstra | Registration is currently closed (per user report) and will be updated once it reopens. Before the closure it was a public service **granting 15 on sign-up, with a daily check-in worth a random 1-25** (all per user report; the unit is not stated). | [Sign-up page](https://www.openastra.cloud/sign-up?aff=K6Zh) |
 | ArityFlow | Registration is currently closed and will be updated once it reopens. It previously supported QQ registration and referral credit, with daily check-ins up to 50; checking in requires a code obtained from the QQ group. Per-request billing with a SillyTavern focus; programming outside the coding group is strictly monitored. | [Sign-up page](https://www.arityflow.top/sign-up?aff=PTiI) |
 | Sulmate Freemium Service | Registration now requires a registration code. It previously had a shared public pool and a paid VIP group; existing users should confirm current check-in and calling rules in the service. | [Site](https://free.sulmate.cn/) |
 | 1412's API | Registration is currently closed (per user report) and will be updated once it reopens. Before the closure it granted 92 on registration with a check-in worth about 10; GPT is no longer usable (per user report). | [Sign-up page](https://napi.kid1412.qzz.io/sign-up?aff=hHM0) |
