@@ -20,7 +20,6 @@ window.entryTranslationsData = {
   "Sophteam": {
     name: "Sophteam",
     kind: "130 CNY in tokens on sign-up / DS 1214 available",
-    updateNote: "Updated the referral link to the user's current one (invite=UVGKMT).",
     summary: "Signing up grants 130 CNY in tokens: via the referral link both sides get 30, while signing up without it grants only 100 with no 30 bonus (per user report). Phone-number registration is required, and email sign-up also misses the 30 (per user report). Model DS 1214 is available; the API key page is https://www.sophnet.com/organization/overview (per user report).",
     details:
       "The service is Sophteam (sophteam.sophnet.com), described on its page as \"分组聊天、人与 Agent 协作、任务与文件、智能体管理\" (operator page). Signing up grants 130 CNY in tokens: via the referral link both sides get 30, while signing up without it grants only 100 and no 30 bonus; phone-number registration is required, and email sign-up also misses the 30 (all per user report). Model DS 1214 is available; the API key page is https://www.sophnet.com/organization/overview (per user report). Registration methods other than the phone requirement, the model list, multipliers, credit validity, and whether top-ups are needed are unverified, pending confirmation.",

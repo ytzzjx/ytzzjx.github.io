@@ -573,7 +573,6 @@ const siteConfig = {
       publishedAt: "2026-12-16 00:00",
       addedAt: "2026-12-16",
       updatedAt: "2026-12-16",
-      updateNote: "邀请链接更新为用户当前链接（invite=UVGKMT）。",
       kind: "注册送 130 元 token / 可用 DS 1214",
       name: "Sophteam",
       egg: true,
