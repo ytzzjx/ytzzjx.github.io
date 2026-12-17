@@ -20,6 +20,7 @@
 
 | 站点 | 简介 | 直达 |
 | --- | --- | --- |
+| OpenAstra | 公益站，**注册不定时开放**（用户提供），没开就过段时间再试；**注册送 15、签到额度随机 1-25**（均为用户提供，单位未注明）。 | [注册](https://www.openastra.cloud/sign-up?aff=K6Zh) |
 | 玻尔科学空间 | **领 3 万积分（光子）**：对话 6 次最高得 10000 光子（记得对话 6 次才能拿到）、点一下【左边学术】写作得 20000 光子、送一个月会员；**邀请对话 6 次各得 10000 光子，邀请光子有效期 90 天**；**可 API 调用 DS4.1F1214**，领 KEY 页面 https://coding-plan.dp.tech/（均为用户提供）。 | [注册](https://l.dp-lib.com/8yfb2Tcm) |
 | Sophteam | **注册就送 130 元 token：走邀请双方各得 30，不用邀请只有 100、没有那 30**。**一定使用手机号注册，邮箱注册也没有 30**（均为用户提供）。**可用 DS 1214**，**API 领 KEY 页面 https://www.sophnet.com/organization/overview**（用户提供）。 | [注册](https://sophteam.sophnet.com/?invite=6KFYTM) |
 | AGI 公益站 | 公益站，**已换域名至 api.duduplus.cv**（原 agi.zyxzy.top，用户提供）。**绑定 TG 送 100 额度**（用户提供）；**目前只有国模**（用户提供）。邮箱注册需验证；支付入口关闭（站方页面）。TG 群 https://t.me/+PunrWW9FypYwNmIx。 | [注册](https://api.duduplus.cv/register?aff=RWL4HDMD48G4) |
@@ -141,7 +142,6 @@
 
 | 站点 | 简介 | 直达 |
 | --- | --- | --- |
-| OpenAstra | 目前已关闭注册（用户提供），恢复开放后再更新。关闭前为公益站，**注册送 15、签到额度随机 1-25**（均为用户提供，单位未注明）。 | [注册页](https://www.openastra.cloud/sign-up?aff=K6Zh) |
 | ArityFlow | 目前已关闭注册，恢复开放后再更新。此前支持 QQ 注册、邀请码注册有额度赠送，每日签到最高 50；签到需要签到码，请加入 QQ 群获取。按次计费，主要面向酒馆用户；除 coding 分组外严查编程行为。 | [注册页](https://www.arityflow.top/sign-up?aff=PTiI) |
 | Sulmate 半公益站 | 现在需要注册码才能注册。原有公益组全站共享额度，VIP 组支持付费调用；已有账号的签到和调用规则以站内实际说明为准。 | [站点](https://free.sulmate.cn/) |
 | 1412's API | 目前已关闭注册（用户提供），恢复开放后再更新。关闭前注册送 92、每日签到 10 左右；GPT 不能用了（用户提供）。 | [注册页](https://napi.kid1412.qzz.io/sign-up?aff=hHM0) |
