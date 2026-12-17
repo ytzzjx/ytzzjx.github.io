@@ -573,7 +573,7 @@ const siteConfig = {
       publishedAt: "2026-12-16 00:00",
       addedAt: "2026-12-16",
       updatedAt: "2026-12-16",
-      updateNote: "补充 API 领 KEY 页面 https://www.sophnet.com/organization/overview（用户提供）。",
+      updateNote: "邀请链接更新为用户当前链接（invite=UVGKMT）。",
       kind: "注册送 130 元 token / 可用 DS 1214",
       name: "Sophteam",
       egg: true,
@@ -589,7 +589,7 @@ const siteConfig = {
       experience: "注册送 130 元 token（邀请双方各得 30，不用邀请只有 100）；一定使用手机号，邮箱注册没有 30；可用 DS 1214，API 领 KEY 页面 https://www.sophnet.com/organization/overview（均为用户提供）",
       caveat: "只薅注册赠送与邀请奖励等免费额度，付费体验未验证，充值请谨慎。注册赠送与邀请奖励为用户提供，以站内实际显示为准；必须手机号注册，邮箱注册没有邀请的 30。模型清单、倍率与额度有效期未核实。",
       benefits: ["注册送 130 元 token", "邀请双方各得 30", "必须手机号注册", "可用 DS 1214", "API 领 KEY：sophnet.com/organization/overview"],
-      url: "https://sophteam.sophnet.com/?invite=6KFYTM",
+      url: "https://sophteam.sophnet.com/?invite=UVGKMT",
       tone: "active",
     },
     {
