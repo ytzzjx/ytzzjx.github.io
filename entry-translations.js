@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "Muse 自助注册": {
+    name: "Muse self-registration",
+    kind: "Public entry / self-service muse.ai account registration",
+    updateNote: "New listing: two self-service entry points for creating a muse.ai account (per user report).",
+    summary: "Two self-service entry points for creating a muse.ai account (per user report): enter an email, receive a 6-digit code, and then log in to muse.ai with that email. Only Gmail / Outlook / Hotmail / 163 / 126 / QQ addresses are accepted (operator page).",
+    details:
+      "Two self-registration entry points (per user report): https://zhuce.baihui0314.com and https://musezc.baihui0314.com. The flow (operator page): queue for a registration channel, enter an email, submit the 6-digit code you receive, then log in to muse.ai with that email. Only Gmail, Outlook, Hotmail, 163, 126, and QQ addresses are supported. The site closes for maintenance from time to time and pauses new registrations while it is down; there is a public chat room and an invite-code wall on the page. What muse.ai grants, which models are available, and whether it charges are unverified, pending confirmation.",
+    registration: "Self-service on the web: queue for a channel, enter an email, then the 6-digit code; only Gmail / Outlook / Hotmail / 163 / 126 / QQ addresses (operator page).",
+    signupBonus: "To confirm (the muse.ai credit is not stated)",
+    dailyCheckin: "Not applicable (a registration entry point with no check-in)",
+    models: "To confirm (muse.ai's available models are not stated)",
+    experience: "Two self-registration entry points: an email plus a 6-digit code, then log in to muse.ai with that email",
+    caveat: "The self-registration entry points are per user report, and the flow and email whitelist come from the operator page; the site closes for maintenance from time to time and pauses new registrations while down. muse.ai's credit, available models, and pricing are unverified — check them on muse.ai itself.",
+    benefits: ["Public/free entry point", "Two self-registration URLs", "Email plus a 6-digit code", "Gmail / Outlook / 163 / 126 / QQ only"],
+  },
   "OpenAstra": {
     name: "OpenAstra",
     kind: "Public service / registration opens intermittently / 15 on sign-up / check-in 1-25 at random",

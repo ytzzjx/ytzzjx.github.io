@@ -32,6 +32,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "Muse 自助注册",
     "OpenAstra",
     "Sophteam",
     "玻尔科学空间",
@@ -548,6 +549,29 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-16 00:00",
+      addedAt: "2026-12-16",
+      updatedAt: "2026-12-16",
+      updateNote: "新收录：两个自助注册 muse.ai 账号的入口（用户提供）。",
+      kind: "公益站 / 自助注册 muse.ai 账号",
+      name: "Muse 自助注册",
+      summary: "两个自助注册 muse.ai 账号的入口（用户提供）：填邮箱收 6 位验证码即可，注册完成后用该邮箱在 muse.ai 登录。邮箱仅支持 Gmail / Outlook / Hotmail / 163 / 126 / QQ（站方页面）。",
+      details:
+        "两个自助注册入口（用户提供）：https://zhuce.baihui0314.com 与 https://musezc.baihui0314.com。流程（站方页面）：排队进注册通道 → 填邮箱 → 收到 6 位验证码后提交，注册完成后直接用该邮箱在 muse.ai 登录；邮箱仅支持 Gmail、Outlook、Hotmail、163、126、QQ。站点会不定时关站维护，维护期间暂停新注册；页面旁有公开聊天室和邀请码墙。muse.ai 侧的赠送额度、可用模型与是否收费未核实，待确认。",
+
+      registration: "网页自助注册：排队进通道 → 填邮箱 → 填 6 位验证码；邮箱仅支持 Gmail / Outlook / Hotmail / 163 / 126 / QQ（站方页面）。",
+      signupBonus: "待确认（muse.ai 侧的赠送额度未说明）",
+      dailyCheckin: "不适用（自助注册入口，无签到）",
+      models: "待确认（muse.ai 可用模型未说明）",
+      experience: "两个自助注册入口，填邮箱 + 6 位验证码即可；注册完用该邮箱登录 muse.ai",
+      caveat: "自助注册入口为用户提供，注册流程与邮箱白名单来自站方页面；站点会不定时关站维护，维护时暂停新注册。muse.ai 侧的赠送额度、可用模型与收费情况未核实，请以 muse.ai 站内实际显示为准。",
+      benefits: ["公益/免费入口", "两个自助注册网址", "邮箱 + 6 位验证码", "限 Gmail / Outlook / 163 / 126 / QQ"],
+      url: "https://zhuce.baihui0314.com",
+      altUrl: "https://musezc.baihui0314.com/",
+      altLabel: "第二个注册入口",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-16 00:00",
       addedAt: "2026-12-16",
