@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-16",
+  lastUpdated: "2026-12-18",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -40,7 +40,6 @@ const siteConfig = {
     "12ZX API公益站",
     "贾维斯公益站",
     "DSH API",
-    "Penguin Go",
     "Ninek中转",
     "GameArtAI 公益站",
     "ChatflowsAI 公益站",
@@ -153,6 +152,28 @@ const siteConfig = {
   // 已失效的站点搬到这里：页面不再渲染，但数据完整保留，万一恢复就把对象移回 entries
   // 并把名字加回 displayOrder。英文文案仍留在 entryTranslations 里，不用来回搬。
   archivedEntries: [
+    {
+      archivedAt: "2026-12-18",
+      archivedReason: "活动已结束（用户提供），注册赠送与每日签到福利都没有了；已从在线列表下架并移入失效区。",
+      publishedAt: "2026-12-11 00:00",
+      addedAt: "2026-12-11",
+      updatedAt: "2026-12-18",
+      updateNote: "活动已结束（用户提供），已从在线列表下架并移入失效区。",
+      kind: "已下架 / 活动结束",
+      name: "Penguin Go",
+      summary: "活动已结束（用户提供），已从在线列表下架并移入失效区。此前为公益站：链接注册送 50 元通用额度（审核后送 50、注册先送 5），每日签到送 100 元 Gemini 专用额度（均为用户提供）。",
+      details:
+        "站内名称 Penguin Go（go.penguin.ooo）。活动已结束（用户提供）：注册赠送与每日签到福利都没有了，已从在线列表下架并移入失效区；站点当前是否仍可注册、有无其他免费额度未核实。下线前的历史信息：链接注册送 50 元通用模型额度、审核之后送 50、注册先送 5，每日签到送 100 元 Gemini 专用额度（均为用户提供，通用/Gemini 为站内双余额体系）；邮箱和 GitHub 登录（用户提供）；站方提供 Magpie 反代插件 github.com/codeXz001/magpie-plugin-penguin-go；站方公告默认仅支持 PenguinHarness 客户端接入；货币按美元显示。模型清单与倍率未核实。",
+      registration: "活动已结束；原为邮箱或 GitHub 登录并走邀请链接（用户提供）。",
+      signupBonus: "原为 50 元通用额度（审核后到账，注册先送 5）（用户提供）",
+      dailyCheckin: "原为 100 元 Gemini 专用额度（用户提供）",
+      models: "下线前公开价目为用户提供：DeepSeek 工具按次计费、DeepSeek 与 Gemini 系有折扣；完整清单与倍率未核实",
+      experience: "活动已结束，已下架；原为注册送 50 元通用额度 + 每日签到 100 元 Gemini 专用额度（均为用户提供）",
+      caveat: "活动已结束（用户提供），注册赠送与签到福利均已取消，此前的额度与价目只作历史参考；站点当前的注册状态、其他福利与模型清单未核实，恢复推荐前需重新确认。",
+      benefits: ["已下架", "活动已结束", "原注册送 50 元（审核后）", "原签到 100 元 Gemini 专用"],
+      url: "https://go.penguin.ooo/?invite=tK4Z5xOIB2Wq",
+      tone: "caution",
+    },
     {
       archivedAt: "2026-12-12",
       archivedReason: "站点已下线（用户提供）；已从在线列表下架并移入失效区，恢复后需重新核实。",
@@ -550,9 +571,9 @@ const siteConfig = {
   ],
   entries: [
     {
-      publishedAt: "2026-12-16 00:00",
-      addedAt: "2026-12-16",
-      updatedAt: "2026-12-16",
+      publishedAt: "2026-12-18 00:00",
+      addedAt: "2026-12-18",
+      updatedAt: "2026-12-18",
       updateNote: "新收录：两个自助注册 muse.ai 账号的入口（用户提供）。",
       kind: "公益站 / 自助注册 muse.ai 账号",
       name: "Muse 自助注册",
@@ -724,30 +745,6 @@ const siteConfig = {
       caveat: "鸡蛋分组（用户点名）：只薅注册赠送与邀请奖励等免费额度，付费体验没验证过，充值请谨慎。注册赠送与邀请奖励为用户提供，以站内实际显示为准；邀请奖励 5.5 亿的单位未注明，赠送 Tokens 的计价分组与有效期未说明。支付入口开启（站方页面）。模型清单与倍率未核实。",
       benefits: ["付费站（鸡蛋）", "鸡蛋福利", "注册送 2.50 亿 Tokens", "可用逆向分组", "邀请 1 人送 5.5 亿", "QQ 邮箱注册"],
       url: "https://api.dshapi.icu/register?aff=MWQE2EBPLT3V",
-      tone: "active",
-    },
-    {
-      publishedAt: "2026-12-11 00:00",
-      addedAt: "2026-12-11",
-      updatedAt: "2026-12-11",
-      updateNote:
-        "新收录：公益站，链接注册送 50 元（通用模型额度）、审核之后送 50、注册先送 5；每日签到送 100 元（Gemini 专用额度）；站方提供 Magpie 反代插件（均为用户提供）。随后补公开价目：DeepSeek 工具按次计费、Gemini 系 5-7.5 折（用户提供）。",
-      kind: "公益站 / 注册送 50（审核后）/ 签到 100 Gemini 专用 / 反代插件",
-      name: "Penguin Go",
-      summary:
-        "公益站，链接注册送 50 元（通用模型额度），审核之后送 50、注册先送 5；每日签到送 100 元（Gemini 专用额度）（均为用户提供）。站方提供 Magpie 反代插件（用户提供的 GitHub 仓库）。仅支持 PenguinHarness 客户端接入（站方公告）。",
-      details:
-        "站内名称 Penguin Go（go.penguin.ooo，公开首页标题）。公益站（用户提供）：链接注册送 50 元通用模型额度，审核之后送 50、注册先送 5（均为用户提供）；每日签到送 100 元 Gemini 专用额度（用户提供，站内文案为「每日签到免费领取 Gemini 额度」，通用/Gemini 双余额体系为站内既有设计）。邮箱和 GitHub 登录（用户提供）。站方提供 Magpie 反代插件：github.com/codeXz001/magpie-plugin-penguin-go，做 OpenAI 协议 ↔ Penguin Go MMSP 转换，支持浏览器 Cookie、Cookie 字符串、ep_ API Key 与临时邮箱一键建号（自动领 5 元通用余额）四种登录（均为插件仓库 README）。站方公告：已调整第三方客户端接入范围，默认仅支持在 PenguinHarness 中使用，特殊需求可联系管理员。货币按美元显示（displayCurrency USD）。模型清单与倍率未核实，待确认。",
-
-      registration: "邮箱或 GitHub 登录（用户提供），走邀请链接。",
-      signupBonus: "50 元通用额度（审核后到账，注册先送 5）（用户提供）",
-      dailyCheckin: "100 元 Gemini 专用额度（用户提供）",
-      models:
-        "公开价目（用户提供，人民币计价）：DeepSeek 工具按次计费——deepseek-asr ¥0.78/小时音频、deepseek-fetch 与 deepseek-search ¥5/1,000 次、deepseek-tts ¥3/10,000 字符；deepseek-flash（deepseek-v4.1-flash-1017）输入 ¥0.6/M、缓存 ¥0.012/M、输出 ¥2.4/M（省 40%）；deepseek-v4-pro（deepseek-v4-pro-0813）输入 ¥2.7/M、缓存 ¥0.09/M、输出 ¥8.1/M（省 40%）。Gemini 系多数 5 折（省 50%）：gemini-3.1-flash-image 输入 ¥1.75/M、图片输出 ¥210/M；3.1-flash-lite 输入 ¥0.875/M；3.1-pro-preview 输入 ¥7/M、输出 ¥42/M；3.5-flash 输入 ¥5.25/M；3.5-flash-lite 输入 ¥1.05/M；3.6-flash 与 3.8-flash 输入 ¥2.625/M（省 75%）；3.8-flash-tts 音频输出 ¥31.5/M；4-argon 输入 ¥14/M、输出 ¥70/M；4-hydrogen 输入 ¥5.25/M；embedding-001 ¥0.525/M、embedding-2 ¥0.7/M；nano-banana-2.1 与 nano-banana-3 图片输出 ¥105/M；omni-1.2-flash 视频输出 ¥42/M。完整清单与倍率以站内为准。",
-      experience: "注册送 50 元通用额度（审核后）+ 每日签到 100 元 Gemini 专用额度（均为用户提供）；DeepSeek 6 折、Gemini 5 折起（站内优惠横幅）",
-      caveat: "注册赠送与签到额度均为用户提供，以站内实际显示为准；「审核之后送 50」的审核标准未说明。模型价目为用户提供，站内优惠横幅为「DeepSeek-4.1F-1017 6 折，Gemini / NanoBanana 模型 5 折」，价目可能随时调整，以站内为准。站方公告默认仅支持 PenguinHarness 客户端接入，第三方客户端需联系管理员；反代插件为第三方脚本，自行评估风险。完整模型清单未核实。",
-      benefits: ["公益站", "注册送 50 元（审核后）", "签到 100 元 Gemini 专用", "Magpie 反代插件", "PenguinHarness 接入"],
-      url: "https://go.penguin.ooo/?invite=tK4Z5xOIB2Wq",
       tone: "active",
     },
     {
