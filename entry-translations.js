@@ -2,6 +2,36 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "蚂蚁数科 MaaS": {
+    name: "Ant Digital MaaS",
+    kind: "Paid service / egg / one month of free Coding Plan / 1000 credits",
+    updateNote: "New listing: log in with Alipay for one month of free Coding Plan (1000 credits, plus 2000 more with the invite code); DeepSeek V4.1 Flash 1214, GLM 5.4, and Kimi K3.1 Pro are available (all per user report).",
+    summary: "A paid service (egg, shown in the public section): Ant Digital's official MaaS platform, where an Alipay login is all it takes to claim one month of free Coding Plan with 1000 credits, plus 2000 more with the invite code (all per user report). Models include DeepSeek V4.1 Flash 1214 (about 200 tok/s on the user's own measurements), GLM 5.4, and Kimi K3.1 Pro (per user report).",
+    details:
+      "The service calls itself DTMaaS (Ant Digital MaaS, maas.antdigital.com; the invite link is /invite/6YXQZ3X2). An Alipay login is all that is needed to register (per user report). It grants one month of free Coding Plan with 1000 credits, plus 2000 more credits with the invite code; the claim path is, after registering, the \"我的订阅\" (My subscription) item on the left, then the free tier, then claim (all per user report). Models include DeepSeek V4.1 Flash 1214 (about 200 tok/s on the user's own measurements), GLM 5.4, and Kimi K3.1 Pro (per user report). The user says it can be plugged straight into their own agent with no limits seen so far (the user's own impression, unverified). Credit pricing, whether the free tier charges after it expires, official rate limits, and terms are unverified, pending confirmation.",
+    registration: "Alipay login only (per user report), with no other details required; use the invite link and enter invite code 6YXQZ3X2 for another 2000 credits.",
+    signupBonus: "1000 credits, plus 2000 with the invite code (per user report)",
+    dailyCheckin: "To confirm (not stated by the user)",
+    models: "DeepSeek V4.1 Flash 1214 (about 200 tok/s on the user's own measurements), GLM 5.4, and Kimi K3.1 Pro (all per user report); the full list and multipliers are unverified",
+    experience: "Alipay login → \"我的订阅\" on the left → claim the free tier: one month of Coding Plan and 1000 credits, plus 2000 with the invite code; usable from your own agent (all per user report)",
+    caveat: "Treated as an egg: this is Ant Digital's official MaaS platform and the free tier is only a one-month Coding Plan trial — whether it charges afterwards and how credits are priced are unverified, so do not treat it as a long-term public service. \"Plugs straight into an agent with no limits\" is the user's own impression; official rate limits and terms are unverified, while 200 tok/s comes from the user's own measurement.",
+    benefits: ["Paid service (egg)", "Alipay login", "One month of free Coding Plan", "1000 credits", "2000 more with the invite code", "DeepSeek V4.1 Flash 1214", "GLM 5.4 / Kimi K3.1 Pro"],
+  },
+  "GptHelp": {
+    name: "GptHelp",
+    kind: "Paid service / egg / 111 for joining the group and binding an email / gpt-6.3-astra at 1.25x",
+    updateNote: "New listing: a paid service (egg, shown in the public section); joining QQ group 773605855 and binding an email grants 111 credit, and gpt-6.3-astra is available at 1.25x (all per user report).",
+    summary: "A paid service (egg, shown in the public section): joining QQ group 773605855 and binding an email grants 111 credit (per user report, in USD credit). Model gpt-6.3-astra is available at 1.25x (both per user report).",
+    details:
+      "The service calls itself GptHelp (gpthelp.live), titled \"GptHelp - AI API Gateway\"; it is a single-page frontend and its pricing API is not public. Joining QQ group 773605855 and binding an email grants 111 credit (per user report, in USD credit); model gpt-6.3-astra is available at 1.25x (both per user report). The registration method, check-in, the rest of the model list, credit validity, and whether top-ups are needed are unverified, pending confirmation.",
+    registration: "Web registration through the referral link; then join QQ group 773605855 and bind an email to claim the 111 credit (per user report).",
+    signupBonus: "111 for joining the group and binding an email (per user report, in USD credit)",
+    dailyCheckin: "To confirm (not stated by the user)",
+    models: "gpt-6.3-astra at 1.25x (both per user report); the rest of the model list and group multipliers are unverified",
+    experience: "Join QQ group 773605855 and bind an email for 111 credit; gpt-6.3-astra at 1.25x (all per user report)",
+    caveat: "Treated as an egg: only claim the free credit from joining the group, the paid experience is unverified, so top up with caution. The 111 credit and the 1.25x gpt-6.3-astra rate are per user report — confirm them on the service and in the group; the registration method, check-in, and other models are unverified. The site is a single-page frontend and its pricing API is not public.",
+    benefits: ["Paid service (egg)", "Egg credit", "111 for joining the group and binding an email", "gpt-6.3-astra", "1.25x rate"],
+  },
   "Muse 自助注册": {
     name: "Muse self-registration",
     kind: "Public entry / self-service muse.ai account registration",

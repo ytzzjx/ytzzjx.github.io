@@ -32,6 +32,8 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "蚂蚁数科 MaaS",
+    "GptHelp",
     "Muse 自助注册",
     "OpenAstra",
     "Sophteam",
@@ -570,6 +572,52 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-18 00:00",
+      addedAt: "2026-12-18",
+      updatedAt: "2026-12-18",
+      updateNote: "新收录：支付宝登录领一个月免费 Coding Plan（1000 Credits，填邀请码再送 2000），有 DeepSeek V4.1 Flash 1214 / GLM 5.4 / Kimi K3.1 Pro（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 1 个月免费 Coding Plan / 1000 Credits",
+      name: "蚂蚁数科 MaaS",
+      egg: true,
+      pricing: "paid",
+      summary: "付费站（鸡蛋，展示在公益区）：蚂蚁数科官方 MaaS 平台，只需支付宝登录即可，可领一个月免费 Coding Plan，含 1000 Credits，填邀请码再送 2000（均为用户提供）。有 DeepSeek V4.1 Flash 1214（用户实测平均约 200 tok/s）、GLM 5.4、Kimi K3.1 Pro（用户提供）。",
+      details:
+        "站内名称 DTMaaS（蚂蚁数科 MaaS，maas.antdigital.com；邀请链接 /invite/6YXQZ3X2）。只需支付宝登录即可注册（用户提供）；可领一个月免费 Coding Plan，含 1000 Credits，填邀请码再送 2000 Credits；领取路径：注册成功后左侧「我的订阅」→ 找到免费版 → 领取（均为用户提供）。模型有 DeepSeek V4.1 Flash 1214（用户实测平均约 200 tok/s）、GLM 5.4、Kimi K3.1 Pro（用户提供）。用户称可直接接入自己的 Agent 使用、暂未发现限制（用户主观判断，未核实）。Credits 计价、免费版到期后是否收费、官方限流与条款未核实，待确认。",
+
+      registration: "支付宝登录即可（用户提供），无需其他注册资料；走邀请链接，填邀请码 6YXQZ3X2 再送 2000 Credits。",
+      signupBonus: "1000 Credits，填邀请码再送 2000（用户提供）",
+      dailyCheckin: "待确认（用户未说明）",
+      models: "DeepSeek V4.1 Flash 1214（用户实测平均约 200 tok/s）、GLM 5.4、Kimi K3.1 Pro（均为用户提供）；完整清单与倍率未核实",
+      experience: "支付宝登录 → 左侧「我的订阅」→ 免费版领取：一个月 Coding Plan、1000 Credits，填邀请码再送 2000；可接入自己的 Agent（均为用户提供）",
+      caveat: "按鸡蛋对待：这是蚂蚁数科官方的 MaaS 平台，免费版只有一个月的 Coding Plan 试用，到期后是否收费、Credits 如何计价均未核实，不要当成长期公益站。「可直接接入 Agent、没有限制」是用户的主观判断，官方限流与条款未核实；200 tok/s 为用户实测。",
+      benefits: ["付费站（鸡蛋）", "支付宝登录", "1 个月免费 Coding Plan", "1000 Credits", "邀请码再送 2000", "DeepSeek V4.1 Flash 1214", "GLM 5.4 / Kimi K3.1 Pro"],
+      url: "https://maas.antdigital.com/invite/6YXQZ3X2",
+      tone: "active",
+    },
+    {
+      publishedAt: "2026-12-18 00:00",
+      addedAt: "2026-12-18",
+      updatedAt: "2026-12-18",
+      updateNote: "新收录：付费站（鸡蛋，展示在公益区），进 QQ 群 773605855 绑定邮箱领 111 额度，有 gpt-6.3-astra、倍率 1.25（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 进群绑定邮箱领 111 / gpt-6.3-astra 1.25",
+      name: "GptHelp",
+      egg: true,
+      pricing: "paid",
+      summary: "付费站（鸡蛋，展示在公益区），进 QQ 群 773605855 绑定邮箱领 111 额度（用户提供，按美元额度计）。有 gpt-6.3-astra，倍率 1.25（均为用户提供）。",
+      details:
+        "站内名称 GptHelp（gpthelp.live），页面标题「GptHelp - AI API Gateway」，站点为前端单页应用，价格接口未公开。进 QQ 群 773605855 绑定邮箱领 111 额度（用户提供，按美元额度计）；有 gpt-6.3-astra，倍率 1.25（均为用户提供）。注册方式、签到、其他模型清单、额度有效期与是否需充值未核实，待确认。",
+
+      registration: "网页注册（走邀请链接）；注册后进 QQ 群 773605855 绑定邮箱领 111 额度（用户提供）。",
+      signupBonus: "进群绑定邮箱领 111（用户提供，按美元额度计）",
+      dailyCheckin: "待确认（用户未说明）",
+      models: "gpt-6.3-astra，倍率 1.25（均为用户提供）；其他模型清单与分组倍率未核实",
+      experience: "进 QQ 群 773605855 绑定邮箱领 111 额度；有 gpt-6.3-astra，倍率 1.25（均为用户提供）",
+      caveat: "按鸡蛋对待：只薅进群绑定的免费额度，付费体验没验证过，充值请谨慎。111 额度与 gpt-6.3-astra 倍率 1.25 均为用户提供，以站内和群内实际发放为准；注册方式、签到与其他模型未核实。站点是前端单页应用，价格接口未公开。",
+      benefits: ["付费站（鸡蛋）", "鸡蛋福利", "进群绑定邮箱领 111", "gpt-6.3-astra", "倍率 1.25"],
+      url: "https://gpthelp.live/register?aff=UASJLDGT74JG",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-18 00:00",
       addedAt: "2026-12-18",

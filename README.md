@@ -20,6 +20,8 @@
 
 | 站点 | 简介 | 直达 |
 | --- | --- | --- |
+| 蚂蚁数科 MaaS | 付费站（鸡蛋，展示在公益区），蚂蚁数科官方 MaaS 平台，**只需支付宝登录，可领一个月免费 Coding Plan、1000 Credits，填邀请码再送 2000**（均为用户提供）；领取路径：注册后左侧「我的订阅」→ 免费版。模型有 **DeepSeek V4.1 Flash 1214（用户实测约 200 tok/s）、GLM 5.4、Kimi K3.1 Pro**（用户提供）。 | [注册](https://maas.antdigital.com/invite/6YXQZ3X2) |
+| GptHelp | 付费站（鸡蛋，展示在公益区），**进 QQ 群 773605855 绑定邮箱领 111 额度**（用户提供，按美元额度计）；**有 gpt-6.3-astra，倍率 1.25**（均为用户提供）。 | [注册](https://gpthelp.live/register?aff=UASJLDGT74JG) |
 | Muse 自助注册 | 两个自助注册 muse.ai 账号的入口（用户提供），**填邮箱收 6 位验证码即可，注册完成后用该邮箱在 muse.ai 登录**。**邮箱仅支持 Gmail / Outlook / Hotmail / 163 / 126 / QQ**（站方页面）；站点会不定时关站维护，维护期间暂停新注册。muse.ai 侧额度与模型未核实。 | [注册入口 1](https://zhuce.baihui0314.com) / [入口 2](https://musezc.baihui0314.com/) |
 | OpenAstra | 公益站，**注册不定时开放**（用户提供），没开就过段时间再试；**注册送 15、签到额度随机 1-25**（均为用户提供，单位未注明）。 | [注册](https://www.openastra.cloud/sign-up?aff=K6Zh) |
 | 玻尔科学空间 | **领 3 万积分（光子）**：对话 6 次最高得 10000 光子（记得对话 6 次才能拿到）、点一下【左边学术】写作得 20000 光子、送一个月会员；**邀请对话 6 次各得 10000 光子，邀请光子有效期 90 天**；**可 API 调用 DS4.1F1214**，领 KEY 页面 https://coding-plan.dp.tech/（均为用户提供）。 | [注册](https://l.dp-lib.com/8yfb2Tcm) |
