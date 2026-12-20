@@ -583,16 +583,16 @@ const siteConfig = {
       pricing: "paid",
       summary: "付费站（鸡蛋，展示在公益区）：蚂蚁数科官方 MaaS 平台，只需支付宝登录即可，可领一个月免费 Coding Plan，含 1000 Credits，填邀请码再送 2000（均为用户提供）。有 DeepSeek V4.1 Flash 1214（用户实测平均约 200 tok/s）、GLM 5.4、Kimi K3.1 Pro（用户提供）。",
       details:
-        "站内名称 DTMaaS（蚂蚁数科 MaaS，maas.antdigital.com；邀请链接 /invite/6YXQZ3X2）。只需支付宝登录即可注册（用户提供）；可领一个月免费 Coding Plan，含 1000 Credits，填邀请码再送 2000 Credits；领取路径：注册成功后左侧「我的订阅」→ 找到免费版 → 领取（均为用户提供）。模型有 DeepSeek V4.1 Flash 1214（用户实测平均约 200 tok/s）、GLM 5.4、Kimi K3.1 Pro（用户提供）。用户称可直接接入自己的 Agent 使用、暂未发现限制（用户主观判断，未核实）。Credits 计价、免费版到期后是否收费、官方限流与条款未核实，待确认。",
+        "站内名称 DTMaaS（蚂蚁数科 MaaS，maas.antdigital.com；邀请链接 /invite/3H4RHFG2）。只需支付宝登录即可注册（用户提供）；可领一个月免费 Coding Plan，含 1000 Credits，填邀请码再送 2000 Credits；领取路径：注册成功后左侧「我的订阅」→ 找到免费版 → 领取（均为用户提供）。模型有 DeepSeek V4.1 Flash 1214（用户实测平均约 200 tok/s）、GLM 5.4、Kimi K3.1 Pro（用户提供）。用户称可直接接入自己的 Agent 使用、暂未发现限制（用户主观判断，未核实）。Credits 计价、免费版到期后是否收费、官方限流与条款未核实，待确认。",
 
-      registration: "支付宝登录即可（用户提供），无需其他注册资料；走邀请链接，填邀请码 6YXQZ3X2 再送 2000 Credits。",
+      registration: "支付宝登录即可（用户提供），无需其他注册资料；走邀请链接，填邀请码 3H4RHFG2 再送 2000 Credits。",
       signupBonus: "1000 Credits，填邀请码再送 2000（用户提供）",
       dailyCheckin: "待确认（用户未说明）",
       models: "DeepSeek V4.1 Flash 1214（用户实测平均约 200 tok/s）、GLM 5.4、Kimi K3.1 Pro（均为用户提供）；完整清单与倍率未核实",
       experience: "支付宝登录 → 左侧「我的订阅」→ 免费版领取：一个月 Coding Plan、1000 Credits，填邀请码再送 2000；可接入自己的 Agent（均为用户提供）",
       caveat: "按鸡蛋对待：这是蚂蚁数科官方的 MaaS 平台，免费版只有一个月的 Coding Plan 试用，到期后是否收费、Credits 如何计价均未核实，不要当成长期公益站。「可直接接入 Agent、没有限制」是用户的主观判断，官方限流与条款未核实；200 tok/s 为用户实测。",
       benefits: ["付费站（鸡蛋）", "支付宝登录", "1 个月免费 Coding Plan", "1000 Credits", "邀请码再送 2000", "DeepSeek V4.1 Flash 1214", "GLM 5.4 / Kimi K3.1 Pro"],
-      url: "https://maas.antdigital.com/invite/6YXQZ3X2",
+      url: "https://maas.antdigital.com/invite/3H4RHFG2",
       tone: "active",
     },
     {
