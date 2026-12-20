@@ -41,7 +41,6 @@ const siteConfig = {
     "AGI 公益站",
     "12ZX API公益站",
     "贾维斯公益站",
-    "DSH API",
     "Ninek中转",
     "GameArtAI 公益站",
     "ChatflowsAI 公益站",
@@ -154,6 +153,30 @@ const siteConfig = {
   // 已失效的站点搬到这里：页面不再渲染，但数据完整保留，万一恢复就把对象移回 entries
   // 并把名字加回 displayOrder。英文文案仍留在 entryTranslations 里，不用来回搬。
   archivedEntries: [
+    {
+      archivedAt: "2026-12-18",
+      archivedReason: "活动已结束（用户提供）；已从在线列表下架并移入失效区。",
+      publishedAt: "2026-12-12 00:00",
+      addedAt: "2026-12-12",
+      updatedAt: "2026-12-18",
+      updateNote: "活动已结束（用户提供），已从在线列表下架并移入失效区。",
+      kind: "已下架 / 活动结束",
+      name: "DSH API",
+      egg: true,
+      pricing: "paid",
+      summary: "活动已结束（用户提供），已从在线列表下架并移入失效区。此前为付费站（鸡蛋，展示在公益区）：注册获赠 2.50 亿 Tokens、可用逆向分组，国模邀请 1 人送 5.5 亿；仅限 QQ 邮箱注册（均为用户提供）。",
+      details:
+        "站内名称 DSH API（api.dshapi.icu）。活动已结束（用户提供），已从在线列表下架并移入失效区；站点当前是否仍可注册、赠送是否仍有效、模型是否仍可调用未核实。下线前的历史信息：注册获赠 2.50 亿 Tokens，可使用逆向分组；国模邀请再次加码，邀请 1 人送 5.5 亿（均为用户提供，邀请奖励的单位未注明）；仅限 @qq.com 邮箱注册，需邮箱验证与 Turnstile 人机验证，无 GitHub / Linux DO 等第三方登录，未开放密码找回；支付入口开启；额度按人民币（¥）显示；接入地址 https://api.dshapi.icu/v1；官方 QQ 群 1005310288。下线前还提示过赠送与活动有时间限制，建议先建 Key 再看活动页 https://api.dshapi.icu/activities（用户提供）。模型清单、签到与倍率未核实。",
+      registration: "活动已结束；原为仅限 QQ 邮箱注册（@qq.com），需邮箱验证与人机验证，走邀请链接。",
+      signupBonus: "原为 2.50 亿 Tokens，可使用逆向分组（用户提供）",
+      dailyCheckin: "原为待确认",
+      models: "下线前为用户提供：可用逆向分组、有国模分组；完整清单与倍率未核实",
+      experience: "活动已结束，已下架；原为注册送 2.50 亿 Tokens + 邀请 1 人送 5.5 亿（均为用户提供）",
+      caveat: "活动已结束（用户提供），此前的注册赠送与活动页福利只作历史参考；站点当前的注册状态、赠送是否仍有效与模型清单未核实，恢复推荐前需重新确认。",
+      benefits: ["已下架", "活动已结束", "原注册送 2.50 亿 Tokens", "原邀请 1 人送 5.5 亿"],
+      url: "https://api.dshapi.icu/register?aff=MWQE2EBPLT3V",
+      tone: "caution",
+    },
     {
       archivedAt: "2026-12-18",
       archivedReason: "活动已结束（用户提供），注册赠送与每日签到福利都没有了；已从在线列表下架并移入失效区。",
@@ -770,34 +793,7 @@ const siteConfig = {
       url: "https://jarvisai.to/register?aff=UG6TBW3X6KHR",
       tone: "active",
     },
-    {
-      publishedAt: "2026-12-12 00:00",
-      addedAt: "2026-12-12",
-updatedAt: "2026-12-18",
-      updateNote:
-        "补充提醒：赠送与活动有时间限制，先创建 API Key，再去活动页 https://api.dshapi.icu/activities 看有没有活动（用户提供）。",
-      kind: "付费站 / 鸡蛋 / 注册送 2.50 亿 Tokens / 邀请 1 人送 5.5 亿",
-      name: "DSH API",
-      egg: true,
-      pricing: "paid",
-      summary:
-        "付费站（鸡蛋，展示在公益区），注册获赠 2.50 亿 Tokens，可使用逆向分组；国模邀请再次加码，邀请 1 人送 5.5 亿（均为用户提供）。仅限 QQ 邮箱注册，需邮箱验证与人机验证；官方 QQ 群 1005310288（站方页面）。赠送与活动有时间限制，建议先创建 API Key，再去活动页看有没有活动（用户提供）。",
-      details:
-        "站内名称 DSH API（api.dshapi.icu），副标题「AI 大模型聚合中转-官方QQ群：1005310288」。付费站，按鸡蛋对待、展示在公益区（用户点名鸡蛋分区）：注册获赠 2.50 亿 Tokens，可使用逆向分组；国模邀请再次加码，邀请 1 人送 5.5 亿（均为用户提供，邀请奖励的单位未注明）。公开首页配置（站方页面）：注册开启，仅限 @qq.com 邮箱注册，需邮箱验证，有 Turnstile 人机验证，无 GitHub / Linux DO 等第三方登录，未开放密码找回；支付入口开启；额度按人民币（¥）显示；接入地址 https://api.dshapi.icu/v1；自定义菜单「务必加入官方Q群」，加群链接 https://qm.qq.com/q/oiafFy2678。提醒（用户提供）：赠送与活动有时间限制，注册后先创建 API Key，再去活动页 https://api.dshapi.icu/activities 看有没有可领的活动，别拖。模型清单、签到与倍率未核实，待确认。",
-
-      registration: "仅限 QQ 邮箱注册（@qq.com），需邮箱验证与人机验证（站方页面）；走邀请链接。注册后先创建 API Key，再去活动页 https://api.dshapi.icu/activities 看活动。",
-      signupBonus: "2.50 亿 Tokens，可使用逆向分组（用户提供；有时间限制）",
-      dailyCheckin: "待确认",
-      models: "待确认（用户提到国模分组与逆向分组；完整清单未核实）",
-      experience: "注册送 2.50 亿 Tokens（可用逆向分组）；邀请 1 人送 5.5 亿（均为用户提供）；有时间限制，先建 Key 再看活动页",
-      caveat: "鸡蛋分组（用户点名）：只薅注册赠送与邀请奖励等免费额度，付费体验没验证过，充值请谨慎。赠送与活动有时间限制（用户提供），注册后先创建 API Key，再去活动页 https://api.dshapi.icu/activities 确认有没有活动，活动页内容未核实。注册赠送与邀请奖励为用户提供，以站内实际显示为准；邀请奖励 5.5 亿的单位未注明，赠送 Tokens 的计价分组与有效期未说明。支付入口开启（站方页面）。模型清单与倍率未核实。",
-      benefits: ["付费站（鸡蛋）", "鸡蛋福利", "注册送 2.50 亿 Tokens", "可用逆向分组", "邀请 1 人送 5.5 亿", "QQ 邮箱注册", "先建 Key 再看活动页"],
-      tutorialUrl: "https://api.dshapi.icu/activities",
-      tutorialLabel: "有时间限制：先建 Key，再去活动页看有没有活动",
-      url: "https://api.dshapi.icu/register?aff=MWQE2EBPLT3V",
-      tone: "active",
-    },
-    {
+{
       publishedAt: "2026-12-11 00:00",
       addedAt: "2026-12-11",
       updatedAt: "2026-12-11",
