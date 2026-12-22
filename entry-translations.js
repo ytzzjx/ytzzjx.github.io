@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "Hollow API": {
+    name: "Hollow API",
+    kind: "Paid service / egg / $500 for registering and verifying Telegram / another $25 via referral",
+    updateNote: "New listing: a paid service (egg, shown in the public section) granting $500 for registering and verifying Telegram, plus another $25 through the referral link; gpt-6.2-sol and gpt-6.1-sol are available (all per user report).",
+    summary: "A paid service (egg, shown in the public section): registering and verifying Telegram grants $500, with another $25 through the referral link (per user report). Models gpt-6.2-sol and gpt-6.1-sol are available (per user report).",
+    details:
+      "The service calls itself Hollow API (hollow.kz.ci). Registering and verifying Telegram grants $500, with another $25 through the referral link (per user report). Models gpt-6.2-sol and gpt-6.1-sol are available (per user report). The registration method, check-in, full model list, group multipliers, and credit validity are unverified, pending confirmation.",
+    registration: "Web registration through the referral link; Telegram verification is required before the $500 is granted (per user report).",
+    signupBonus: "$500 for registering and verifying Telegram, plus another $25 via referral (both per user report)",
+    dailyCheckin: "To confirm (not stated by the user)",
+    models: "gpt-6.2-sol and gpt-6.1-sol (per user report); the full list and multipliers are unverified",
+    experience: "$500 for registering and verifying Telegram, plus $25 via referral (both per user report)",
+    caveat: "Treated as an egg: claim only the free credit from registration and Telegram verification; the paid experience is unverified, so top up with caution. The $500 and the extra $25 are per user report — confirm them on the service; the registration method, check-in, model list, and multipliers are unverified.",
+    benefits: ["Paid service (egg)", "$500 for registering and verifying Telegram", "Another $25 via referral", "gpt-6.2-sol", "gpt-6.1-sol"],
+  },
   "羊驼中转站": {
     name: "Alpaca Relay",
     kind: "Paid service / egg / 10 on registration + 5 for joining the group / check-in rising 1 to 7 / 38 per referral",

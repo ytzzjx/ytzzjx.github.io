@@ -32,6 +32,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "Hollow API",
     "羊驼中转站",
     "蚂蚁数科 MaaS",
     "GptHelp",
@@ -596,6 +597,29 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-22 00:00",
+      addedAt: "2026-12-22",
+      updatedAt: "2026-12-22",
+      updateNote: "新收录：付费站（鸡蛋，展示在公益区），注册并验证 TG 得 $500，走邀请额外 +$25；可用 gpt-6.2-sol、gpt-6.1-sol（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 注册+验证 TG 送 $500 / 邀请额外 +$25",
+      name: "Hollow API",
+      egg: true,
+      pricing: "paid",
+      summary: "付费站（鸡蛋，展示在公益区）：注册并验证 TG 得 $500，走邀请链接额外 +$25（用户提供）。可用 gpt-6.2-sol、gpt-6.1-sol（用户提供）。",
+      details:
+        "站内名称 Hollow API（hollow.kz.ci）。注册并验证 TG 得 $500，走邀请链接额外 +$25（用户提供）。可用模型 gpt-6.2-sol、gpt-6.1-sol（用户提供）。注册方式、签到、完整模型清单、分组倍率与额度有效期未核实，待确认。",
+
+      registration: "网页注册（走邀请链接）；注册后需验证 TG 才能拿到 $500（用户提供）。",
+      signupBonus: "$500（注册并验证 TG），走邀请额外 +$25（均用户提供）",
+      dailyCheckin: "待确认（用户未说明）",
+      models: "gpt-6.2-sol、gpt-6.1-sol（用户提供）；完整清单与倍率未核实",
+      experience: "注册 + 验证 TG 得 $500；走邀请再 +$25（均为用户提供）",
+      caveat: "按鸡蛋对待：只薅注册与 TG 验证送的免费额度，付费体验没验证过，充值请谨慎。$500 与 +$25 均为用户提供，以站内实际发放为准；注册方式、签到、模型清单与倍率未核实。",
+      benefits: ["付费站（鸡蛋）", "注册+验证 TG 送 $500", "邀请额外 +$25", "gpt-6.2-sol", "gpt-6.1-sol"],
+      url: "https://hollow.kz.ci/sign-up?aff=Vy2t",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-22 00:00",
       addedAt: "2026-12-22",

@@ -20,6 +20,7 @@
 
 | 站点 | 简介 | 直达 |
 | --- | --- | --- |
+| Hollow API | 付费站（鸡蛋，展示在公益区），**注册并验证 TG 得 $500，走邀请额外 +$25**（用户提供）。可用 **gpt-6.2-sol、gpt-6.1-sol**（用户提供）。 | [注册](https://hollow.kz.ci/sign-up?aff=Vy2t) |
 | 羊驼中转站 | 付费站（鸡蛋，展示在公益区），**注册给 10、进群再给 5，签到每天从 1 递增到 7；邀请 38，需被邀请人用满 2 才到账**（均为用户提供，单位未注明）。**有 GPT 与 DS 分组**（用户提供）。**平台定期删除 0 调用记录的账号**（用户提供）。 | [注册](https://a.yt8.top/register?aff=4PFD3EDTZWH4) |
 | 蚂蚁数科 MaaS | 付费站（鸡蛋，展示在公益区），蚂蚁数科官方 MaaS 平台，**只需支付宝登录，可领一个月免费 Coding Plan、1000 Credits，填邀请码再送 2000**（均为用户提供）；领取路径：注册后左侧「我的订阅」→ 免费版。模型有 **DeepSeek V4.1 Flash 1214（用户实测约 200 tok/s）、GLM 5.4、Kimi K3.1 Pro**（用户提供）。 | [注册](https://maas.antdigital.com/invite/3H4RHFG2) |
 | GptHelp | 付费站（鸡蛋，展示在公益区），**进 QQ 群 773605855 绑定邮箱领 111 额度**（用户提供，按美元额度计）；**有 gpt-6.3-astra，倍率 1.25**（均为用户提供）。 | [注册](https://gpthelp.live/register?aff=UASJLDGT74JG) |
