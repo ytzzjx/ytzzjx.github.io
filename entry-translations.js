@@ -371,19 +371,19 @@ window.entryTranslationsData = {
   },
   "雍和AI": {
     name: "Yonghe AI",
-    kind: "Paid service / egg / 100 on registration / 0.3x budget groups",
-    updateNote: "New listing: a paid service (egg, shown in the public section) granting 100 on registration, with ds 0.3 jailbroken, Kimi at 0.3x, and GLM models at 0.3x (all per user report).",
-    summary: "A paid service (egg, shown in the public section), granting 100 on registration (per user report). ds 0.3 jailbroken, Kimi at 0.3x, and GLM models at 0.3x (all per user report). Email registration with email verification; endpoint https://a.12300.top/v1, model plaza enabled.",
+    kind: "Paid service / egg / 100 on registration / ds, kimi, and glm with jailbreak allowed",
+    updateNote: "New entry point: sub1.12300.top with a new referral link (per user report); the original a.12300.top entry is kept as a backup. Models are ds, kimi, and glm, and jailbreaking is allowed (per user report).",
+    summary: "A paid service (egg, shown in the public section), granting 100 on registration (per user report). Models include ds, kimi, and glm with jailbreaking allowed; the earlier wording was ds 0.3 jailbroken, Kimi at 0.3x, and GLM at 0.3x (all per user report). The new entry point is sub1.12300.top (per user report), with the original a.12300.top kept as a backup. Email registration with email verification; endpoint https://a.12300.top/v1, model plaza enabled.",
     details:
-      "The service calls itself Yonghe AI (a.12300.top), subtitled a relay under Zhihui AI, running an AI API gateway. Registration uses email with email verification and no GitHub / Linux DO / Google login or Turnstile; registration grants 100 (per user report). ds 0.3 jailbroken, Kimi at 0.3x, and GLM models at 0.3x (all per user report). The model plaza is enabled but requires login, so the full list and rates are unconfirmed; the public status/pricing/notice endpoints all return 404. Endpoint https://a.12300.top/v1, contact QQ 2161674593 from the site config.",
-    registration: "Register with an email address and email verification through the referral link.",
+      "The service calls itself Yonghe AI, a relay under Zhihui AI (a.12300.top / sub1.12300.top). Registration uses email with email verification and no GitHub / Linux DO / Google login or Turnstile; registration grants 100 (per user report). Models include ds, kimi, and glm with jailbreaking allowed (per user report); the earlier wording was ds 0.3 jailbroken, Kimi at 0.3x, and GLM at 0.3x (all per user report). The sub1.12300.top entry point comes from the new referral link the user supplied, with the original a.12300.top link kept as a backup; whether both share one account system is unverified. The model plaza is enabled but requires login, so the full list and rates are unconfirmed. Endpoint https://a.12300.top/v1, contact QQ 2161674593 from the site config.",
+    registration: "Register with an email address and email verification through the referral link (new entry point sub1.12300.top).",
     signupBonus: "100 (per user report)",
 
     dailyCheckin: "Unconfirmed",
-    models: "ds 0.3 jailbroken, Kimi at 0.3x, and GLM models at 0.3x (all per user report); the full list and rates are unconfirmed",
-    experience: "100 on registration; ds 0.3 jailbroken, Kimi 0.3x, GLM 0.3x (all per user report)",
-    caveat: "Egg group (named by the user): only the free sign-up credit has been claimed, the paid experience is unverified, so top up with caution. The sign-up credit and group rates are per user report — confirm them on the service. The public endpoints return 404, so the full model list and currency unit are unverified.",
-    benefits: ["Paid service (egg)", "Egg credit", "Email registration", "100 on registration", "ds 0.3 jailbroken", "0.3x Kimi / GLM"],
+    models: "ds, kimi, and glm with jailbreaking allowed (per user report); earlier wording: ds 0.3 jailbroken, Kimi at 0.3x, GLM at 0.3x (per user report); the full list and rates are unconfirmed",
+    experience: "100 on registration; ds / kimi / glm with jailbreaking allowed (all per user report)",
+    caveat: "Egg group (named by the user): only the free sign-up credit has been claimed, the paid experience is unverified, so top up with caution. The sign-up credit, available models, and the \"jailbreaking allowed\" claim are per user report — confirm them on the service; whether the new sub1.12300.top entry and the original a.12300.top share one account system is unverified. The public endpoints return 404, so the full model list and currency unit are unverified.",
+    benefits: ["Paid service (egg)", "Egg credit", "Email registration", "100 on registration", "ds / kimi / glm", "Jailbreaking allowed"],
   },
   "甜橙派": {
     name: "Sweet Orange Pie",
