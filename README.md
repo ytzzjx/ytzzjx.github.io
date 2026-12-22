@@ -20,6 +20,7 @@
 
 | 站点 | 简介 | 直达 |
 | --- | --- | --- |
+| 羊驼中转站 | 付费站（鸡蛋，展示在公益区），**注册给 10、进群再给 5，签到每天从 1 递增到 7；邀请 38，需被邀请人用满 2 才到账**（均为用户提供，单位未注明）。**有 GPT 与 DS 分组**（用户提供）。**平台定期删除 0 调用记录的账号**（用户提供）。 | [注册](https://a.yt8.top/register?aff=4PFD3EDTZWH4) |
 | 蚂蚁数科 MaaS | 付费站（鸡蛋，展示在公益区），蚂蚁数科官方 MaaS 平台，**只需支付宝登录，可领一个月免费 Coding Plan、1000 Credits，填邀请码再送 2000**（均为用户提供）；领取路径：注册后左侧「我的订阅」→ 免费版。模型有 **DeepSeek V4.1 Flash 1214（用户实测约 200 tok/s）、GLM 5.4、Kimi K3.1 Pro**（用户提供）。 | [注册](https://maas.antdigital.com/invite/3H4RHFG2) |
 | GptHelp | 付费站（鸡蛋，展示在公益区），**进 QQ 群 773605855 绑定邮箱领 111 额度**（用户提供，按美元额度计）；**有 gpt-6.3-astra，倍率 1.25**（均为用户提供）。 | [注册](https://gpthelp.live/register?aff=UASJLDGT74JG) |
 | Muse 自助注册 | 两个自助注册 muse.ai 账号的入口（用户提供），**填邮箱收 6 位验证码即可，注册完成后用该邮箱在 muse.ai 登录**。**邮箱仅支持 Gmail / Outlook / Hotmail / 163 / 126 / QQ**（站方页面）；站点会不定时关站维护，维护期间暂停新注册。muse.ai 侧额度与模型未核实。 | [注册入口 1](https://zhuce.baihui0314.com) / [入口 2](https://musezc.baihui0314.com/) |

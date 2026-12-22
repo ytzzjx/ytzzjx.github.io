@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "羊驼中转站": {
+    name: "Alpaca Relay",
+    kind: "Paid service / egg / 10 on registration + 5 for joining the group / check-in rising 1 to 7 / 38 per referral",
+    updateNote: "New listing: a paid service (egg, shown in the public section) granting 10 on registration and 5 more for joining the group, with a check-in that rises from 1 to 7 and 38 per referral (credited once the invitee has spent 2); GPT and DS groups are available (all per user report).",
+    summary: "A paid service (egg, shown in the public section): 10 on registration, 5 more for joining the group, and a check-in that rises from 1 to 7 each day; referrals pay 38 but only once the invitee has spent 2 (all per user report; the unit is not stated). GPT and DS (DeepSeek) groups are available (per user report). The platform periodically deletes accounts with zero usage (per user report).",
+    details:
+      "The service calls itself 羊驼中转站 (Alpaca Relay, a.yt8.top), titled \"羊驼中转站 - AI API Gateway\". It grants 10 on registration and 5 more for joining the group, with a check-in that rises from 1 to 7 each day; referrals pay 38 but only once the invitee has spent 2 (all per user report; the unit is not stated, and which group to join and its ID are unspecified). GPT and DS (DeepSeek) groups are available (per user report). The platform periodically deletes accounts with zero usage (per user report), so make a few calls after registering. The registration method, model list, group multipliers, and the exact check-in rules are unverified, pending confirmation.",
+    registration: "Web registration through the referral link; joining the group grants another 5 (per user report; the group ID is unspecified).",
+    signupBonus: "10, plus 5 for joining the group (per user report; unit not stated)",
+    dailyCheckin: "Rises from 1 to 7 each day (per user report)",
+    models: "GPT and DS (DeepSeek) groups are available (per user report); the full list and multipliers are unverified",
+    experience: "10 on registration, 5 more for joining the group, a check-in rising to 7; referrals pay 38 once the invitee has spent 2 (all per user report)",
+    caveat: "Treated as an egg: claim only the free credit from registration, the group, and check-ins; the paid experience is unverified, so top up with caution. The platform periodically deletes accounts with zero usage (per user report), so make a few calls after registering or the account may be purged. The sign-up credit, group bonus, rising check-in, and the 38 referral reward are all per user report with the unit unstated — confirm them on the service and in the group; the model list and multipliers are unverified.",
+    benefits: ["Paid service (egg)", "10 on registration", "5 more for joining the group", "Check-in rising 1 to 7", "38 per referral", "GPT / DS groups"],
+  },
   "蚂蚁数科 MaaS": {
     name: "Ant Digital MaaS",
     kind: "Paid service / egg / one month of free Coding Plan / 1000 credits",
