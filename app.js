@@ -4007,6 +4007,7 @@ const renderEntry = (sourceEntry) => {
         </div>
         ${cardArrow}
       ${cardCloseTag}
+      <div class="entry-rating" data-rating-site="${safeAnalyticsName}" data-rating-name="${escapeHtml(entry.name)}" hidden></div>
       ${resourceLinks}
     </article>
   `;
@@ -4327,6 +4328,9 @@ const renderPage = () => {
   applyStructuredData(copy, orderedEntries);
 
   window.lucide?.createIcons();
+
+  // 卡片 DOM 刚重建，通知 rating.js 重新填充评分（切语言、搜索、筛选、分区都会走到这里）。
+  document.dispatchEvent(new CustomEvent("directory:rendered"));
 };
 
 const announceLocaleSwitch = () => {

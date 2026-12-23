@@ -118,6 +118,8 @@ export const orderedEntries = ({ siteConfig }) => {
 
 const localize = (entry, locale, config) => locale === "en"
   ? { ...entry, ...config.translations[entry.name] } : entry;
+// 评分挂载点：rating.js 接管后填入均分和 1-5 星按钮；放在卡片链接外面，按钮不能嵌进 <a>。
+const ratingPlaceholder = (source, displayName) => `<div class="entry-rating" data-rating-site="${escape(source)}" data-rating-name="${escape(displayName)}" hidden></div>`;
 const url = (value) => {
   if (!value) return "";
   const parsed = new URL(value);
@@ -146,7 +148,7 @@ const renderCard = (source, locale, config) => {
         ${field(copy.experience, entry.experience)}${field(copy.caution, entry.caveat)}
         ${entry.benefits?.length ? `<ul class="benefit-tags">${entry.benefits.map((value) => `<li>${escape(value)}</li>`).join("")}</ul>` : ""}
       </details>
-    </div></div>${resources}
+    </div></div>${ratingPlaceholder(source.name, entry.name)}${resources}
   </article>`;
 };
 
@@ -261,6 +263,7 @@ const renderTopic = (topic, locale, config) => {
     <p><a href="${locale === "en" ? "/en/#feed" : "/#feed"}">${locale === "en" ? "Browse the full directory" : "返回完整目录，搜索更多站点"}</a></p>
   </main>
   <footer class="site-footer"><span>${escape(copy.brand)}</span><span>${escape(copy.lastUpdated)} ${config.siteConfig.lastUpdated}</span></footer>
+  <script src="/rating.js?v=build" defer></script>
 </body></html>
 `.replace(/[ \t]+$/gm, "").trimEnd() + "\n";
 };

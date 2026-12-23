@@ -336,7 +336,7 @@ for (const entry of archivedEntries) {
 }
 
 const assetVersions = {};
-for (const asset of ["styles.css", "app.js", "icons.js"]) {
+for (const asset of ["styles.css", "app.js", "rating.js", "icons.js"]) {
   const content = await readFile(path.join(ROOT, asset));
   assetVersions[asset] = createHash("sha256").update(content).digest("hex").slice(0, 8);
 }
