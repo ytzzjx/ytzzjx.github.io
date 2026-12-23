@@ -189,8 +189,22 @@
 | `node scripts/build-site-meta.mjs` | 生成中英文首页、专题、`sitemap.xml` 和归档，并刷新 HTML 资源版本 | 改过数据、页面生成规则或静态资源后 |
 | `node scripts/build-icons.mjs` | 从 lucide-static 重新打包 `icons.js` | 新增或删除 `data-lucide` 图标后 |
 | `python scripts/build_og_image.py` | 重新生成分享封面 `og-cover.png` | 标题、配色或站点数量变化后 |
+| `node scripts/apply-rating.mjs` | 从评分 issue 写入 `ratings.json` | 由 `.github/workflows/rating.yml` 自动调用，不用手动跑 |
 
 图标是自托管的：`icons.js` 只包含站内实际用到的 15 个 lucide 图标（约 3.3 KB），不再从 CDN 加载完整图标库。新增图标时要先把名字加进 `scripts/build-icons.mjs` 的 `ICONS` 数组再重新生成，否则 `check-consistency.mjs` 会报错。
+
+## 站点评分
+
+每张卡片下方可以给站点打 1-5 星。GitHub Pages 没有后端，评分借仓库自己的 GitHub Issue 落库：
+
+1. 点星时浏览器才加载内置的 FingerprintJS OSS（\`vendor/fingerprintjs/fp.min.js\`，MIT），把 visitorId 与站名混合后取 SHA-256，只把哈希写进 issue body 的 \`rating:v1\` 标记块，不同站点之间无法互相关联。
+2. 访客在预填好的 GitHub new issue 页面点 Create 提交（需要登录 GitHub）。
+3. \`.github/workflows/rating.yml\` 运行 \`scripts/apply-rating.mjs\`：校验站名和分数，按 GitHub 账号与浏览器指纹去重，写进 \`ratings.json\` 提交到 main，然后评论并关闭 issue。
+4. 页面读取 \`ratings.json\` 显示平均分和评分人数。
+
+- \`ratings.json\` 只由 Action 写入，不要手改计数；确实要修就改 \`total\` / \`count\` / \`fingerprints\` / \`github\` 并在提交说明里写清原因。
+- 去重规则：同一 GitHub 账号、同一浏览器指纹对同一站点各只计 1 票。指纹可伪造、可清除，只是软约束。
+- 站点改名或被移进 \`archivedEntries\` 后，\`ratings.json\` 里旧名字的记录原样保留，只是不再显示。
 
 ## 「最近变更」用到的日期字段
 

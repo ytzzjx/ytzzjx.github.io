@@ -14,7 +14,7 @@ export const checkSearchPages = async () => {
   const allEntries = orderedEntries(config);
   const routes = [{ path: "/", file: "index.html" }, ...SEARCH_ROUTES];
   const sitemap = await readFile(path.join(ROOT, "sitemap.xml"), "utf8");
-  const versions = Object.fromEntries(await Promise.all(["styles.css", "app.js", "icons.js", "entry-translations.js"].map(async (asset) => [asset, createHash("sha256").update(await readFile(path.join(ROOT, asset))).digest("hex").slice(0, 8)])));
+  const versions = Object.fromEntries(await Promise.all(["styles.css", "app.js", "rating.js", "icons.js", "entry-translations.js"].map(async (asset) => [asset, createHash("sha256").update(await readFile(path.join(ROOT, asset))).digest("hex").slice(0, 8)])));
 
   for (const route of routes) {
     const source = await readFile(path.join(ROOT, route.file), "utf8");

@@ -907,6 +907,73 @@ html:not(.directory-ready) .theme-toggle-btn {
   outline: none;
 }
 
+/* 评分条：和资源链接同宽，贴在卡片下面；星号按钮在卡片链接外面，不能嵌进 <a> */
+.entry-rating {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  margin-top: 6px;
+  padding: 5px 10px;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.entry-rating[hidden] {
+  display: none;
+}
+
+.rating-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: auto;
+}
+
+.rating-star {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--line-strong);
+  background: transparent;
+  border: 1px solid transparent;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  transition: color 120ms ease, border-color 120ms ease, transform 120ms ease;
+}
+
+.rating-star.is-on {
+  color: var(--amber);
+}
+
+.rating-star:hover,
+.rating-star:focus-visible {
+  border-color: var(--cyan);
+  outline: none;
+  transform: translateY(-1px);
+}
+
+.rating-status {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--ink);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.rating-status:empty {
+  display: none;
+}
+
 .feed-item[data-tone="closed"] .feed-card {
   border-left-color: var(--amber);
 }
@@ -1623,6 +1690,7 @@ h3 {
   .entry-arrow,
   .icon-link,
   .entry-resource-link,
+  .rating-star,
   .changes-item,
   h3 {
     transition: none;

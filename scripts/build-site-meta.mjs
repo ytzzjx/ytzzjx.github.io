@@ -12,7 +12,7 @@ const ROOT = path.resolve(import.meta.dirname, "..");
 
 // 需要打版本号的静态资源，以及引用它们的页面。
 // entry-translations.js 由 app.js 按需加载，版本号写在 index.html 的 data-translations-src 上。
-const VERSIONED_ASSETS = ["styles.css", "app.js", "icons.js", "entry-translations.js"];
+const VERSIONED_ASSETS = ["styles.css", "app.js", "rating.js", "icons.js", "entry-translations.js"];
 const PAGES = ["index.html", ...SEARCH_ROUTES.map((route) => route.file), "guide/index.html", "faq/index.html", "faq/agentrouter/index.html"];
 
 // sitemap 收录的页面；changefreq 按实际更新节奏给。
