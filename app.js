@@ -641,7 +641,7 @@ const siteConfig = {
       experience: "注册 + 验证 TG 得 $500；走邀请再 +$25；21 号开站，目前只有 gpt（均为用户提供）",
       caveat: "按鸡蛋对待：只薅注册与 TG 验证送的免费额度，付费体验没验证过，充值请谨慎。域名已从 hollow.kz.ci 换成 hollowapi.cv（用户 12-24 核对），别访问旧域名。$500、+$25、开站时间与模型范围均为用户提供，以站内实际为准；签到、倍率与额度有效期未核实。",
       benefits: ["付费站（鸡蛋）", "注册+验证 TG 送 $500", "邀请额外 +$25", "新域名 hollowapi.cv", "目前仅 gpt"],
-      url: "https://hollowapi.cv/sign-up?aff=u9bK",
+      url: "https://hollowapi.cv/sign-up?aff=Vy2t",
       tone: "active",
     },
     {
