@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-22",
+  lastUpdated: "2026-12-24",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -624,24 +624,24 @@ const siteConfig = {
     {
       publishedAt: "2026-12-22 00:00",
       addedAt: "2026-12-22",
-      updatedAt: "2026-12-22",
-      updateNote: "新收录：付费站（鸡蛋，展示在公益区），注册并验证 TG 得 $500，走邀请额外 +$25；可用 gpt-6.2-sol、gpt-6.1-sol（均为用户提供）。",
-      kind: "付费站 / 鸡蛋 / 注册+验证 TG 送 $500 / 邀请额外 +$25",
+      updatedAt: "2026-12-24",
+      updateNote: "已换新域名 hollowapi.cv（原 hollow.kz.ci），12-24 核对注册开放；21 号刚开站，目前只开放 gpt，后续有 OpenAI / Claude / Gemini / DeepSeek / Qwen / Kimi / MiniMax / Meta / 腾讯等模型（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 注册送 $500 / 已换域名 hollowapi.cv / 目前仅 gpt",
       name: "Hollow API",
       egg: true,
       pricing: "paid",
-      summary: "付费站（鸡蛋，展示在公益区）：注册并验证 TG 得 $500，走邀请链接额外 +$25（用户提供）。可用 gpt-6.2-sol、gpt-6.1-sol（用户提供）。",
+      summary: "付费站（鸡蛋，展示在公益区）：已换新域名 hollowapi.cv，12-24 核对注册开放（用户提供）。注册并验证 TG 得 $500，走邀请链接额外 +$25（用户提供）。21 号刚开站，目前只开放 gpt；规划模型有 OpenAI、Claude、Gemini、DeepSeek、Qwen、Kimi、MiniMax、Meta、腾讯等（均为用户提供）。",
       details:
-        "站内名称 Hollow API（hollow.kz.ci）。注册并验证 TG 得 $500，走邀请链接额外 +$25（用户提供）。可用模型 gpt-6.2-sol、gpt-6.1-sol（用户提供）。注册方式、签到、完整模型清单、分组倍率与额度有效期未核实，待确认。",
+        "站内名称 Hollow API（hollowapi.cv，原域名 hollow.kz.ci 已换）。12-24 核对：已换新域名、注册开放；21 号刚开站（用户提供）。注册并验证 TG 得 $500，走邀请链接额外 +$25（用户提供）。目前只开放 gpt（此前用户提到 gpt-6.2-sol、gpt-6.1-sol）；后续将有 OpenAI、Claude、Gemini、DeepSeek、Qwen、Kimi、MiniMax、Meta、腾讯等模型（均为用户提供）。分组倍率、签到与额度有效期未核实，待确认。",
 
       registration: "网页注册（走邀请链接）；注册后需验证 TG 才能拿到 $500（用户提供）。",
       signupBonus: "$500（注册并验证 TG），走邀请额外 +$25（均用户提供）",
       dailyCheckin: "待确认（用户未说明）",
-      models: "gpt-6.2-sol、gpt-6.1-sol（用户提供）；完整清单与倍率未核实",
-      experience: "注册 + 验证 TG 得 $500；走邀请再 +$25（均为用户提供）",
-      caveat: "按鸡蛋对待：只薅注册与 TG 验证送的免费额度，付费体验没验证过，充值请谨慎。$500 与 +$25 均为用户提供，以站内实际发放为准；注册方式、签到、模型清单与倍率未核实。",
-      benefits: ["付费站（鸡蛋）", "注册+验证 TG 送 $500", "邀请额外 +$25", "gpt-6.2-sol", "gpt-6.1-sol"],
-      url: "https://hollow.kz.ci/sign-up?aff=Vy2t",
+      models: "目前只开放 gpt（用户提供；此前提到 gpt-6.2-sol、gpt-6.1-sol）；规划有 OpenAI、Claude、Gemini、DeepSeek、Qwen、Kimi、MiniMax、Meta、腾讯等；倍率与完整清单未核实",
+      experience: "注册 + 验证 TG 得 $500；走邀请再 +$25；21 号开站，目前只有 gpt（均为用户提供）",
+      caveat: "按鸡蛋对待：只薅注册与 TG 验证送的免费额度，付费体验没验证过，充值请谨慎。域名已从 hollow.kz.ci 换成 hollowapi.cv（用户 12-24 核对），别访问旧域名。$500、+$25、开站时间与模型范围均为用户提供，以站内实际为准；签到、倍率与额度有效期未核实。",
+      benefits: ["付费站（鸡蛋）", "注册+验证 TG 送 $500", "邀请额外 +$25", "新域名 hollowapi.cv", "目前仅 gpt"],
+      url: "https://hollowapi.cv/sign-up?aff=u9bK",
       tone: "active",
     },
     {
