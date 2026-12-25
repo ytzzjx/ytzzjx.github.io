@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "Pirten 开发者计划": {
+    name: "Pirten Developer Program",
+    kind: "Paid service / egg / unlimited gpt-6.3-astra coding capacity / data-selling distillation site",
+    updateNote: "New listing: a paid service (egg, shown in the public section) with QQ registration and free gpt-6.3-astra coding capacity, described by the user as unlimited, supporting the Responses protocol with one-click Codex CLI setup; the user warns that it is a distillation site that sells data (all per user report).",
+    summary: "A paid service (egg, shown in the public section): QQ registration and free gpt-6.3-astra coding capacity, described by the user as unlimited; it supports the Responses protocol with one-click Codex CLI setup (all per user report). The user warns that it is a distillation site that sells data, so be careful what you feed it (per user report).",
+    details:
+      "The service calls itself Pirten Developer Program (free.pirten.com). A free coding-capacity site: unlimited free gpt-6.3-astra coding capacity, Responses protocol support, and one-click Codex CLI setup, which the user says works smoothly on real multi-turn development projects (all per user report and subjective experience). QQ registration (per user report); after registering through the referral link you need to start a coding chat (per user report). The user warns that this is a distillation site that sells data: conversation data may be used for distillation or sold (per user report). The sign-up credit, check-in, rate limits, and terms are unverified, pending confirmation.",
+    registration: "QQ registration (per user report); after registering through the referral link, start a coding chat to get going (per user report).",
+    signupBonus: "To confirm (the user did not state a credit amount; the user says gpt-6.3-astra coding capacity is unlimited and free)",
+    dailyCheckin: "To confirm (not stated by the user)",
+    models: "gpt-6.3-astra coding capacity (per user report); Responses protocol supported and one-click Codex CLI setup; other models and rate limits are unverified",
+    experience: "Unlimited free gpt-6.3-astra coding capacity, Responses protocol support, one-click Codex CLI setup, smooth multi-turn development (all per user report)",
+    caveat: "The user warns that this is a distillation site that sells data (per user report): conversation data may be distilled or sold, so do not feed it sensitive code, keys, or private information — use it only for free capacity. The \"unlimited and free\" claim, models, rates, and experience are per user report or subjective; the terms of service and data usage are unconfirmed.",
+    benefits: ["Paid service (egg)", "QQ registration", "gpt-6.3-astra coding capacity", "Responses protocol", "One-click Codex CLI", "Warning: data-selling distillation site"],
+  },
   "浩然AI": {
     name: "Haoran AI",
     kind: "Paid service / egg / 100 on registration / ds, kimi, and glm with jailbreak allowed",

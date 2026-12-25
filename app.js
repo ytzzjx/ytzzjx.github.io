@@ -5,7 +5,7 @@ const siteConfig = {
   title: "公益 AI API 导航",
   intro: "整理 Claude、GPT、Gemini 等 AI API 中转站的免费额度、注册条件、每日签到与风险提示，区分公益、半公益和付费服务，方便按需查找。",
   githubUrl: "https://github.com/ytzzjx",
-  lastUpdated: "2026-12-24",
+  lastUpdated: "2026-12-25",
   // 时效性公告：只放会过期、需要及时看到的事，渲染在首页顶部「公告提醒」。
   // 过了 expiresOn（本地日期）就不再展示，不用等下次改代码。
   announcements: [
@@ -32,6 +32,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "Pirten 开发者计划",
     "浩然AI",
     "Hollow API",
     "羊驼中转站",
@@ -598,6 +599,29 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-25 00:00",
+      addedAt: "2026-12-25",
+      updatedAt: "2026-12-25",
+      updateNote: "新收录：付费站（鸡蛋，展示在公益区），QQ 注册，免费使用 gpt-6.3-astra 编程算力（用户称无限量），支持 Responses 协议与一键配置 Codex CLI；用户提醒是卖数据的蒸馏站（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 无限量 gpt-6.3-astra 编程算力 / 卖数据蒸馏站",
+      name: "Pirten 开发者计划",
+      egg: true,
+      pricing: "paid",
+      summary: "付费站（鸡蛋，展示在公益区）：QQ 注册，免费使用 gpt-6.3-astra 编程算力，用户称无限量；支持 Responses 协议，可一键配好 Codex CLI（均为用户提供）。用户提醒这是卖数据的蒸馏站，谨慎喂数据（用户提供）。",
+      details:
+        "站内名称 Pirten 开发者计划（free.pirten.com）。免费的编程算力站：无限量免费使用 gpt-6.3-astra 编程算力，支持 Responses 协议，可一键配好 Codex CLI，用户称跑真实多轮开发项目体验很顺（均为用户提供、主观体验）。QQ 注册（用户提供）；走邀请链接注册后需开启编程对话（用户提供）。用户提醒：这是卖数据的蒸馏站，对话数据可能被用于蒸馏/售卖（用户提供）。赠送额度、签到、速率限制与条款未核实，待确认。",
+
+      registration: "QQ 注册（用户提供）；走邀请链接注册后，需要开启编程对话才算上车（用户提供）。",
+      signupBonus: "待确认（用户未说明赠送额度；用户称 gpt-6.3-astra 编程算力无限量免费）",
+      dailyCheckin: "待确认（用户未说明）",
+      models: "gpt-6.3-astra 编程算力（用户提供）；支持 Responses 协议、可一键配 Codex CLI；其他模型与速率限制未核实",
+      experience: "无限量免费 gpt-6.3-astra 编程算力，支持 Responses 协议与一键配 Codex CLI，多轮开发体验顺畅（均为用户提供）",
+      caveat: "用户提醒这是卖数据的蒸馏站（用户提供）：对话数据可能被拿去蒸馏或售卖，不要喂敏感代码、密钥和隐私信息，只当免费薅算力用。无限量免费、模型、速率与体验均为用户提供或主观感受，未核实；服务条款与数据用途未确认。",
+      benefits: ["付费站（鸡蛋）", "QQ 注册", "gpt-6.3-astra 编程算力", "Responses 协议", "一键配 Codex CLI", "注意：卖数据蒸馏站"],
+      url: "https://free.pirten.com/?ref=YM45N923",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-22 00:00",
       addedAt: "2026-12-22",
