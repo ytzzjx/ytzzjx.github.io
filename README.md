@@ -20,6 +20,7 @@
 
 | 站点 | 简介 | 直达 |
 | --- | --- | --- |
+| Agentied Free | 付费站（鸡蛋，展示在公益区），**走邀请注册给 10 国模 + 10 元 gpt-6.2-sol；每日签到给几元钱（用户实测今日 9 元）；进 QQ 群 871964362 再给 10 元**（均为用户提供）。 | [注册](https://free.agentied.top/?aff=ySEo) |
 | Pirten 开发者计划 | 付费站（鸡蛋，展示在公益区），**QQ 注册，免费使用 gpt-6.3-astra 编程算力（用户称无限量），支持 Responses 协议与一键配好 Codex CLI**（均为用户提供）；走邀请注册后需开启编程对话。**用户提醒是卖数据的蒸馏站**，别喂敏感代码和隐私。 | [注册](https://free.pirten.com/?ref=YM45N923) |
 | 浩然AI | 付费站（鸡蛋，展示在公益区），**注册送 100 额度；模型 ds / kimi / glm，可破甲**（均为用户提供）。 | [注册](https://sub1.12300.top/register?aff=9J9SAEX3BSCX) |
 | Hollow API | 付费站（鸡蛋，展示在公益区），**已换新域名 hollowapi.cv**（原 hollow.kz.ci），12-24 核对注册开放；21 号刚开站，**目前只开放 gpt**，后续有 OpenAI / Claude / Gemini / DeepSeek / Qwen / Kimi / MiniMax / Meta / 腾讯等模型（用户提供）。**注册并验证 TG 得 $500，走邀请额外 +$25**（用户提供）。 | [注册](https://hollowapi.cv/sign-up?aff=Vy2t) |

@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "Agentied Free": {
+    name: "Agentied Free",
+    kind: "Paid service / egg / 10 domestic-model credit + 10 CNY gpt-6.2-sol on registration / check-in a few CNY / 10 CNY for joining the group",
+    updateNote: "New listing: a paid service (egg, shown in the public section) granting 10 domestic-model credit plus 10 CNY of gpt-6.2-sol through the referral link; the daily check-in pays a few CNY (9 CNY on the user's own check-in today), and joining the group adds another 10 CNY (all per user report).",
+    summary: "A paid service (egg, shown in the public section): the referral link grants 10 domestic-model credit plus 10 CNY of gpt-6.2-sol (per user report); the daily check-in pays a few CNY, and the user's own check-in today credited 9 CNY; joining the group adds another 10 CNY (per user report; QQ group 871964362 from the operator page).",
+    details:
+      "The service calls itself Agentied Free (free.agentied.top). Registering through the referral link grants 10 domestic-model credit plus 10 CNY of gpt-6.2-sol (per user report); the daily check-in pays a few CNY, and the user's own check-in today credited 9 CNY; joining the group adds another 10 CNY (per user report; the group ID comes from the operator page, QQ group 871964362, and whether it is the same benefit group is unverified). The registration method, whether the check-in amount varies, the model list, and multipliers are unverified, pending confirmation.",
+    registration: "Web registration through the referral link (10 domestic-model credit plus 10 CNY of 6.2sol on sign-up); joining QQ group 871964362 adds another 10 CNY (per user report; group ID from the operator page).",
+    signupBonus: "10 CNY domestic-model credit + 10 CNY of gpt-6.2-sol (per user report); another 10 CNY for joining the group (per user report)",
+    dailyCheckin: "A few CNY per day; the user's own check-in today credited 9 CNY (whether the amount varies is unverified)",
+    models: "Domestic models and gpt-6.2-sol (per user report); the full list and multipliers are unverified",
+    experience: "10 domestic-model credit + 10 CNY of 6.2sol via referral; daily check-in of a few CNY (9 CNY on today's own check-in); 10 CNY for joining the group (all per user report)",
+    caveat: "Treated as an egg: claim only the free credit from registration, check-in, and the group; the paid experience is unverified, so top up with caution. The sign-up credit, group reward, and check-in amount (9 CNY on the user's own check-in today) are per user report or the user's own measurement — confirm them on the service and in the group; whether the check-in amount varies, the model list, and multipliers are unverified.",
+    benefits: ["Paid service (egg)", "10 domestic-model credit + 10 CNY of 6.2sol on registration", "Daily check-in of a few CNY (9 CNY measured)", "Another 10 CNY for joining the group", "QQ group 871964362"],
+  },
   "Pirten 开发者计划": {
     name: "Pirten Developer Program",
     kind: "Paid service / egg / unlimited gpt-6.3-astra coding capacity / data-selling distillation site",
