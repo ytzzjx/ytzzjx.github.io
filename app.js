@@ -32,6 +32,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "mz.rqez.cn",
     "API福利站",
     "Agentied Free",
     "Pirten 开发者计划",
@@ -601,6 +602,29 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-30 00:00",
+      addedAt: "2026-12-30",
+      updatedAt: "2026-12-30",
+      updateNote: "新收录：付费站（鸡蛋，展示在公益区），注册页左下角有每天领 1 亿 token 的 ds（DeepSeek）活动；不能开代理访问（均为用户提供）。",
+      kind: "付费站 / 鸡蛋 / 每天领 1 亿 token（ds） / 不能开代理访问",
+      name: "mz.rqez.cn",
+      egg: true,
+      pricing: "paid",
+      summary: "付费站（鸡蛋，展示在公益区）：注册页左下角有每天领 1 亿 token 的 ds（DeepSeek）活动（用户提供）。不能开代理访问（用户提供），打开注册页前先关掉代理。站内名称、模型清单与倍率未核实。",
+      details:
+        "注册页左下角有每天领 1 亿 token 的 ds（DeepSeek）活动（用户提供）。不能开代理访问（用户提供），需要关掉代理直连才能打开注册页。站内名称、注册方式细节、是否需要邮箱验证、模型清单与倍率、token 有效期均未核实，待确认（站点限制代理访问，未抓取页面核对）。",
+
+      registration: "网页注册（走邀请链接）；注册页左下角有每天领 1 亿 token 的 ds 活动入口（用户提供）。不能开代理访问（用户提供），请关闭代理后直连打开。",
+      signupBonus: "待确认（用户未说明注册赠送；已知活动是每天领 1 亿 token）",
+      dailyCheckin: "每天领 1 亿 token（ds / DeepSeek），活动入口在注册页左下角（用户提供）",
+      models: "ds（DeepSeek）（用户提供）；完整清单与倍率未核实",
+      experience: "注册页左下角每天领 1 亿 token 的 ds 活动；不能开代理访问（均为用户提供）",
+      caveat: "按鸡蛋对待：只薅每天领的免费 token，付费体验没验证过，充值请谨慎。不能开代理访问（用户提供）：打开注册页前先关代理，直连访问。每天 1 亿 token 的活动规则、领取方式与额度有效期均为用户提供口径，以站内实际显示为准；站内名称、模型清单与倍率未核实。",
+      benefits: ["付费站（鸡蛋）", "每天领 1 亿 token（ds）", "活动入口在注册页左下角", "注意：不能开代理访问"],
+      url: "https://mz.rqez.cn/register?aff=2CD3NNQEE27C",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-30 00:00",
       addedAt: "2026-12-30",

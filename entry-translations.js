@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "mz.rqez.cn": {
+    name: "mz.rqez.cn",
+    kind: "Paid service / egg / claim 100M ds tokens daily / no proxy access",
+    updateNote: "New listing: a paid service (egg, shown in the public section) with a daily 100M-token ds (DeepSeek) activity at the bottom left of the registration page; it cannot be accessed through a proxy (all per user report).",
+    summary: "A paid service (egg, shown in the public section): the registration page has a daily 100M-token ds (DeepSeek) activity at the bottom left (per user report). It cannot be accessed through a proxy (per user report), so turn your proxy off before opening the registration page. The service's own name, model list, and multipliers are unverified.",
+    details:
+      "The registration page has a daily 100M-token ds (DeepSeek) activity at the bottom left (per user report). It cannot be accessed through a proxy (per user report), so you need a direct connection with the proxy off to open the registration page. The service's own name, registration details, whether email verification is required, the model list and multipliers, and token validity are all unverified, pending confirmation (the site blocks proxy access, so the page was not fetched).",
+    registration: "Web registration through the referral link; the daily 100M-token ds activity is at the bottom left of the registration page (per user report). It cannot be accessed through a proxy (per user report), so turn the proxy off and connect directly.",
+    signupBonus: "To confirm (the user did not state a sign-up credit; the known activity is 100M tokens per day)",
+    dailyCheckin: "100M tokens per day (ds / DeepSeek), with the activity at the bottom left of the registration page (per user report)",
+    models: "ds (DeepSeek) (per user report); the full list and multipliers are unverified",
+    experience: "A daily 100M-token ds activity at the bottom left of the registration page; no proxy access (all per user report)",
+    caveat: "Treated as an egg: claim only the free daily tokens; the paid experience is unverified, so top up with caution. It cannot be accessed through a proxy (per user report): turn the proxy off and connect directly before opening the registration page. The rules, claiming method, and validity of the daily 100M tokens are per user report — confirm them on the service; the service's own name, model list, and multipliers are unverified.",
+    benefits: ["Paid service (egg)", "100M tokens per day (ds)", "Activity at the bottom left of the registration page", "Note: no proxy access"],
+  },
   "API福利站": {
     name: "API Benefits Station",
     kind: "Paid service / egg / $10 on registration + $10 on first call / tiered bonuses on cumulative spend / check-in from $0.5",
