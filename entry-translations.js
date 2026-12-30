@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "API福利站": {
+    name: "API Benefits Station",
+    kind: "Paid service / egg / $10 on registration + $10 on first call / tiered bonuses on cumulative spend / check-in from $0.5",
+    updateNote: "New listing: a paid service (egg, shown in the public section) granting $10 on registration and another $10 after the first successful call to any model; cumulative spend of $5 adds $10, and $10 / $30 / $100 / $300 adds $10 / $20 / $40 / $80; the daily check-in starts at $0.5 and pays $1.1 on day 7, with +$3 for a full 7-day streak and a one-off +$10 for 30 consecutive days; +$2 for making a call in a week (all per user report).",
+    summary: "A paid service (egg, shown in the public section): $10 on registration and another $10 after the first successful call to any model; cumulative spend of $5 adds $10, and $10 / $30 / $100 / $300 adds $10 / $20 / $40 / $80; the daily check-in starts at $0.5 and pays $1.1 on day 7, with +$3 for a full 7-day streak and a one-off +$10 for 30 consecutive days; +$2 for making a call in a week (all per user report, in USD credit). The model list and multipliers are unverified.",
+    details:
+      "The service calls itself API Benefits Station (apixu.online), with the OpenAI-compatible base URL https://apixu.online/v1 (operator page). Benefits (all per user report, in USD credit): $10 on registration; another $10 after the first successful call to any model; another $10 once cumulative spend reaches $5, and a further $10 / $20 / $40 / $80 once cumulative spend reaches $10 / $30 / $100 / $300; a daily check-in starting at $0.5 and $1.1 on day 7, +$3 for a full 7-day streak and a one-off +$10 for 30 consecutive days; +$2 for making a call in a week. Registration requirements (operator page, current configuration): registration is open, with no email verification and no captcha, the email domain must be on the whitelist (QQ / 163 / Gmail / Outlook / edu.cn and others), and password recovery is not available. The model list, multipliers, credit validity, and whether the spend bonuses require a real top-up are unverified, pending confirmation.",
+    registration: "Web registration through the referral link; registration is open with no email verification and no captcha, and the email domain must be on the whitelist (QQ / 163 / Gmail / Outlook / edu.cn and others) (operator page, current configuration).",
+    signupBonus: "$10 on registration and another $10 after the first successful call to any model; another $10 at $5 of cumulative spend, and $10 / $20 / $40 / $80 more at $10 / $30 / $100 / $300 (per user report)",
+    dailyCheckin: "A daily check-in starting at $0.5 and $1.1 on day 7; +$3 for a full 7-day streak and a one-off +$10 for 30 consecutive days; +$2 for making a call in a week (per user report)",
+    models: "To confirm (not stated by the user; the operator page only shows OpenAI-compatible access, and the full list and multipliers are unverified)",
+    experience: "$10 on registration plus $10 on the first call, with tiered bonuses on cumulative spend; check-in from $0.5 with extra rewards for a full 7-day streak and 30 consecutive days, and +$2 for a weekly call (all per user report)",
+    caveat: "Treated as an egg: claim only the free credit from registration, the first call, cumulative spend, check-ins, and weekly calls; the paid experience is unverified, so top up with caution. The bonus amounts, tiers, and check-in rules are per user report — confirm them on the service; the model list, multipliers, credit validity, and whether the spend bonuses require a real top-up are unverified.",
+    benefits: ["Paid service (egg)", "$10 on registration", "Another $10 on the first call", "Tiered bonuses at $5 / $10 / $30 / $100 / $300 of spend", "Check-in from $0.5 ($1.1 on day 7)", "+$3 for a 7-day streak / +$10 for 30 days", "+$2 for a weekly call"],
+  },
   "Agentied Free": {
     name: "Agentied Free",
     kind: "Paid service / egg / 10 domestic-model credit + 10 CNY gpt-6.2-sol on registration / check-in a few CNY / 10 CNY for joining the group",
