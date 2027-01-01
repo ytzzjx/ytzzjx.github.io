@@ -32,6 +32,7 @@ const siteConfig = {
   disclaimer:
     "以上额度、签到与模型信息仅供参考，各站活动和规则随时可能调整，请以站点内公告和实际使用情况为准，可能存在偏差。",
   displayOrder: [
+    "outport.site",
     "DJBapi",
     "mz.rqez.cn",
     "API福利站",
@@ -603,6 +604,27 @@ const siteConfig = {
     },
   ],
   entries: [
+    {
+      publishedAt: "2026-12-30 00:00",
+      addedAt: "2026-12-30",
+      updatedAt: "2026-12-30",
+      updateNote: "新收录：公益站，用 Discord 登录并确认已加入其 Discord 服务器，每 6 分钟可领取 2000 万 tokens、每账号每天最高 2 亿（站方页面）；每日积分 UTC 00:00 重置、已兑换的推荐奖励代币一直有效直至使用；可用 deepseek/deepseek-v4.1-flash-1214-free（均为用户提供）。",
+      kind: "公益站 / Discord 登录 / 每 6 分钟领 2000 万 tokens / 每日上限 2 亿",
+      name: "outport.site",
+      summary: "公益站：用 Discord 登录并确认已加入其 Discord 服务器（站方页面）；每 6 分钟可领取 2000 万 tokens，每账号每天最高 2 亿（站方页面）；每日积分在 UTC 00:00 重置，已兑换的推荐奖励代币一直有效直至使用（用户提供）。可用模型 deepseek/deepseek-v4.1-flash-1214-free（用户提供）；站方页面显示共 35 个模型、一个 API key 通用。",
+      details:
+        "注册方式（站方页面）：用 Discord 登录（Continue with Discord），并确认已加入其 Discord 服务器（discord.gg/ZT5hgQA8R）；一个 Discord 账号对应一个公网 IP，永久严格执行以防刷号。福利（站方页面）：每 6 分钟可领取 2000 万 tokens，每账号每天最高 2 亿；领取即时到账、无需看广告；邀请好友，好友完成首次领取后邀请人得 5000 万 tokens。用户提供：每日积分在 UTC 00:00 重置，已兑换的推荐奖励代币一直有效直至使用；每日所有密钥最高可领取 2 亿。可用模型 deepseek/deepseek-v4.1-flash-1214-free（用户提供）；站方页面显示共 35 个模型（GLM 7、GPT 5、NVIDIA 4、Recursive 3、Provider 3、Upstage 2），一个 API key 通用。是否有充值或付费入口、额度有效期、速率限制与条款未核实，待确认。",
+
+      registration: "Discord 登录（站方页面：Continue with Discord），需先加入其 Discord 服务器 discord.gg/ZT5hgQA8R 并确认服务器访问；一个 Discord 账号对应一个公网 IP，永久严格执行（站方页面）。走邀请链接注册。",
+      signupBonus: "待确认（用户未说明注册赠送；站方页面只写邀请好友得 5000 万 tokens）",
+      dailyCheckin: "每 6 分钟可领取 2000 万 tokens，每账号每天最高 2 亿（站方页面）；每日积分 UTC 00:00 重置（用户提供）",
+      models: "deepseek/deepseek-v4.1-flash-1214-free（用户提供）；站方页面显示共 35 个模型（GLM 7、GPT 5、NVIDIA 4、Recursive 3、Provider 3、Upstage 2），一个 API key 通用；倍率与完整清单未核实",
+      experience: "每 6 分钟领 2000 万 tokens、每日上限 2 亿，领取即时到账、无需看广告（站方页面）；deepseek-v4.1-flash-1214-free 可用（用户提供）",
+      caveat: "一个 Discord 账号对应一个公网 IP，站方称永久严格执行以防刷号（站方页面）：同一 IP 下换 Discord 账号注册可能被拒，不要用代理或共享出口反复注册。站方页面有赞助广告位。领取规则、UTC 重置与代币有效期为站方页面或用户提供口径，以站内实际显示为准；是否有充值或付费入口、额度有效期、速率限制与条款未核实。",
+      benefits: ["公益站", "Discord 登录", "每 6 分钟领 2000 万 tokens", "每日上限 2 亿", "邀请好友得 5000 万 tokens", "deepseek-v4.1-flash-1214-free"],
+      url: "https://outport.site/signup?ref=2f8kUeSdR_o",
+      tone: "active",
+    },
     {
       publishedAt: "2026-12-30 00:00",
       addedAt: "2026-12-30",

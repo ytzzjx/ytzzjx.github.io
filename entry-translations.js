@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "outport.site": {
+    name: "outport.site",
+    kind: "Public service / Discord sign-in / claim 20M tokens every 6 minutes / 200M daily cap",
+    updateNote: "New listing: a public service where, after signing in with Discord and confirming server access, you can claim 20M tokens every 6 minutes, up to 200M per account each day (operator page); daily credits reset at 00:00 UTC and redeemed referral reward tokens stay valid until used; the model deepseek/deepseek-v4.1-flash-1214-free is available (all per user report).",
+    summary: "A public service: sign in with Discord and confirm that you have joined its Discord server (operator page); you can claim 20M tokens every 6 minutes, up to 200M per account each day (operator page); daily credits reset at 00:00 UTC and redeemed referral reward tokens stay valid until used (per user report). The model deepseek/deepseek-v4.1-flash-1214-free is available (per user report); the operator page lists 35 models in total, all through one API key.",
+    details:
+      "Registration (operator page): sign in with Discord (Continue with Discord) and confirm that you have joined its Discord server (discord.gg/ZT5hgQA8R); one Discord account per public IP, permanently enforced to stop abuse and farming. Benefits (operator page): claim 20M tokens every 6 minutes, up to 200M per account each day; claims are instant with no ads required; refer friends and earn 50M tokens for each friend after their first claim. Per user report: daily credits reset at 00:00 UTC, redeemed referral reward tokens stay valid until used, and all keys together can claim up to 200M per day. The model deepseek/deepseek-v4.1-flash-1214-free is available (per user report); the operator page lists 35 models in total (GLM 7, GPT 5, NVIDIA 4, Recursive 3, Provider 3, Upstage 2) through a single API key. Whether there is a top-up or paid option, credit validity, rate limits, and terms are unverified, pending confirmation.",
+    registration: "Sign in with Discord (operator page: Continue with Discord); you must first join its Discord server discord.gg/ZT5hgQA8R and confirm server access; one Discord account per public IP, permanently enforced (operator page). Register through the referral link.",
+    signupBonus: "To confirm (the user did not state a sign-up credit; the operator page only mentions 50M tokens for referring a friend)",
+    dailyCheckin: "Claim 20M tokens every 6 minutes, up to 200M per account each day (operator page); daily credits reset at 00:00 UTC (per user report)",
+    models: "deepseek/deepseek-v4.1-flash-1214-free (per user report); the operator page lists 35 models in total (GLM 7, GPT 5, NVIDIA 4, Recursive 3, Provider 3, Upstage 2) through one API key; multipliers and the full list are unverified",
+    experience: "20M tokens every 6 minutes with a 200M daily cap, claims are instant with no ads required (operator page); deepseek-v4.1-flash-1214-free is available (per user report)",
+    caveat: "One Discord account per public IP, which the operator says is permanently enforced to stop abuse and farming (operator page): registering a second Discord account from the same IP may be refused, so do not keep re-registering through a proxy or a shared exit. The page has a sponsored ad slot. The claim rules, the UTC reset, and token validity are per the operator page or user report — confirm them on the service; whether there is a top-up or paid option, credit validity, rate limits, and terms are unverified.",
+    benefits: ["Public service", "Discord sign-in", "20M tokens every 6 minutes", "200M daily cap", "50M tokens per referred friend", "deepseek-v4.1-flash-1214-free"],
+  },
   "DJBapi": {
     name: "DJBapi",
     kind: "Paid service / egg / $0.50 account credit on registration / gpt at 0.0001x / referral draws up to $100",
