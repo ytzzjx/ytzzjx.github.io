@@ -2,6 +2,21 @@
 // 中文用户不会下载这个文件。键名与 siteConfig.entries / archivedEntries 的 name 一一对应。
 // 缓存版本号由 scripts/build-site-meta.mjs 管理，写在 index.html 的 app.js 标签 data-translations-src 上。
 window.entryTranslationsData = {
+  "DJBapi": {
+    name: "DJBapi",
+    kind: "Paid service / egg / $0.50 account credit on registration / gpt at 0.0001x / referral draws up to $100",
+    updateNote: "New listing: a paid service (egg, shown in the public section) granting new users $0.50 of account credit (operator page), with invite code T42XJG5XKQYM entered at registration; gpt is offered at 0.0001; inviting friends earns draws of up to $100 in permanent credit (up to 100 claims per day, unused draws are kept), and when a valid friend tops up with a paid redemption code the inviter gets up to 20% of the top-up as account credit (all per user report).",
+    summary: "A paid service (egg, shown in the public section): new users get $0.50 of account credit on registration (operator page); enter invite code T42XJG5XKQYM in the \"邀请码\" field when registering (per user report). gpt is offered at 0.0001 (per user report). Inviting friends earns draws of up to $100 in permanent credit, with up to 100 claims per day and unused draws kept; when a valid friend tops up with a paid redemption code, the inviter gets up to 20% of it as account credit (all per user report).",
+    details:
+      "The service calls itself DJBapi (djb.400djb.site); the registration page is titled \"注册账号 · DJBapi\" (operator page). New users get $0.50 of credit on registration (operator page). Registration (operator page): email address, a 6-digit email verification code (valid for 15 minutes), and a password of at least 8 characters, with a captcha step on the page; the page also checks registration availability dynamically; the invite code is optional and can only be entered at registration. The operator page notes that once you make your first successful model call the inviter gets one draw, and afterwards the inviter can earn up to 20% of your top-ups as account credit. Promotional copy (per user report): enter invite code T42XJG5XKQYM at registration; gpt is offered at 0.0001; inviting friends earns draws of up to $100 in permanent credit, with up to 100 claims per day and unused draws kept; when a valid friend tops up with a paid redemption code, the inviter gets up to 20% of it as account credit. The model list, multiplier details, any restrictions or validity on the $0.50 credit, and the exact draw and revenue-share rules are unverified, pending confirmation.",
+    registration: "Email registration: email address, a 6-digit email verification code (valid for 15 minutes), and a password of at least 8 characters, with a captcha on the page (operator page); enter invite code T42XJG5XKQYM in the \"邀请码\" field when registering (optional, and only at registration).",
+    signupBonus: "$0.50 of account credit (operator page: new users get $0.50 of credit)",
+    dailyCheckin: "To confirm (not stated by the user; the operator registration page mentions no check-in)",
+    models: "gpt (per user report: gpt is offered at 0.0001); the full list and multipliers are unverified",
+    experience: "$0.50 of account credit for new users; gpt at 0.0001; referral draws of up to $100 in permanent credit with up to 100 claims per day; up to 20% of a friend's paid redemption-code top-up (all per user report)",
+    caveat: "Treated as an egg: claim only the $0.50 of account credit from registration; the paid experience is unverified, so top up with caution. The sign-up credit, the 0.0001 gpt, and the draw and revenue-share rules are per user report or from the operator page — confirm them on the service; the model list, multiplier details, restrictions and validity of the credit, and the exact draw and revenue-share terms are unverified. Invite code T42XJG5XKQYM can only be entered at registration.",
+    benefits: ["Paid service (egg)", "$0.50 account credit on registration", "gpt at 0.0001x", "Invite code T42XJG5XKQYM", "Referral draws up to $100 permanent credit", "Up to 20% of a friend's top-up"],
+  },
   "mz.rqez.cn": {
     name: "mz.rqez.cn",
     kind: "Paid service / egg / claim 100M ds tokens daily / no proxy access",
